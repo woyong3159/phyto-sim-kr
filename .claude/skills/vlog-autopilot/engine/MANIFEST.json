@@ -1,0 +1,20 @@
+{
+ ".gitignore": "979be4dbc7aa2ee9",
+ "autopilot.py": "d28f62c699715ab8",
+ "requirements.txt": "6881978f83bbf450",
+ "setup_mac.sh": "72bd3066cfe2b88b",
+ "setup_windows.ps1": "2056ba600ee91abd",
+ "vlog_autopilot/__init__.py": "e3b0c44298fc1c14",
+ "vlog_autopilot/analyze.py": "8cdcdd492061d707",
+ "vlog_autopilot/captions.py": "503de94f1591610c",
+ "vlog_autopilot/doctor.py": "597742935a9827c3",
+ "vlog_autopilot/gpu.py": "0b944d64888fd657",
+ "vlog_autopilot/ingest.py": "7fa3ef72a10aca7f",
+ "vlog_autopilot/music.py": "1dffdb9ca285a243",
+ "vlog_autopilot/plan.py": "7388a5e294883af5",
+ "vlog_autopilot/qa.py": "cfec30272bcbef5e",
+ "vlog_autopilot/render.py": "3ebd61ed8abe5edc",
+ "vlog_autopilot/style.py": "de784353fb324815",
+ "vlog_autopilot/textlayer.py": "582963d1774c73f6",
+ "vlog_autopilot/util.py": "fd4f0ee1c8c8ea7d"
+}

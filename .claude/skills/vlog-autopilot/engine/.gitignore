@@ -1,0 +1,6 @@
+.venv/
+ffmpeg/
+ffmpeg_path.txt
+gpu_check.json
+__pycache__/
+*.pyc
