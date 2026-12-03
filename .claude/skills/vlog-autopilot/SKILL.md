@@ -30,6 +30,25 @@ description: 사용자 컴퓨터(Remote Control로 연결된 폴더)에 있는 �
 2. `request_computer_folder`로 연결. 이후 Bash/Read/Write/Glob에 `_host`를 붙이면 사용자 컴퓨터에서 실행된다.
 3. OS 확인: `uname -s` (실패하거나 MINGW/MSYS면 Windows). 폴더 절대경로: Mac `pwd`, Windows `cmd //c cd` 또는 PowerShell `(Get-Location).Path`. **Write/Read에는 OS 원래 형식 경로**(Windows `C:\Users\...`)를 쓴다.
 4. 여행 폴더(TRIP) 찾기: 연결 폴더(ROOT) 안에 사진·영상이 바로 있으면 TRIP=ROOT. 하위에 여행별 폴더가 여러 개면 사용자가 말한 여행, 아니면 가장 최근 파일이 있는 폴더. 폴더 이름이 영상 제목 기본값이 된다.
+5. 폴더가 `cannot_be_used`(not_available)로만 나오면: 이유가 확실하지 않다고 말하고, Claude 데스크톱 앱 업데이트·재시작을 한 번 안내한다. 그래도 안 되면 **1-B(컴퓨터에서 직접 도는 세션)**로 넘어간다.
+
+### 1-B. 사용자 컴퓨터에서 직접 도는 세션 (클라우드 연결이 안 될 때)
+
+사용자가 컴퓨터의 Claude 데스크톱 앱에서 Code 세션을 열고 여행 폴더를 고른 뒤 작업 지시를 붙여 넣는다. 이 세션은 사용자 컴퓨터에서 바로 돌기 때문에 `_host` 없이 Bash/Read/Write를 쓴다(Windows면 PowerShell 명령도 가능).
+엔진은 공개 저장소의 작업 브랜치 zip에서 받는다(로그인 불필요):
+
+```powershell
+# Windows (PowerShell)
+$TRIP = (Get-Location).Path   # 세션이 여행 폴더에서 열렸을 때. 아니면 그 폴더의 절대경로
+$z = "$env:TEMP\vlogkit.zip"; $x = "$env:TEMP\vlogkit"
+Invoke-WebRequest -UseBasicParsing "https://codeload.github.com/woyong3159/phyto-sim-kr/zip/refs/heads/claude/inspiring-hawking-9qh0vr" -OutFile $z
+Expand-Archive $z $x -Force
+$k = "$x\phyto-sim-kr-claude-inspiring-hawking-9qh0vr\.claude\skills"
+New-Item -ItemType Directory -Force "$TRIP\_vlog_engine" | Out-Null
+Copy-Item "$k\vlog-autopilot\engine\*" "$TRIP\_vlog_engine" -Recurse -Force
+```
+Mac: `curl -fsSL -o /tmp/vlogkit.zip <같은 주소> && unzip -oq /tmp/vlogkit.zip -d /tmp/vlogkit` 후 `engine/`을 `TRIP/_vlog_engine/`에 복사.
+이 runbook과 `travel-vlog-editor/references/style-guide.md`는 압축을 푼 폴더(`$k`)에서 읽는다. 그다음 2단계 3번(설치 스크립트)부터 똑같이 진행한다.
 
 ## 2. 엔진 설치 (첫 회만)
 
@@ -56,6 +75,19 @@ ENGINE = `ROOT/_vlog_engine` (밑줄로 시작하는 폴더는 영상 스캔에�
 - `--days 1,2`: 그 여행 일차만 편집(시험판·부분 편집). 1일차 = 파일이 3개 이상인 첫 날(새벽 5시 전은 전날로 침). 날짜로도 가능 `--days 2026-11-20,2026-11-21`, 전체로 되돌리기 `--days all`. 먼저 `ingest`만 돌려 media.json `summary.files_per_day`로 날짜별 파일 수를 확인하면 안전하다.
 - `--hotwords`: 친구 이름·별명·장소. 음성인식이 그 단어를 제대로 쓰게 돕는다(바꾸면 다음 분석 때 음성인식을 다시 한다). 이름이 들리지 않은 곳에 튀어나오면 엔진이 감지해서 다시 듣는다.
 - 사용자가 노래를 알아서 고르라고 하거나 음악 파일이 없으면 먼저 `getmusic "<TRIP>"`: 무료 BGM 8곡(Kevin MacLeod, CC BY 4.0; 신남·드라이브·잔잔·감성)을 `TRIP/music/`에 받고 `CREDITS.txt`를 만든다. 최종 렌더가 `output/음악_출처.txt`로 복사한다. 상업 음원을 유튜브 등에서 뜯어 오지 않는다.
+- **유명곡(기성곡)을 원할 때**: 사용자가 가진 음원 파일(멜론·지니·벅스 MP3 구매, iTunes 구매 m4a 등)을 `TRIP/music/`에 넣게 한다. 스트리밍 앱에 오프라인 저장한 곡은 파일로 꺼낼 수 없다. Claude는 곡을 고르고, 들어온 파일 이름 앞에 분위기 접두어(`신남_`, `드라이브_`, `잔잔_`, `감성_`)를 붙여 배치를 정한다. 무료 팩을 이미 받았다면 `music/_무료곡/`으로 옮긴다(밑줄 폴더는 스캔에서 빠짐). 유명곡이 아직 없으면 무료 팩으로 초안을 만들고, 곡이 들어오면 `music` → plan.json `music.path` 교체 → `render`(영상 컷 캐시를 그대로 쓰므로 빠름).
+  여행 브이로그 스테디셀러 추천(친구 여행·바다/여름 기준):
+
+  | 접두어 | 곡 | 쓰는 곳 |
+  |---|---|---|
+  | 신남_ | 히사이시 조 – Summer (기쿠지로의 여름) | 오프닝·출발 |
+  | 신남_ | 듀스 – 여름 안에서 | 해변·물놀이 몽타주 |
+  | 드라이브_ | Katrina and the Waves – Walking on Sunshine | 이동(공항·차·스쿠터) |
+  | 잔잔_ | Jason Mraz – I'm Yours | 식사·카페·숙소 |
+  | 감성_ | 히사이시 조 – One Summer's Day (센과 치히로의 행방불명) | 노을·클라이맥스 |
+  | 감성_ | Bruno Mars – Count on Me | 아웃트로(친구들 회상) |
+
+  추가 후보: Jack Johnson – Banana Pancakes(잔잔, 밤), 쿨 – 해변의 여인(신남, 바다), 히사이시 조 – 바다가 보이는 마을(신남/드라이브, 마을 산책).
 - 오래 걸리므로 가능하면 백그라운드로 돌리고 `<TRIP>/_autopilot/run.log`를 tail로 확인한다. 실행 중에는 컴퓨터가 잠들지 않게 엔진이 막아준다.
 - 첫 분석 때 음성인식 모델을 내려받는다(small 약 0.5GB / large-v3-turbo 약 1.6GB). GPU면 turbo, CPU 8스레드 이상이고 말소리 있는 원본이 60분 이하면 turbo, 아니면 small. 바꾸려면 `--whisper large-v3-turbo`.
 - 폴더 규칙: `music/`(또는 bgm, 음악, 노래, 배경음악) 폴더나 mp3·m4a·wav 파일은 BGM으로 쓴다. 음악 이름에 "신남/잔잔/감성/upbeat/chill/emotional" 같은 단어가 있으면 그 분위기로 분류한다. 음악이 없으면 BGM 없이 만든다(검토 때 사용자에게 음악 폴더를 넣어 달라고 한 줄 알린다).
