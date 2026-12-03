@@ -39,6 +39,8 @@ DEFAULT = {
     # friends' names / nicknames and places: helps speech recognition spell them right
     # (changing these re-runs speech recognition on the next analyze)
     "hotwords": [],
+    # edit only some trip days, e.g. [1, 2] or ["2026-11-20", "2026-11-21"]; [] = whole trip
+    "days": [],
     # ---- audio ----
     "dialog_rms_db": -20.0, "dialog_max_gain_db": 12.0,
     "music_gain_talk": 0.13,          # ~ -18 dB under speech

@@ -5,8 +5,10 @@
   python autopilot.py verify                        check the engine files were copied intact
   python autopilot.py run TRIP [--minutes 15]       ingest -> analyze -> music -> plan -> draft render -> qa
   python autopilot.py final TRIP                    full-quality render of the current plan.json + qa
+  python autopilot.py getmusic TRIP                 download a free BGM set (CC BY) into TRIP/music
   python autopilot.py ingest|analyze|music|plan|render|qa TRIP   single steps
 Options: --minutes N  --res 1080|720|2160  --fps 30|60  --whisper small|medium|large-v3-turbo  --no-captions
+         --days 1,2 (only those trip days; "all" = whole trip)  --hotwords "name1,name2,place"
 Progress is also written to TRIP/_autopilot/run.log.
 """
 import argparse
@@ -52,14 +54,16 @@ def verify():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["doctor", "verify", "manifest", "run", "final", "ingest", "analyze", "music",
-                                    "plan", "render", "qa"])
+    ap.add_argument("cmd", choices=["doctor", "verify", "manifest", "getmusic", "run", "final", "ingest", "analyze",
+                                    "music", "plan", "render", "qa"])
     ap.add_argument("trip", nargs="?")
     ap.add_argument("--minutes", type=float)
     ap.add_argument("--res", choices=["720", "1080", "1440", "2160"])
     ap.add_argument("--fps", type=int, choices=[24, 25, 30, 50, 60])
     ap.add_argument("--whisper")
     ap.add_argument("--no-captions", action="store_true")
+    ap.add_argument("--days", help='trip days to edit, e.g. "1,2" or "2026-11-20,2026-11-21"; "all" resets')
+    ap.add_argument("--hotwords", help="comma separated names/places that speech recognition should know")
     ap.add_argument("--draft", action="store_true", help="render/qa: fast 540p preview")
     a = ap.parse_args()
     for stream in (sys.stdout, sys.stderr):  # never crash on a console that cannot show Korean
@@ -98,13 +102,21 @@ def main():
         over["whisper_model"] = a.whisper
     if a.no_captions:
         over["captions"] = False
+    if a.days:
+        over["days"] = [] if a.days.strip().lower() == "all" else \
+            [int(x) if x.strip().isdigit() else x.strip() for x in a.days.split(",") if x.strip()]
+    if a.hotwords:
+        over["hotwords"] = [x.strip() for x in a.hotwords.split(",") if x.strip()]
     write_json(w / "style.json", over)
     st = style_mod.load(trip)
 
     from vlog_autopilot import analyze, ingest, music, plan, qa, render
     try:
+        if a.cmd == "getmusic":
+            from vlog_autopilot.musicpack import fetch_music
+            fetch_music(trip)
         if a.cmd in ("ingest", "run"):
-            ingest.ingest(trip)
+            ingest.ingest(trip, st)
         if a.cmd in ("analyze", "run"):
             analyze.analyze(trip, st)
         if a.cmd in ("music", "run"):

@@ -295,7 +295,7 @@ def assign_music(chapters, tracks, climax_idx):
     res, prev = {}, intro["path"]
     for i, ch in enumerate(chapters):
         hour = _t(ch["media"][0]["time"]).hour
-        if i == climax_idx or i == len(chapters) - 1:
+        if i == climax_idx:
             moods = ["emotional", "upbeat", "groove", "chill"]
         elif hour >= 19 or hour < 5:
             moods = ["chill", "groove", "emotional", "upbeat"]
@@ -304,6 +304,9 @@ def assign_music(chapters, tracks, climax_idx):
         t = take(moods, avoid=prev)
         res[i] = t
         prev = t["path"]
+    # outro: an emotional song, preferably one not used for the climax
+    climax_path = res[climax_idx]["path"] if climax_idx is not None and climax_idx in res else None
+    res["outro"] = take(["emotional", "chill", "upbeat", "groove"], avoid=climax_path or prev)
     return res, intro
 
 
@@ -503,14 +506,16 @@ def build_plan(trip, st):
             items += talk[half:]
         else:
             items += talk
-        if i == n - 1:
-            pos = sum(dur_of(x) for x in items)
-            outro = montage(i, st["montage_outro"], pos, track, pool_filter=lambda c: True, per_src=1)
-            # outro favours group photos / last day; keep chronological order
-            items += outro
         plan_chapters.append({"name": ch["name"], "kind": "climax" if i == climax else "chapter",
                               "music": {"path": track["path"], "start": track["beat_offset"]} if track else None,
                               "items": items})
+    # ----- outro: recap montage of the whole trip on its own (emotional) song -----
+    otrack = music_map.get("outro")
+    outro = montage(n - 1, st["montage_outro"], 0.0, otrack, pool_filter=lambda c: True, per_src=1)
+    if outro:
+        plan_chapters.append({"name": "아웃트로", "kind": "outro",
+                              "music": {"path": otrack["path"], "start": otrack["beat_offset"]} if otrack else None,
+                              "items": outro})
 
     total = sum(dur_of(it) for c in plan_chapters for it in c["items"])
     talk_total = sum(dur_of(it) for c in plan_chapters for it in c["items"] if it["role"] == "talk")

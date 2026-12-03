@@ -15,7 +15,7 @@ import numpy as np
 from .util import decode_pcm, log, read_json, tool, workdir, write_json
 
 SAMPLE_W, SAMPLE_H = 320, 180
-ANALYSIS_VERSION = 3  # bump to re-analyse cached clips after engine changes
+ANALYSIS_VERSION = 4  # bump to re-analyse cached clips after engine changes
 HALLUCINATIONS = re.compile(r"(구독|좋아요|시청해\s*주셔서|감사합니다\.?$|MBC|KBS|SBS|자막|뉴스\s*[가-힣]+입니다|"
                             r"다음\s*영상|thank you for watching)", re.I)
 EXCLAIM = re.compile(r"^(우와|와+|대박|미쳤|헐|진짜|뭐야|어떡해|미친|오+|아니|ㄷㄷ|짱|최고|예쁘|맛있|좋다|개[가-힣]|야+$)")
@@ -52,11 +52,11 @@ class Transcriber:
         self.name = model_name
         self.hotwords = hotwords
 
-    def _run(self, audio16k, vad=True):
+    def _run(self, audio16k, vad=True, hot=True):
         segs, _ = self.model.transcribe(
             audio16k, language=self.language, word_timestamps=True, vad_filter=vad,
             vad_parameters={"min_silence_duration_ms": 400}, condition_on_previous_text=False,
-            beam_size=5, hotwords=self.hotwords or None)
+            beam_size=5, hotwords=(self.hotwords or None) if hot else None)
         out = []
         for s in segs:
             text = s.text.strip()
@@ -78,14 +78,18 @@ class Transcriber:
         out = self._run(audio16k)
         # Whisper sometimes "repeats" an earlier sentence over new speech (squashed word timings).
         # Re-listen to such a segment on its own; keep the repeat only if it is heard again.
+        # The name/place hints can also be "echoed" over unclear speech: re-listen without them.
+        hot = {_norm(h) for h in (self.hotwords or "").split() if _norm(h)}
         for i, seg in enumerate(out):
             prev = [_norm(x["text"]) for x in out[max(0, i - 3):i]]
             squashed = sum(1 for w in seg["words"] if w[1] - w[0] < 0.03) >= 2
-            if not ((_norm(seg["text"]) in prev and len(_norm(seg["text"])) >= 4) or squashed):
+            ws = [_norm(w[2]) for w in seg["words"] if _norm(w[2])]
+            echo = bool(hot) and len(ws) >= 2 and sum(1 for x in ws if any(h in x for h in hot)) / len(ws) >= 0.6
+            if not ((_norm(seg["text"]) in prev and len(_norm(seg["text"])) >= 4) or squashed or echo):
                 continue
             a = max(0.0, seg["start"] - 0.3)
             b = seg["end"] + 0.3
-            redo = self._run(audio16k[int(a * 16000):int(b * 16000)], vad=False)
+            redo = self._run(audio16k[int(a * 16000):int(b * 16000)], vad=False, hot=not echo)
             words = [[round(w[0] + a, 2), round(w[1] + a, 2), w[2], w[3]] for r in redo for w in r["words"]]
             if words:
                 lp = min(r["logprob"] for r in redo)

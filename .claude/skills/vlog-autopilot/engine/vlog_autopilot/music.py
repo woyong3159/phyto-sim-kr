@@ -13,7 +13,7 @@ from .util import decode_pcm, log, read_json, workdir, write_json
 
 SR = 22050
 NAME_MOODS = [
-    ("upbeat", r"upbeat|신나|경쾌|밝은|happy|opening|오프닝|intro"),
+    ("upbeat", r"upbeat|신나|신남|흥|경쾌|밝은|happy|opening|오프닝|intro"),
     ("chill", r"chill|잔잔|lofi|lo-fi|calm|편안|night|밤|숙소"),
     ("emotional", r"emotional|감성|감동|ending|엔딩|outro|climax|클라이맥스|cinematic"),
     ("groove", r"groove|drive|드라이브|funk|citypop|city.?pop|이동|road"),

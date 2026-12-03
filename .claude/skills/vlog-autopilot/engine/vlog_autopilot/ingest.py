@@ -131,7 +131,29 @@ def _walk(trip):
                 yield Path(root) / f
 
 
-def ingest(trip):
+def _trip_day(iso):
+    """Calendar day of the trip; a night out until 5 am still belongs to the day before."""
+    return (dt.datetime.fromisoformat(iso) - dt.timedelta(hours=5)).date()
+
+
+def _keep_days(items, days):
+    """days: [1, 2] (trip day numbers) or ["2026-11-20", ...] (dates). Day 1 is the first day with at
+    least 3 files, so a stray old photo does not shift the numbering."""
+    counts = collections.Counter(_trip_day(i["time"]) for i in items)
+    real = sorted(d for d, n in counts.items() if n >= 3) or sorted(counts)
+    day0 = real[0]
+    want_dates = {str(d) for d in days if isinstance(d, str)}
+    want_nums = {int(d) for d in days if not isinstance(d, str)}
+    keep = []
+    for it in items:
+        d = _trip_day(it["time"])
+        if str(d) in want_dates or (d - day0).days + 1 in want_nums:
+            keep.append(it)
+    return keep
+
+
+def ingest(trip, style=None):
+    style = style or {}
     trip = Path(trip).resolve()
     w = workdir(trip)
     old = {m["path"]: m for m in (read_json(w / "media.json", {}) or {}).get("media", [])}
@@ -176,6 +198,10 @@ def ingest(trip):
         it["live_photo"] = bool(it["kind"] == "video" and it["duration"] <= 3.6 and
                                 Path(it["path"]).with_suffix("").as_posix().lower() in stems)
     items.sort(key=lambda it: (it["time"], it["path"]))
+    days_all = {str(d): n for d, n in sorted(collections.Counter(_trip_day(i["time"]) for i in items).items())}
+    if style.get("days") and items:
+        items = _keep_days(items, style["days"])
+        log(f"only days {style['days']}: kept {len(items)} files")
     for i, it in enumerate(items):
         it["id"] = f"m{i:04d}"
     vids = [i for i in items if i["kind"] == "video" and not i["live_photo"]]
@@ -187,6 +213,7 @@ def ingest(trip):
         "hdr_clips": sum(1 for i in vids if i.get("hdr")), "vertical_clips": sum(1 for i in vids if i["height"] > i["width"]),
         "time_sources": dict(collections.Counter(i["time_source"] for i in items)),
         "raw_360_skipped": raw360[:20],
+        "files_per_day": days_all, "only_days": style.get("days") or None,
     }
     write_json(w / "media.json", {"trip": trip.name, "summary": summary, "media": items, "music": music})
     log("ingest:", summary)

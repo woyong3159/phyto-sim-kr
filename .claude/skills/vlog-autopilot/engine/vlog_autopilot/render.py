@@ -9,6 +9,7 @@ overlaid inside each segment (no libass needed). Loudness is normalised to the s
 import hashlib
 import json
 import re
+import shutil
 import wave
 from pathlib import Path
 
@@ -415,6 +416,9 @@ def render(trip, st, draft=False):
             *x264(st, draft), "-r", str(fps), "-c:a", "aac", "-b:a", "256k", "-ar", str(SR),
             "-movflags", "+faststart", "-t", f"{total_s:.3f}", str(out.resolve())], cwd=rdir)
     write_srt(odir / f"{base}.srt", events)
+    cred = trip / "music" / "CREDITS.txt"
+    if cred.exists():
+        shutil.copy(cred, odir / "음악_출처.txt")
     lines = []
     for ci, ch in enumerate(plan["chapters"]):
         items = [x for x in flat if x[0] == ci]
