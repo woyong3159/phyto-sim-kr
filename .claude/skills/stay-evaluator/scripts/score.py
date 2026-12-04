@@ -42,6 +42,8 @@ CATEGORY_LABELS = {
     "staff": "직원·체크인",
     "amenities": "부대시설·조식",
     "cancel": "취소 정책",
+    "cave": "동굴 객실",
+    "reviews": "후기(평점·후기 수)",
 }
 
 # 지표 정의. method: mentions(후기 긍정/부정 횟수) | fact(사실 값) | analyst(근거 문장 필수 수동 점수)
@@ -83,6 +85,8 @@ INDICATORS: dict[str, dict] = {
     "loc.key_spot": {"label": "핵심 지점 거리", "method": "fact"},
     "loc.balloon": {"label": "열기구 픽업", "method": "fact"},
     "loc.snow_access": {"label": "눈길 접근성", "method": "fact"},
+    "loc.ski_access": {"label": "리프트 접근 방식", "method": "fact"},
+    "loc.area_fit": {"label": "선호 지역 적합도", "method": "fact"},
     # 주차
     "park.type": {"label": "주차 유형", "method": "fact"},
     "park.distance": {"label": "주차 도보 거리", "method": "fact"},
@@ -99,6 +103,13 @@ INDICATORS: dict[str, dict] = {
     "amen.wifi": {"label": "와이파이", "method": "mentions"},
     "amen.outlets": {"label": "콘센트", "method": "mentions"},
     "amen.elevator": {"label": "엘리베이터", "method": "fact"},
+    "amen.ski_storage": {"label": "스키 보관실", "method": "fact"},
+    # 동굴 객실
+    "cave.genuine": {"label": "진짜 동굴 객실 여부", "method": "fact"},
+    "cave.bookable": {"label": "예약 옵션이 동굴 객실인지", "method": "fact"},
+    # 후기
+    "rev.rating": {"label": "평점(베이지안)", "method": "fact"},
+    "rev.volume": {"label": "후기 수", "method": "fact"},
     # 취소
     "cancel.deadline": {"label": "무료 취소 기한", "method": "fact"},
 }
@@ -240,6 +251,7 @@ def analyse_options(cand: dict, nights: int, fx: FX) -> list[dict]:
             "cancel_text": opt.get("cancel_text"),
             "breakfast_included": opt.get("breakfast_included"),
             "available": opt.get("available", True),
+            "cave": opt.get("cave"),
         })
     return out
 
@@ -379,6 +391,46 @@ def fact_score(ind: str, cand: dict, ctx: dict) -> tuple[float | None, str]:
         table = {"easy": (5.0, "제설된 평탄 도로"), "moderate": (3.0, "완만한 경사·제설 보통"),
                  "hard": (1.0, "급경사·좁은 길·체인 필요")}
         return table.get(v, (None, "정보 없음"))
+    if ind == "loc.ski_access":
+        v = f.get("ski_access")
+        table = {"ski_in_out": (5.0, "스키 인·아웃(숙소에서 바로 슬로프)"), "walk": (4.0, "리프트까지 도보"),
+                 "shuttle": (3.0, "숙소 셔틀로 리프트 이동"), "car": (1.5, "차로 이동(주차 필요)")}
+        return table.get(v, (None, "정보 없음"))
+    if ind == "loc.area_fit":
+        af = ctx.get("area_fit")
+        if not af:
+            return None, "정보 없음(좌표 없음)"
+        return af["score"], af["why"]
+    if ind == "amen.ski_storage":
+        v = f.get("ski_storage")
+        if v is None:
+            return None, "정보 없음"
+        return (5.0, "스키 보관실·락커 있음") if v else (2.0, "스키 보관실 없음")
+    if ind == "cave.genuine":
+        v = f.get("cave")
+        table = {"genuine": (5.0, "암반을 파낸 진짜 동굴 객실"), "partial": (3.0, "일부 객실만 동굴(객실별 확인 필요)"),
+                 "cave_style": (1.0, "석조 건물의 '동굴 스타일' 객실"), "none": (0.0, "일반 객실")}
+        r = table.get(v)
+        if not r:
+            return None, "정보 없음"
+        return r[0], r[1] + (f" — {f['cave_note']}" if f.get("cave_note") else "")
+    if ind == "cave.bookable":
+        ch = ctx.get("chosen_cave")
+        if ch is None:
+            return None, "예약 옵션의 동굴 여부 미확인"
+        return (5.0, "점수에 쓴 예약 옵션 자체가 동굴 객실") if ch else (0.0, "점수에 쓴 예약 옵션은 동굴 객실이 아님")
+    if ind == "rev.rating":
+        r = ctx.get("rating")
+        if not r:
+            return None, "평점 없음"
+        return platform_to_5(r["adj10"]), f"베이지안 평점 {r['adj10']:.2f}/10 (원점수 {r['raw10']:.2f}, 후기 {r['count']}건)"
+    if ind == "rev.volume":
+        r = ctx.get("rating")
+        if not r:
+            return None, "평점 없음"
+        n = r["count"]
+        s = interp(float(n), [(0, 0.0), (10, 1.5), (30, 2.5), (100, 3.5), (300, 4.5), (1000, 5.0)])
+        return s, f"후기 {n:,}건({', '.join(str(p) for p in r['platforms'])})"
     if ind == "park.type":
         v = pk.get("type")
         table = {
@@ -468,7 +520,11 @@ def indicator_list(seg: dict, cfg: dict) -> dict[str, list[str]]:
     for cat, w in weights.items():
         if w <= 0:
             continue
-        inds = list(seg["location_indicators"]) if cat == "location" else list(sets[cat])
+        ov = (seg.get("indicator_overrides") or {}).get(cat)
+        if ov is not None:
+            inds = list(ov)
+        else:
+            inds = list(seg["location_indicators"]) if cat == "location" else list(sets[cat])
         inds += list((seg.get("extra_indicators") or {}).get(cat, []))
         out[cat] = inds
     return out
@@ -519,6 +575,35 @@ def score_indicator(ind: str, cand: dict, ctx: dict, cfg: dict) -> dict:
 
 
 # --------------------------------------------------------------------------- 후보 평가
+def haversine_m(lat1: float, lng1: float, lat2: float, lng2: float) -> int:
+    r = 6371000.0
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp, dl = p2 - p1, math.radians(lng2 - lng1)
+    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return int(round(2 * r * math.asin(math.sqrt(a))))
+
+
+def area_fit(cand: dict, seg: dict) -> dict | None:
+    """구간의 area_rule(피할 지점 반경·선호 지역)로 위치 적합도를 계산한다."""
+    rule = seg.get("area_rule")
+    coord = cand.get("coord") or [None, None]
+    if not rule or coord[0] is None:
+        return None
+    av = rule.get("avoid") or {}
+    d = haversine_m(coord[0], coord[1], av["coord"][0], av["coord"][1]) if av.get("coord") else None
+    text = " ".join(str(x) for x in (cand.get("area"), cand.get("name"), cand.get("address")) if x)
+    pref = bool(rule.get("preferred_regex") and re.search(rule["preferred_regex"], text, re.I))
+    out = {"dist_m": d, "preferred": pref, "excluded": bool(d is not None and d < av.get("within_m", 0))}
+    where = f"{av.get('name', '피할 지점')}에서 직선 {d:,}m" if d is not None else ""
+    if out["excluded"]:
+        out.update(score=0.0, why=f"{where} — {av.get('within_m'):,}m 이내(피할 구역)")
+    elif pref:
+        out.update(score=5.0, why=f"선호 지역({rule.get('preferred_label', '선호 지역')}) · {where}")
+    else:
+        out.update(score=3.0, why=f"선호 지역 밖 · {where}")
+    return out
+
+
 def evaluate(cand: dict, seg: dict, cfg: dict, fx: FX, prior: float) -> dict:
     checkin = dt.date.fromisoformat(seg["checkin"])
     checkout = dt.date.fromisoformat(seg["checkout"])
@@ -527,17 +612,6 @@ def evaluate(cand: dict, seg: dict, cfg: dict, fx: FX, prior: float) -> dict:
     rule = cfg["bed_rule"]
     rating = combined_rating(cand, prior, cfg["bayes"]["m_reviews"])
     opts = analyse_options(cand, nights, fx)
-
-    twin = cheapest(opts, ("two_beds",))
-    twin_chk = None if twin else cheapest(opts, ("needs_check",))
-    twin_like = twin or twin_chk
-    double = cheapest(opts, ("one_bed",))
-    diff = None
-    if twin_like and double:
-        diff = twin_like["price"]["per_night_krw"] - double["price"]["per_night_krw"]
-    decision = bed_decision(diff, rule)
-    if diff is None:
-        decision = "twin_only" if twin_like else ("double_only" if double else "no_compare")
 
     elim, warn = [], []
     over_budget = None
@@ -560,6 +634,26 @@ def evaluate(cand: dict, seg: dict, cfg: dict, fx: FX, prior: float) -> dict:
         if p <= budget["special_cap_per_night_krw"] and special_ok:
             return "special"
         return "over"
+
+    pref = seg.get("prefer_option_flag")  # 예: "cave" — 이 표시가 있는 예약 옵션을 먼저 고른다(예산 안일 때)
+
+    def pick(classes: tuple[str, ...]) -> dict | None:
+        if pref:
+            c = cheapest([o for o in opts if o.get(pref)], classes)
+            if c and within(c["price"]["per_night_krw"]) != "over":
+                return c
+        return cheapest(opts, classes)
+
+    twin = pick(("two_beds",))
+    twin_chk = None if twin else pick(("needs_check",))
+    twin_like = twin or twin_chk
+    double = pick(("one_bed",))
+    diff = None
+    if twin_like and double:
+        diff = twin_like["price"]["per_night_krw"] - double["price"]["per_night_krw"]
+    decision = bed_decision(diff, rule)
+    if diff is None:
+        decision = "twin_only" if twin_like else ("double_only" if double else "no_compare")
 
     # 대표 옵션(점수에 쓰는 가격) 고르기
     basis, chosen = None, None
@@ -630,6 +724,16 @@ def evaluate(cand: dict, seg: dict, cfg: dict, fx: FX, prior: float) -> dict:
         elif n > 0:
             warn.append(f"최근 후기 단발 문제{tag}: {label} {n}건")
 
+    # 위치 규칙(예: 탁심 광장 반경 제외)
+    af = area_fit(cand, seg)
+    if af and af["excluded"]:
+        av_rule = seg["area_rule"]["avoid"]
+        elim.append(f"{av_rule.get('name')} {av_rule.get('within_m'):,}m 이내(직선 {af['dist_m']:,}m) — "
+                    f"{av_rule.get('reason', '위치 조건')}")
+    elif af and not af["preferred"] and seg["area_rule"].get("non_preferred") == "eliminate":
+        elim.append(f"선호 지역({seg['area_rule'].get('preferred_label', '선호 지역')}) 밖 — "
+                    f"{seg['area_rule']['avoid'].get('reason', '위치 조건')}")
+
     # 주차(렌터카 구간)
     if seg.get("car"):
         ptype = ((cand.get("facts") or {}).get("parking") or {}).get("type")
@@ -674,6 +778,8 @@ def evaluate(cand: dict, seg: dict, cfg: dict, fx: FX, prior: float) -> dict:
         "cancel_days": cancel_days(chosen, checkin) if chosen else None,
         "cancel_free_no_deadline": free_cancel_no_deadline(chosen),
         "key_spot": seg.get("key_spot"),
+        "area_fit": af,
+        "chosen_cave": chosen["cave"] if chosen else None,
     }
     weights = cfg["weights"][seg["profile"]]
     cats = {}
@@ -690,7 +796,7 @@ def evaluate(cand: dict, seg: dict, cfg: dict, fx: FX, prior: float) -> dict:
         cats[cat] = {"weight": w, "points": round(pts, 2), "mean5": round(mean5, 3), "indicators": rows}
     coverage = 100.0 * cov_num / cov_den if cov_den else 0.0
     if coverage < cfg["evidence"]["min_coverage_pct"]:
-        warn.append(f"근거 충족률 {coverage:.0f}% < {cfg['evidence']['min_coverage_pct']}% — 최종 추천 제외")
+        warn.append(f"근거 충족률 {_cov(coverage)}% < {cfg['evidence']['min_coverage_pct']}% — 최종 추천 제외")
 
     status = "eliminated" if elim else ("special" if band == "special" else "regular")
     return {
@@ -720,7 +826,8 @@ def evaluate(cand: dict, seg: dict, cfg: dict, fx: FX, prior: float) -> dict:
         },
         "chosen": chosen and {"name": chosen["name"], "bed_text": chosen["bed_text"], "bed_class": chosen["bed"]["class"],
                               "price": chosen["price"], "cancel_free_until": chosen["cancel_free_until"],
-                              "cancel_text": chosen["cancel_text"], "breakfast_included": chosen["breakfast_included"]},
+                              "cancel_text": chosen["cancel_text"], "breakfast_included": chosen["breakfast_included"],
+                              "cave": chosen["cave"]},
         "options": opts,
         "room_types": rt,
         "parking": ((cand.get("facts") or {}).get("parking") or {}) if seg.get("car") else None,
@@ -828,7 +935,11 @@ def rank_segment(evs: list[dict], seg: dict, cfg: dict) -> dict:
             else:
                 e["warnings"].append("침대 1개뿐 — 비교할 트윈 숙소 없음")
     regular = [e for e in evs if e["status"] == "regular"]
-    ok = sorted([e for e in regular if e["coverage_pct"] >= min_cov], key=lambda e: (-e["total"], _price(e), -e["coverage_pct"]))
+    ok_all = sorted([e for e in regular if e["coverage_pct"] >= min_cov],
+                    key=lambda e: (-e["total"], _price(e), -e["coverage_pct"]))
+    req_av = bool(cfg["evidence"].get("require_confirmed_availability"))
+    ok = [e for e in ok_all if _available(e)] if req_av else ok_all
+    unconfirmed = [e for e in ok_all if not _available(e)] if req_av else []
     low_cov = [e for e in regular if e["coverage_pct"] < min_cov]
     picks = []
     if ok:
@@ -848,8 +959,10 @@ def rank_segment(evs: list[dict], seg: dict, cfg: dict) -> dict:
             second, why = ok[1], "차순위(가격·성격 차이가 큰 후보 없음)"
         if second:
             picks.append({"rank": 2, "id": second["id"], "why": why})
-    specials = sorted([e for e in evs if e["status"] == "special" and e["coverage_pct"] >= min_cov],
-                      key=lambda e: -e["total"])
+    specials_all = sorted([e for e in evs if e["status"] == "special" and e["coverage_pct"] >= min_cov],
+                          key=lambda e: -e["total"])
+    specials = [e for e in specials_all if _available(e)] if req_av else specials_all
+    unconfirmed += [e for e in specials_all if e not in specials]
     special_pick = None
     if specials:
         sp = specials[0]
@@ -875,20 +988,39 @@ def rank_segment(evs: list[dict], seg: dict, cfg: dict) -> dict:
     # 부족 시 완화 제안
     relax = []
     if len(picks) < 2:
-        over = [e["over_budget_per_night_krw"] for e in evs if e.get("over_budget_per_night_krw")]
+        over = [e["over_budget_per_night_krw"] for e in evs
+                if e.get("over_budget_per_night_krw") and len(e["eliminated_reasons"]) == 1]  # 예산만이 탈락 사유인 곳
         if over:
             relax.append(f"1박 상한을 {min(over):,}원으로 올리면 예산 초과로 빠진 후보 중 최소 1곳이 다시 들어옵니다.")
         if low_cov:
-            relax.append("근거 충족률 미달 후보: " + ", ".join(f"{e['name']}({e['coverage_pct']:.0f}%)" for e in low_cov)
+            relax.append("근거 충족률 미달 후보: " + ", ".join(f"{e['name']}({_cov(e['coverage_pct'])}%)" for e in low_cov)
                          + " — 후기·사실 정보를 더 모으면 추천 대상이 됩니다.")
         bedx = [e for e in evs if any("트윈 우선" in r for r in e["eliminated_reasons"])]
         if bedx:
             relax.append("침대 1개(같이 자기)를 허용하면 들어오는 후보: " + ", ".join(e["name"] for e in bedx))
+        if unconfirmed:
+            relax.append("예약 가능 여부 미확인 후보: " + ", ".join(e["name"] for e in unconfirmed)
+                         + " — 날짜를 넣어 예약 가능·가격·침대 문구를 확인하면 추천 대상이 됩니다.")
         unk = [e for e in evs if "가격 미확인 — 예산 필터 적용 불가" in e["warnings"]]
         if unk:
             relax.append("가격 미확인 후보: " + ", ".join(e["name"] for e in unk) + " — 날짜 넣은 가격을 확인하면 판정 가능.")
+    # 날짜 조회 대상: 탈락하지 않았고 예약 가능 미확인인 후보를 총점 순으로(충족률 미달 포함 —
+    # 날짜 조회 때 평점·후기·옵션 정보가 함께 채워져 충족률이 오르기 때문)
+    n_targets = int(cfg["evidence"].get("check_targets", 10))
+    targets = sorted([e for e in evs if e["status"] in ("regular", "special") and not _available(e)],
+                     key=lambda e: (-e["total"], _price(e)))[:n_targets] if req_av else []
     return {"picks": picks, "special": special_pick, "low_coverage": [e["id"] for e in low_cov],
+            "unconfirmed": [e["id"] for e in unconfirmed], "check_targets": [e["id"] for e in targets],
             "cross_bed": cross, "relax": relax, "ranked": [e["id"] for e in ok]}
+
+
+def _cov(x: float) -> str:
+    """충족률 표시: 60% 기준 판정과 어긋나지 않게 소수점 아래를 버린다(59.7 → 59)."""
+    return str(int(math.floor(x)))
+
+
+def _available(e: dict) -> bool:
+    return ((e.get("availability") or {}).get("status")) == "available"
 
 
 def _price(e: dict) -> int:
@@ -1021,8 +1153,33 @@ def render_report(cfg: dict, results: dict, segs: list[dict]) -> str:
                     ch = e["chosen"]
                     L.append(f"| {_link(e)} | {e['total']:.1f} | {won(ch and ch['price'] and ch['price']['per_night_krw'])} | "
                              f"{BASIS_LABEL.get(ch['price']['basis'], '미확인') if ch and ch['price'] else '미확인'} | "
-                             f"{e['coverage_pct']:.0f}% | {_missing(e)} | "
+                             f"{_cov(e['coverage_pct'])}% | {_missing(e)} | "
                              + " · ".join(f"[{lab}]({u})" for lab, u in check_links(e, seg, cfg)) + " |")
+                L.append("")
+        unc = [evs[i] for i in rk.get("check_targets", [])]
+        if unc:
+            L.append("### 날짜 조회 대상 — 예약 가능 확인 전 잠정 순위")
+            L.append("")
+            L.append("이 날짜에 예약 가능한지 아직 확인하지 못한 후보를 총점 순으로 보여줍니다. "
+                     "날짜를 넣어 예약 가능·가격·침대 문구를 확인하고(근거 충족률 60% 이상이면) 추천으로 올라갑니다. "
+                     "충족률 미달 후보도 날짜 조회 때 평점·후기가 더 채워지므로 함께 조회합니다.")
+            L.append("")
+            L.append("| 잠정 | 숙소 | 총점 | 1박(원) | 가격 근거 | 침대 | 충족률 | 날짜 넣어 확인 |")
+            L.append("|---|---|---|---|---|---|---|---|")
+            for n, e in enumerate(unc, 1):
+                ch = e["chosen"]
+                tag = " (특별 경험)" if e["status"] == "special" else ""
+                L.append(f"| {n} | {_link(e)}{tag} | {e['total']:.1f} | "
+                         f"{won(ch and ch['price'] and ch['price']['per_night_krw'])} | "
+                         f"{BASIS_LABEL.get(ch['price']['basis'], '미확인') if ch and ch['price'] else '미확인'} | "
+                         f"{_bedlabel(e)} | {_cov(e['coverage_pct'])}%{' ⚠' if e['coverage_pct'] < cfg['evidence']['min_coverage_pct'] else ''} | "
+                         + " · ".join(f"[{lab}]({u})" for lab, u in check_links(e, seg, cfg)) + " |")
+            L.append("")
+            if not rk["picks"]:
+                regs = [e for e in unc if e["status"] != "special"][:2]
+                sps = [e for e in unc if e["status"] == "special"][:1]
+                final_ids += [e["id"] for e in regs + sps if e["id"] not in final_ids]
+                L.append("아래는 잠정 1·2순위" + ("와 특별 경험 후보" if sps else "") + " 상세입니다(예약 가능 미확인).")
                 L.append("")
         # 상세
         for fid in final_ids:
@@ -1051,7 +1208,7 @@ def render_report(cfg: dict, results: dict, segs: list[dict]) -> str:
             notes = "; ".join(e["eliminated_reasons"] + e["warnings"][:3])
             L.append(f"| {_link(e)} | {st} | {e['total']:.1f} | {won(ch and ch['price'] and ch['price']['per_night_krw'])} | "
                      f"{BASIS_LABEL.get(ch['price']['basis'], '미확인') if ch and ch['price'] else '미확인'} | "
-                     f"{_bedlabel(e)} | {e['coverage_pct']:.0f}% | {notes} |")
+                     f"{_bedlabel(e)} | {_cov(e['coverage_pct'])}% | {notes} |")
         L.append("")
         if sr["longlist"]:
             L.append(f"<details><summary>수집한 후보 {len(sr['longlist'])}곳 (심층 평가 전 목록)</summary>")
@@ -1070,7 +1227,7 @@ def render_report(cfg: dict, results: dict, segs: list[dict]) -> str:
     L.append("")
     L.append("| 조합 | 총액 | 1인당 | 가격 근거 |")
     L.append("|---|---|---|---|")
-    for key, label in (("first", "모두 1순위"), ("first_with_reference", "1순위 + 빈 구간 참고 후보"),
+    for key, label in (("first", "모두 1순위"), ("first_with_reference", "1순위 + 빈 구간 잠정 1위"),
                        ("second", "모두 2순위")):
         t = results["totals"].get(key)
         if not t:
@@ -1147,7 +1304,7 @@ def _summary_row(label: str, e: dict) -> str:
     cancel = ch["cancel_free_until"] if ch and ch.get("cancel_free_until") else (ch.get("cancel_text") if ch and ch.get("cancel_text") else "미확인")
     return (f"| {label} | {_link(e)} | **{e['total']:.1f}** | {won(p and p['per_night_krw'])} | "
             f"{won(p and p['total_krw'])} / {local(p)} | {BASIS_LABEL.get(p['basis'], '미확인') if p else '미확인'} | "
-            f"{_bedlabel(e)} | {diff_s} | {park} | {cancel} | {e['coverage_pct']:.0f}% |")
+            f"{_bedlabel(e)} | {diff_s} | {park} | {cancel} | {_cov(e['coverage_pct'])}% |")
 
 
 def _detail(e: dict, seg: dict, cfg: dict) -> list[str]:
@@ -1170,7 +1327,7 @@ def _detail(e: dict, seg: dict, cfg: dict) -> list[str]:
     for cat, c in e["categories"].items():
         det = "; ".join(f"{INDICATORS[k]['label']} {v['score']:.1f} ({v['why']})" for k, v in c["indicators"].items())
         L.append(f"| {CATEGORY_LABELS[cat]} | {c['points']:.1f}/{c['weight']} | {det} |")
-    L.append(f"| **합계** | **{e['total']:.1f}/100** | 근거 충족률 {e['coverage_pct']:.0f}% |")
+    L.append(f"| **합계** | **{e['total']:.1f}/100** | 근거 충족률 {_cov(e['coverage_pct'])}% |")
     L.append("")
     if e.get("room_types"):
         tw = [f"{r['name']}({r['bed_text']})" for r in e["room_types"] if r["class"] == "two_beds"]
@@ -1337,17 +1494,19 @@ def trip_totals(results: dict, cfg: dict) -> dict:
             for sid in missing:
                 sr = results["segments"][sid]
                 evs = {x["id"]: x for x in sr["evaluations"]}
-                lows = sorted((evs[i] for i in sr["ranking"]["low_coverage"]
-                               if evs[i]["chosen"] and evs[i]["chosen"]["price"]), key=lambda x: -x["total"])
+                pool = sr["ranking"].get("check_targets") or sr["ranking"]["low_coverage"]
+                lows = sorted((evs[i] for i in pool
+                               if evs[i]["chosen"] and evs[i]["chosen"]["price"] and evs[i]["status"] == "regular"),
+                              key=lambda x: -x["total"])
                 if lows:
                     add += lows[0]["chosen"]["price"]["total_krw"]
-                    used.append(f"{sid}={lows[0]['name']}(충족률 {lows[0]['coverage_pct']:.0f}%, "
+                    used.append(f"{sid}={lows[0]['name']}(잠정 1위, 충족률 {_cov(lows[0]['coverage_pct'])}%, "
                                 f"{BASIS_LABEL.get(lows[0]['chosen']['price']['basis'])})")
             if used:
                 t = tot + add
                 out["first_with_reference"] = {
                     "total_krw": t, "per_person_krw": krw_round(t / adults),
-                    "basis_note": "참고 — 추천 없는 구간에 충족률 미달 최고점 후보를 넣은 값: " + "; ".join(used)}
+                    "basis_note": "참고 — 추천 없는 구간에 잠정 1위(날짜 조회 전)를 넣은 값: " + "; ".join(used)}
     return out
 
 

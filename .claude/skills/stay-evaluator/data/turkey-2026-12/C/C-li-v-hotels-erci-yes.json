@@ -156,7 +156,9 @@
    "airport_min": 40,
    "airport_mode": "렌터카, 카이세리 공항→테키르 게이트(문화관광부 안내 40분, skiresort.info 약 34분)",
    "snow_access": "moderate",
-   "snow_access_note": "카이세리~스키장 산악도로는 혹한기에도 개방 유지(Hürriyet Daily News). 폭설 직후 체인 필요 가능(예약 사이트 언급, 미검증) → '완만·제설 보통'으로 판정"
+   "snow_access_note": "카이세리~스키장 산악도로는 혹한기에도 개방 유지(Hürriyet Daily News). 폭설 직후 체인 필요 가능(예약 사이트 언급, 미검증) → '완만·제설 보통'으로 판정",
+   "ski_access": "shuttle",
+   "ski_access_source": "Trip.com 시설 목록(Ski gear storage·Ski shuttle·Ski lift)과 리프트 거리로 판정(EST). 스키 인·아웃 여부는 날짜 조회 때 Booking.com 설명으로 재확인"
   },
   "character": [
    "에르지예스 테키르 게이트(스키장 안)"

@@ -1,0 +1,275 @@
+{
+ "id": "D-galata-times-hotel",
+ "segment": "D",
+ "name": "Galata Times Hotel",
+ "area": "Taksim",
+ "type": "hotel",
+ "character": [
+  "Taksim"
+ ],
+ "address": "Evliya Çelebi Mahallesi, Meşrutiyet Caddesi 106/1, Beyoglu, Istanbul, Istanbul Province, 34430, Türkiye",
+ "coord": [
+  41.028189,
+  28.972708
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-38425752/galata-times-boutique-hotel/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.1,
+   "scale": 10,
+   "count": 112,
+   "categories": {
+    "cleanliness": 9.2,
+    "location": 9.2,
+    "service": 8.9,
+    "facilities": 9.1
+   },
+   "positive_reviews": 108,
+   "negative_reviews": 4,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-38425752/galata-times-boutique-hotel/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Executive Room with City View",
+   "bed_text": "1 King bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Executive Suite",
+   "bed_text": "1 King bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Connecting Family Room",
+   "bed_text": "1 Queen bed and 2 Single bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Deluxe Room No View",
+   "bed_text": "2 Single bed or 1 Queen bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Superior Double Room-No View",
+   "bed_text": "1 Double bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Standard Room (Non View)",
+   "bed_text": "1 Double bed",
+   "area": "14m²",
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 82.0,
+    "currency": "USD",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-38425752/galata-times-boutique-hotel/",
+    "note": "From US$82"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "private_bathroom": true,
+  "transit_walk_min": 5,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Private (exclusively for guests) is available Off-site parking, and Charge, €4.00 (approx. US$4.34) Daily. Reservation not needed.",
+   "type": "far_or_uncertain",
+   "reservation": "not_needed"
+  }
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-11] the hotel is very clean and cozy, and the staff are friendly and attentive",
+    "[2026-12-02] very tidy and cozy,"
+   ]
+  },
+  "clean.odor_mold": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-06] 항상 특유의 냄새가 났습니다(어떤 날은 하수구 냄새가 났고"
+   ]
+  },
+  "sleep.darkness": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-04-08] even during the day it's dark due to the view of a wall from the window (room 403)"
+   ]
+  },
+  "bath.drainage": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-06] 항상 특유의 냄새가 났습니다(어떤 날은 하수구 냄새가 났고"
+   ]
+  },
+  "loc.food": {
+   "pos": 14,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-11] excellent location, wonderful views, delicious cuisine, and a very pleasant atmosphere",
+    "[2026-12-02] 1 perfect location to metro station ( no need spend 60-80$ for the taxi)"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-11] the hotel is very clean and cozy, and the staff are friendly and attentive",
+    "[2026-04-08] friendly staff"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 5,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": []
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 7,
+  "winter_count": 0,
+  "skipped_older": 5,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "ru": 4,
+   "en": 1,
+   "zh": 1,
+   "ar": 1
+  },
+  "read_as": {
+   "en": 6,
+   "ko": 1
+  },
+  "tags_used": [
+   "Great location(35건→5)→loc.food",
+   "Delicious breakfast(14건→5)→amen.breakfast",
+   "Convenient location(5건→5)→loc.food"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "240m from metro station (Şişhane), approx. 5 mins on foot",
+  "checkin_policy": {
+   "Check-in": "14:00–16:30",
+   "Check-out": "11:30–12:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Galata Tower",
+    "distance": "420m",
+    "walk_m": "420"
+   },
+   {
+    "name": "Istiklal Avenue",
+    "distance": "1.6 km",
+    "walk_m": "1570"
+   },
+   {
+    "name": "Historic Areas of Istanbul",
+    "distance": "2.0 km",
+    "walk_m": "1960"
+   },
+   {
+    "name": "Bosphorus",
+    "distance": "3.4 km",
+    "walk_m": "3380"
+   },
+   {
+    "name": "Alaturka Hamam",
+    "distance": "180m",
+    "walk_m": "180"
+   },
+   {
+    "name": "Museum Of Illusions Istanbul - İstiklal",
+    "distance": "290m",
+    "walk_m": "290"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Cleanliness",
+    "positive": true,
+    "based_on": 3,
+    "text": "Most users praise the hotel’s high cleanliness standards: rooms are well-maintained with no hair or stains in bathrooms, regular daily cleaning service, and fresh towels/bedding. One user noted a 10/10 cleanliness rating.(based on 3 reviews)"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 4,
+    "text": "Some customers suggest the rooms are small with limited natural light and views of concrete walls, and the property's online images may not accurately reflect the actual accommodations.(based on 4 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Private parking",
+    "label": "Additional charge",
+    "icon": "parking",
+    "info": [
+     "Type: Private (exclusively for guests)",
+     "Location: Off-site parking",
+     "Charges: Charge, €4.00 (approx. US$4.34) Daily",
+     "Reservations: Not required"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 60,
+   "airport_mode": "도보 약 3분(시시하네역까지 직선 99m, 언덕) + 지하철 M2→가이레테페→M11 약 57분 EST",
+   "airport_source": "EST: 시시하네→가이레테페 M2 약 10분 + M2↔M11 환승 12~15분 + M11 약 30분 + 대기(위키백과 M11, 이용기 합산). 탁심 숙소 기준값(55분)에 1정거장 추가"
+  },
+  "analyst": {
+   "noise.nye": {
+    "score": 3.5,
+    "reason": "골목 안쪽 — 공식 인파 지점(탁심·오르타쾨이·해안)에서 떨어짐 · 탁심 광장 직선 1,452m. 근거: istanbul.com 'New Year's Eve in Istanbul'(갈라타 다리·카라쾨이 해안은 새해 야경 관람 지점), In Your Pocket 'New Year's Eve in Istanbul 2026'(탁심은 대규모 인파·경찰 통제)",
+    "tag": "EST"
+   }
+  }
+ }
+}

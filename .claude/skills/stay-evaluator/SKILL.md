@@ -34,6 +34,7 @@ description: 여행 구간별 숙소를 찾아 점수를 매기고, 구간마다
 ## 파일 구성
 ```
 config.yaml                 여행·예산·침대 규칙·배점·구간 정의 (다른 여행은 여기만 바꾼다)
+PC_RUN.md                   클라우드에서 크롬을 못 쓸 때: 사용자 PC 세션에 붙여넣을 날짜 조회 안내
 references/rubric.md        지표별 0~5점 기준, 베이지안·충족률·순위 규칙 설명
 references/mention_keywords.yaml  후기 키워드(영어·한국어, 부정 표현, 심각 문제)
 scripts/fetch_page.py       robots 준수·느린 페이지 가져오기(원본은 data/<trip>/_raw/, git 제외)
@@ -41,6 +42,7 @@ scripts/extract_tripcom.py  Trip.com 숙소·후기 페이지 → 추출 JSON
 scripts/mentions.py         최근 12개월 후기 → 지표별 긍정/부정 언급 수·심각 문제 후보
 scripts/make_candidate.py   추출 JSON → 후보 원자료 JSON(자동 값). 기존 manual 블록은 보존
 scripts/score.py            필터·점수·베이지안·순위·합계 → reports/<trip>/report.md, results.json
+scripts/record.py           브라우저로 날짜 넣어 확인한 값(예약 옵션·매진·평점·사실·후기 수)을 manual 블록에 기록
 data/<trip>/<구간>/*.json   후보 원자료(숙소당 1개). _로 시작하는 파일은 보조 파일
 data/<trip>/<구간>/_longlist.json  수집한 전체 후보 목록(심층 평가 안 한 곳 포함)
 data/<trip>/_notes.yaml     보고서 맨 위·구간별로 붙는 메모(한계·가정)
@@ -65,11 +67,42 @@ tests/                      가짜 예시 데이터로 경계값(5만/10만/15�
   - 보고서의 '날짜 넣어 직접 확인할 링크'를 사용자에게 안내한다.
   - 한계를 `_notes.yaml`에 적는다.
 
+### 0-B. 크롬(브라우저)으로 날짜 조회 — '예약 가능' 확인
+`config.yaml`의 `evidence.require_confirmed_availability: true`이면, 그 날짜에 **예약 가능**하다고 확인한 숙소만 추천에 올라간다. 확인 전 후보는 보고서의 '잠정 순위' 표에만 나온다.
+
+**준비**
+- 사용자 PC의 Claude Code 세션에서 Claude in Chrome(`mcp__claude-in-chrome__*`)이나 데스크톱 앱 내장 브라우저가 켜져 있어야 한다.
+- 도구를 처음 쓰기 전에 `anthropic-skills:chrome-browser` 또는 `anthropic-skills:built-in-browser` 스킬을 읽는다.
+- 로그인·예약·결제·문의 발송은 하지 않는다.
+- 캡차가 나오면 사용자에게 넘기고 기다린다. 우회하지 않는다.
+
+**순서**
+1. **조회 대상을 고른다.** 각 구간의 '잠정 순위' 표와 '근거 충족률 미달' 표 상위 후보를 본다(구간당 8~12곳). 보고서 '날짜 넣어 확인' 링크를 새 탭에서 연다.
+2. **날짜·인원을 맞춘다.** 성인 2·객실 1·해당 날짜인지 화면에서 확인한다. 통화가 원화가 아니면 그 통화 그대로 적는다(score.py가 환산한다).
+3. **예약 가능한 객실을 모두 기록한다.** 옵션마다 아래를 적는다.
+   - 객실 이름
+   - 침대 문구: 화면에 나온 그대로. 예: "2 single beds", "1 double bed or 2 twin beds"
+   - 세금·수수료 포함 총액
+   - 무료 취소 마감일
+   - 조식 포함 여부
+   - 카파도키아는 동굴 객실 여부
+   
+   그다음 `scripts/record.py option`으로 넣는다. 트윈과 더블 옵션을 둘 다 넣어야 차액 규칙이 돈다.
+4. **예약 가능한 객실이 없으면 기록한다.** 매진이거나 그 날짜에 객실이 없으면 `record.py unavailable --status sold_out`. 휴업이면 `--status closed`.
+5. **다른 플랫폼 평점을 넣는다.** Booking.com 평점·후기 수·항목 점수(청결 cleanliness, 위치 location, 직원 service)를 `record.py rating`으로 넣는다. 후기가 적은 숙소(특히 에르지예스)는 근거 충족률이 올라간다.
+6. **후기를 읽어 센다(필요할 때).** 근거가 부족한 지표는 Booking.com 최근 후기를 20건 안팎 읽는다(겨울 후기 우선). 난방·온수·소음·주차 언급을 세어 `record.py mention`으로 넣는다. note에 '어느 사이트 몇 건 중'을 적는다.
+7. **사실 값을 고친다.** 주차 위치·요금, 스키 인·아웃, 셔틀, 엘리베이터 등은 숙소 설명에서 확인해 `record.py fact`로 고친다. 근거 주소는 `--source`에 넣는다.
+8. **다시 계산한다.** `python scripts/score.py`(윈도우) 또는 `python3 scripts/score.py`. 추천에 오른 숙소는 6단계(최종 후보 재확인)를 한다.
+
 ### 1. 설정
 `config.yaml`에서 아래 값을 바꾼다.
 - `trip_id`
 - `fx`: 조사일 환율, 출처 2곳 이상으로 교차 확인
 - `segments`: 날짜·지역·렌터카 여부·profile·핵심 지점 좌표·구간별 확인 사항
+- 구간별 선택 규칙
+  - `prefer_option_flag`: 예. `cave` — 같은 숙소 안에서 동굴 객실 옵션을 먼저 고른다.
+  - `indicator_overrides`: 항목별 지표 목록을 바꾼다.
+  - `area_rule`: 피할 지점 반경(탈락)과 선호 지역(가산)을 정한다.
 
 ### 2. 후보 수집 (구간당 15곳 이상)
 - 목록·지도·검색 결과에서 모은다.

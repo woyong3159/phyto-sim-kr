@@ -1,0 +1,241 @@
+{
+ "id": "D-the-tram-karakoy",
+ "segment": "D",
+ "name": "The Tram Karakoy",
+ "area": "Karakoy",
+ "type": "hotel",
+ "character": [
+  "Karakoy"
+ ],
+ "address": "Müeyyetzade, Kemeraltı Cd. No: 30 D: 1A, Beyoglu, Istanbul, Istanbul Province, 34425, Türkiye",
+ "coord": [
+  41.024938,
+  28.977218
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-133396038/the-tram-karakoy/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 8.7,
+   "scale": 10,
+   "count": 32,
+   "categories": {
+    "cleanliness": 8.8,
+    "location": 8.8,
+    "service": 8.7,
+    "facilities": 8.6
+   },
+   "positive_reviews": 29,
+   "negative_reviews": 3,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-133396038/the-tram-karakoy/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Standard Room",
+   "bed_text": "1 King bed or 2 Single bed",
+   "area": "15m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Room with Galata Tower View",
+   "bed_text": "1 Double bed or 2 Single bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior Room with Terrace",
+   "bed_text": "1 King bed or 2 Single bed",
+   "area": "18m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Room",
+   "bed_text": "1 King bed or 2 Single bed",
+   "area": "18m²",
+   "window": "Has window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 70.0,
+    "currency": "USD",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-133396038/the-tram-karakoy/",
+    "note": "From US$70"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "elevator": true,
+  "transit_walk_min": 14
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 5,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-04] the kettle was unclean and had limescale, and the room was a bit tight for two large suitcases",
+    "[2026-09-24] the room has everything you need and is very clean",
+    "[2026-08-13] the place is clean and the location is great"
+   ]
+  },
+  "clean.bathroom": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-04] the kettle was unclean and had limescale, and the room was a bit tight for two large suitcases"
+   ]
+  },
+  "noise.road": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-03] the air conditioning is quiet"
+   ]
+  },
+  "sleep.pillow_duvet": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-02] bedding was old and blanket sheets did not fit the blanket's exact size"
+   ]
+  },
+  "loc.food": {
+   "pos": 10,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-04] other than that, the facilities, service, and location were all great 👍",
+    "[2026-12-01] beautiful hotel with an excellent location, close to everything"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 4,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-27] the staff's english is quite poor",
+    "[2026-11-04] other than that, the facilities, service, and location were all great 👍",
+    "[2026-08-03] the reception staff were helpful"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 15,
+  "winter_count": 0,
+  "skipped_older": 0,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "zh": 4,
+   "ar": 3,
+   "ru": 3,
+   "en": 4,
+   "tr": 1
+  },
+  "read_as": {
+   "en": 15
+  },
+  "tags_used": [],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "700m from metro station (Şişhane), approx. 14 mins on foot",
+  "checkin_policy": {
+   "Check-in": "14:00–23:00",
+   "Check-out": "00:00–12:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Bosphorus",
+    "distance": "370m",
+    "walk_m": "370"
+   },
+   {
+    "name": "Taksim Square",
+    "distance": "2.2 km",
+    "walk_m": "2220"
+   },
+   {
+    "name": "Galata Tower",
+    "distance": "450m",
+    "walk_m": "450"
+   },
+   {
+    "name": "Historic Areas of Istanbul",
+    "distance": "1.9 km",
+    "walk_m": "1910"
+   },
+   {
+    "name": "Maiden's Tower",
+    "distance": "420m",
+    "walk_m": "420"
+   },
+   {
+    "name": "Golden Horn",
+    "distance": "430m",
+    "walk_m": "430"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Cleanliness",
+    "positive": true,
+    "based_on": 4,
+    "text": "Rooms are consistently described as very clean and well-maintained, with fresh linens and daily cleaning service. Guests appreciate the modern and stylish design, which contributes to a comfortable and pleasant stay.(based on 4 reviews)"
+   },
+   {
+    "title": "Service",
+    "positive": true,
+    "based_on": 1,
+    "text": "The staff is repeatedly praised for being friendly, helpful, and professional. They offer excellent service, including early check-in arrangements and assistance with luggage storage, enhancing the overall guest experience.(based on 1 review)"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 3,
+    "text": "Some customers suggest improvements in service quality, as multiple reviews indicate dissatisfaction with staff professionalism and hospitality.(based on 3 reviews)"
+   }
+  ],
+  "parking_raw": null
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 65,
+   "airport_mode": "도보 약 8분(시시하네역까지 직선 425m, 언덕) + 지하철 M2→가이레테페→M11 약 57분 EST",
+   "airport_source": "EST: 시시하네→가이레테페 M2 약 10분 + M2↔M11 환승 12~15분 + M11 약 30분 + 대기(위키백과 M11, 이용기 합산). 탁심 숙소 기준값(55분)에 1정거장 추가"
+  },
+  "analyst": {
+   "noise.nye": {
+    "score": 3.5,
+    "reason": "골목 안쪽 — 공식 인파 지점(탁심·오르타쾨이·해안)에서 떨어짐 · 탁심 광장 직선 1,510m. 근거: istanbul.com 'New Year's Eve in Istanbul'(갈라타 다리·카라쾨이 해안은 새해 야경 관람 지점), In Your Pocket 'New Year's Eve in Istanbul 2026'(탁심은 대규모 인파·경찰 통제)",
+    "tag": "EST"
+   }
+  }
+ }
+}

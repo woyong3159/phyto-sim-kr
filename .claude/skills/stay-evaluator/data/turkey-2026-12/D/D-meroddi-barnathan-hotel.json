@@ -1,0 +1,359 @@
+{
+ "id": "D-meroddi-barnathan-hotel",
+ "segment": "D",
+ "name": "Meroddi Barnathan Hotel",
+ "area": "Karakoy",
+ "type": "hotel",
+ "character": [
+  "Karakoy"
+ ],
+ "address": "Şahkulu, Tımarcı Sk. No: 1, Beyoglu, Istanbul, Istanbul Province, 34421, Türkiye",
+ "coord": [
+  41.026822,
+  28.974289
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-92672715/meroddi-barnathan-hotel/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.1,
+   "scale": 10,
+   "count": 199,
+   "categories": {
+    "cleanliness": 9.2,
+    "location": 9.5,
+    "service": 8.9,
+    "facilities": 8.7
+   },
+   "positive_reviews": 192,
+   "negative_reviews": 7,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-92672715/meroddi-barnathan-hotel/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Deluxe Double Room",
+   "bed_text": "1 Queen bed",
+   "area": "13m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe King Room",
+   "bed_text": "1 Queen bed",
+   "area": "15m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Executive Suite",
+   "bed_text": "Bedroom 1:1 Queen bed ● Living Room:1 Single bed",
+   "area": "42m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Junior Suite",
+   "bed_text": "1 King bed and 1 Sofa bed",
+   "area": "21m²",
+   "window": "Has window"
+  },
+  {
+   "name": "King Suite With Sea View",
+   "bed_text": "Bedroom 1:1 Queen bed ● Living Room:1 Sofa bed",
+   "area": "40m²",
+   "window": null
+  },
+  {
+   "name": "Sea View Suite",
+   "bed_text": "Bedroom 1:1 Queen bed ● Living Room:1 Sofa bed",
+   "area": "20m²",
+   "window": "Fixed window"
+  },
+  {
+   "name": "Junior Suite With City View",
+   "bed_text": "1 Queen bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Double Room With Galata Tower View",
+   "bed_text": "1 Queen bed",
+   "area": "11m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior Suite with City View",
+   "bed_text": "Bedroom 1:1 Queen bed ● Living Room:1 Single bed",
+   "area": "25m²",
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 87.0,
+    "currency": "USD",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-92672715/meroddi-barnathan-hotel/",
+    "note": "From US$87"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "private_bathroom": true,
+  "transit_walk_min": 5,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Public (not only for guests) is available Off-site parking, and Charge, €12.00 (approx. US$13.01) Daily. Reservation not needed.",
+   "type": "far_or_uncertain",
+   "reservation": "not_needed"
+  }
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 3,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-06-26] the facilities are a bit old, possibly because it's an older building, and there's some dust in the corners",
+    "[2026-09-28] it's very clean, and the staff are friendly and always ready to help",
+    "[2026-06-23] our room was clean and had everything we needed: slippers, bathrobes, a coffee machine, a kettle, and a safe"
+   ]
+  },
+  "noise.road": {
+   "pos": 3,
+   "neg": 8,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-17] there's a big problem: it's too noisy",
+    "[2026-11-28] it is a bit noisy at night,",
+    "[2026-07-30] the downside of the location is the noise if your room windows face the main street instead of the courtyard",
+    "[2026-08-17] if you're not bothered by noise, then this place is a good choice",
+    "[2026-05-10] despite being on the busiest street, peace and quiet are guaranteed"
+   ]
+  },
+  "noise.venues": {
+   "pos": 0,
+   "neg": 3,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-17] we stayed on the second floor, and the bar downstairs was loud every night",
+    "[2026-07-30] there was live music during breakfast, and a great view even from the restaurant on the first floor",
+    "[2026-05-04] the music was often far too loud and continued on until 1:00am in the morning"
+   ]
+  },
+  "noise.night": {
+   "pos": 0,
+   "neg": 6,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-17] we stayed on the second floor, and the bar downstairs was loud every night",
+    "[2026-11-28] it is a bit noisy at night,",
+    "[2026-05-04] the music was often far too loud and continued on until 1:00am in the morning"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-30] hello, the view is amazing, and the carefully selected bed and pillows greatly contribute to a good rest"
+   ]
+  },
+  "sleep.pillow_duvet": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-30] hello, the view is amazing, and the carefully selected bed and pillows greatly contribute to a good rest"
+   ]
+  },
+  "bath.hot_water": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-25 겨울] 밤에는 뜨거운 물이 안 나와요"
+   ]
+  },
+  "loc.food": {
+   "pos": 16,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-05-04] the restaurant was not a great experience as both the service and food was underwhelming",
+    "[2026-09-22] great location, and a charming hotel with a classic feel",
+    "[2026-09-28] the hotel's location is very convenient"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-09] the climb to the hotel is steep,",
+    "[2026-02-18 겨울] 언덕길이 많아서 다리가 좀 아팠"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 6,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-05-04] the restaurant was not a great experience as both the service and food was underwhelming",
+    "[2026-09-28] it's very clean, and the staff are friendly and always ready to help",
+    "[2026-05-04] the staff were friendly and the breakfast is superb"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 12,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-25 겨울] 조식은 정말 맛없어요",
+    "[2026-02-28 겨울] 아침 식사는 별로였",
+    "[2026-06-23] the breakfast was wonderful: cheeses, vegetables, fruits, and all sorts of sweets",
+    "[2026-07-30] there was live music during breakfast, and a great view even from the restaurant on the first floor"
+   ]
+  }
+ },
+ "red_flags": [
+  {
+   "type": "hot_water_failure",
+   "recent_count": 1,
+   "auto": true,
+   "quotes": [
+    "이 호텔은 보행자 거리 안에 있어서 캐리어 끌고 가기엔 나쁘지 않지만, 시설이 정말 최악이에요! 밤에는 뜨거운 물이 안 나와요!! 온수 보일러를 꺼놨더라고요! 믿을 수 있나요? 그리고 에어컨도 고장 났어요!! 조식은 정말 맛없어요! 겉보기엔 평범한 조식인데 한 입 먹을 때마다 토할 것 같았어요. 요구르트는 상했고, 삶은 달걀도 맛없었어요."
+   ]
+  }
+ ],
+ "review_sample": {
+  "count_read": 26,
+  "winter_count": 10,
+  "skipped_older": 1,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "ru": 9,
+   "zh": 14,
+   "tr": 1,
+   "en": 1,
+   "ko": 1
+  },
+  "read_as": {
+   "en": 15,
+   "ko": 11
+  },
+  "tags_used": [
+   "Delicious breakfast(73건→5)→amen.breakfast",
+   "Located downtown(12건→5)→loc.food",
+   "부정 태그: Poor air conditioning(6)"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": [
+   {
+    "indicator": "bath.hot_water",
+    "quote": "[2026-02-25 겨울] 밤에는 뜨거운 물이 안 나와요"
+   }
+  ]
+ },
+ "auto_notes": {
+  "traffic": "250m from metro station (Şişhane), approx. 5 mins on foot",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "Before 12:00",
+   "note2": "Front desk hours: 24/7",
+   "note3": "The host or staff will greet you upon arrival",
+   "note4": "The property will provide check-in details after booking"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Galata Tower",
+    "distance": "210m",
+    "walk_m": "210"
+   },
+   {
+    "name": "Taksim Square",
+    "distance": "1.9 km",
+    "walk_m": "1880"
+   },
+   {
+    "name": "Bosphorus",
+    "distance": "2.8 km",
+    "walk_m": "2840"
+   },
+   {
+    "name": "Historic Areas of Istanbul",
+    "distance": "1.7 km",
+    "walk_m": "1670"
+   },
+   {
+    "name": "Istiklal Avenue",
+    "distance": "3.3 km",
+    "walk_m": "3280"
+   },
+   {
+    "name": "Galata Mevlevihanesi Müzesi",
+    "distance": "170m",
+    "walk_m": "170"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "location",
+    "positive": true,
+    "based_on": 44,
+    "text": "Near Galata Tower with easy access to surrounding facilities, providing rooms and restaurants with beautiful views; breakfast offers various options and live music; vintage interior with good daily cleaning and basic amenities(based on 44 reviews)"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 7,
+    "text": "Some customers suggest fixing malfunctioning noisy air conditioners, improving room cleanliness, ensuring room info and photos match actual accommodation.(based on 7 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Public parking",
+    "label": "Additional charge",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: Off-site parking",
+     "Charges: Charge, €12.00 (approx. US$13.01) Daily",
+     "Reservations: Not required"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 60,
+   "airport_mode": "도보 약 3분(시시하네역까지 직선 109m, 언덕) + 지하철 M2→가이레테페→M11 약 57분 EST",
+   "airport_source": "EST: 시시하네→가이레테페 M2 약 10분 + M2↔M11 환승 12~15분 + M11 약 30분 + 대기(위키백과 M11, 이용기 합산). 탁심 숙소 기준값(55분)에 1정거장 추가"
+  },
+  "analyst": {
+   "noise.nye": {
+    "score": 3.0,
+    "reason": "갈라타 탑 136m — 새해 밤 관광객 인파 가능 · 탁심 광장 직선 1,471m. 근거: istanbul.com 'New Year's Eve in Istanbul'(갈라타 다리·카라쾨이 해안은 새해 야경 관람 지점), In Your Pocket 'New Year's Eve in Istanbul 2026'(탁심은 대규모 인파·경찰 통제)",
+    "tag": "EST"
+   }
+  }
+ }
+}

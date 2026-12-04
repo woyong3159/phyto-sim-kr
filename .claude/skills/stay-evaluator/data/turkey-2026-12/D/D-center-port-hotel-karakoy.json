@@ -1,0 +1,247 @@
+{
+ "id": "D-center-port-hotel-karakoy",
+ "segment": "D",
+ "name": "Center Port Hotel Karakoy",
+ "area": "Karakoy",
+ "type": "hotel",
+ "character": [
+  "Karakoy"
+ ],
+ "address": "Kemankeş Karamustafa Paşa, Mumhane Cd. No: 46-50, Beyoglu, Istanbul, Istanbul Province, 34425, Türkiye",
+ "coord": [
+  41.025818,
+  28.980493
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-126893100/center-port-hotel-karakoy/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.4,
+   "scale": 10,
+   "count": 22,
+   "categories": {
+    "cleanliness": 9.3,
+    "location": 9.5,
+    "service": 9.4,
+    "facilities": 9.3
+   },
+   "positive_reviews": 21,
+   "negative_reviews": 1,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-126893100/center-port-hotel-karakoy/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Triple Room",
+   "bed_text": "1 Queen bed and 1 Single bed",
+   "area": "30m²",
+   "window": "Fixed window"
+  },
+  {
+   "name": "Quadruple Room",
+   "bed_text": "1 Queen bed and 2 Single bed",
+   "area": null,
+   "window": "Fixed window"
+  },
+  {
+   "name": "Double Room With Balcony",
+   "bed_text": "1 Queen bed",
+   "area": null,
+   "window": "Fixed window"
+  },
+  {
+   "name": "Double Room",
+   "bed_text": "2 Single bed",
+   "area": "28m²",
+   "window": "Fixed window"
+  },
+  {
+   "name": "Deluxe Double Or Twin Room",
+   "bed_text": "2 Single bed or 1 Queen bed",
+   "area": "25m²",
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 65.0,
+    "currency": "USD",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-126893100/center-port-hotel-karakoy/",
+    "note": "From US$65"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "transit_walk_min": 15,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Parking()"
+  }
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-03-03 겨울] the hotel is new and very clean",
+    "[2026-04-26] our room was clean and modern with all the facilities and consumables you would expect"
+   ]
+  },
+  "clean.odor_mold": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-31 겨울] no compensation for the unpleasant smell in the room due to the water leak"
+   ]
+  },
+  "bath.drainage": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-31 겨울] in addition, we had a major water leak in the bathroom"
+   ]
+  },
+  "loc.food": {
+   "pos": 7,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-03-03 겨울] and the location is very convenient if you are going to on a cruise trip because it's only 3 mins away from the terminal",
+    "[2025-12-23 겨울] great location close to galata port and many sites"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 6,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-04-26] the staff were friendly and helpful throughout, offering advice on restaurants, offering another hot drink on departure and wheeling our luggage out to our taxi"
+   ]
+  },
+  "staff.problem_solving": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-31 겨울] despite this situation, we were not allowed to move to a different room, and a refund was also refused"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 7,
+  "winter_count": 4,
+  "skipped_older": 6,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 4,
+   "tr": 1,
+   "ru": 1,
+   "de": 1
+  },
+  "read_as": {
+   "en": 7
+  },
+  "tags_used": [
+   "Great location(11건→5)→loc.food",
+   "Great service(5건→5)→staff.friendliness"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "740m from metro station (Şişhane), approx. 15 mins on foot",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "Before 12:00",
+   "note2": "Front desk hours: 24/7",
+   "note3": "The host or staff will greet you upon arrival"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Taksim Square",
+    "distance": "2.1 km",
+    "walk_m": "2130"
+   },
+   {
+    "name": "Bosphorus",
+    "distance": "720m",
+    "walk_m": "720"
+   },
+   {
+    "name": "Galata Tower",
+    "distance": "2.3 km",
+    "walk_m": "2320"
+   },
+   {
+    "name": "Historic Areas of Istanbul",
+    "distance": "1.7 km",
+    "walk_m": "1720"
+   },
+   {
+    "name": "Istiklal Avenue",
+    "distance": "3.2 km",
+    "walk_m": "3200"
+   },
+   {
+    "name": "Istanbul Museum of Modern Art",
+    "distance": "240m",
+    "walk_m": "240"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Room Space",
+    "positive": true,
+    "based_on": 4,
+    "text": "The triple rooms are spacious enough for luggage placement, while the standard double rooms are relatively small with limited storage space.(based on 4 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Parking",
+    "label": "",
+    "icon": "parking",
+    "info": []
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 68,
+   "airport_mode": "도보 약 11분(시시하네역까지 직선 607m, 언덕) + 지하철 M2→가이레테페→M11 약 57분 EST",
+   "airport_source": "EST: 시시하네→가이레테페 M2 약 10분 + M2↔M11 환승 12~15분 + M11 약 30분 + 대기(위키백과 M11, 이용기 합산). 탁심 숙소 기준값(55분)에 1정거장 추가"
+  },
+  "analyst": {
+   "noise.nye": {
+    "score": 3.5,
+    "reason": "골목 안쪽 — 공식 인파 지점(탁심·오르타쾨이·해안)에서 떨어짐 · 탁심 광장 직선 1,312m. 근거: istanbul.com 'New Year's Eve in Istanbul'(갈라타 다리·카라쾨이 해안은 새해 야경 관람 지점), In Your Pocket 'New Year's Eve in Istanbul 2026'(탁심은 대규모 인파·경찰 통제)",
+    "tag": "EST"
+   }
+  }
+ }
+}

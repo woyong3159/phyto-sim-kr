@@ -123,7 +123,9 @@
  "manual": {
   "facts": {
    "airport_min": 35,
-   "airport_mode": "렌터카, 하즐라르(Hacılar) 쪽 접근 EST — 공항과 직선거리가 테키르보다 짧음. 도로 정보 부족"
+   "airport_mode": "렌터카, 하즐라르(Hacılar) 쪽 접근 EST — 공항과 직선거리가 테키르보다 짧음. 도로 정보 부족",
+   "ski_access": "walk",
+   "ski_access_source": "Trip.com 시설 목록(Ski gear storage·Ski shuttle·Ski lift)과 리프트 거리로 판정(EST). 스키 인·아웃 여부는 날짜 조회 때 Booking.com 설명으로 재확인"
   },
   "character": [
    "에르지예스 하즐라르 게이트(스키장 안)"

@@ -285,7 +285,10 @@
    "airport_min": 15,
    "airport_mode": "렌터카, 시내→카이세리 공항 EST(공항이 시내 북쪽 약 5~10km)",
    "snow_access": "moderate",
-   "snow_access_note": "숙소 자체는 시내 평지. 대신 스키장까지 산악도로 약 30~40분(문화관광부: 시내→스키장 30분)을 12/30·12/31 두 번 올라가야 함. 도로는 혹한기에도 개방 유지(Hürriyet), 폭설 직후 체인 가능"
+   "snow_access_note": "숙소 자체는 시내 평지. 대신 스키장까지 산악도로 약 30~40분(문화관광부: 시내→스키장 30분)을 12/30·12/31 두 번 올라가야 함. 도로는 혹한기에도 개방 유지(Hürriyet), 폭설 직후 체인 가능",
+   "ski_access": "shuttle",
+   "ski_storage": true,
+   "ski_access_source": "Trip.com 시설 목록(Ski gear storage·Ski shuttle·Ski lift)과 리프트 거리로 판정(EST). 스키 인·아웃 여부는 날짜 조회 때 Booking.com 설명으로 재확인"
   },
   "character": [
    "카이세리 시내(스키장까지 차로 30~40분)"

@@ -303,7 +303,9 @@
     "fee_krw_per_night": 0,
     "reservation": "not_needed",
     "note": "출처 충돌: Trip.com은 '길가 주차(Off-site)', Hotels.com·Expedia는 '무료 자체 주차(보안)' — 확인 전까지 '불확실'로 둠"
-   }
+   },
+   "cave": "none",
+   "cave_note": "객실 이름·후기에 동굴 언급 없음"
   },
   "ratings_cross_check": [
    {

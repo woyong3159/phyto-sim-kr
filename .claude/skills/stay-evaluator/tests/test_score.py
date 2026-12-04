@@ -412,5 +412,121 @@ class ReviewTextTests(unittest.TestCase):
         self.assertEqual(ex["reviews"][0]["text_ko"], "좋음")
 
 
+SEG_C = next(s for s in CFG["segments"] if s["id"] == "C")
+SEG_D = next(s for s in CFG["segments"] if s["id"] == "D")
+
+
+class SegmentRuleTests(unittest.TestCase):
+    """2026-12-04 요청: B 동굴 가중치, C 스키 가중치, D 탁심 광장 제외, 예약 가능 확인만 추천."""
+
+    def test_new_profiles_sum_100(self):
+        for name in ("car_cave", "ski"):
+            self.assertEqual(sum(CFG["weights"][name].values()), 100)
+        self.assertEqual(SEG_B["profile"], "car_cave")
+        self.assertEqual(SEG_C["profile"], "ski")
+
+    def test_cave_option_preferred_and_scored(self):
+        o1 = opt("Stone Twin", "2 single beds", 90000)
+        o2 = opt("Cave Twin", "2 single beds", 120000, cave=True)
+        c = full_facts(cand("CV", options=[o1, o2]))
+        c["facts"]["cave"] = "genuine"
+        e = ev(c, SEG_B)
+        self.assertEqual(e["chosen"]["name"], "Cave Twin")  # 예산 안이면 동굴 객실을 고른다
+        self.assertEqual(e["categories"]["cave"]["indicators"]["cave.bookable"]["score"], 5.0)
+        self.assertEqual(e["categories"]["cave"]["indicators"]["cave.genuine"]["score"], 5.0)
+        o3 = opt("Cave Twin", "2 single beds", 160000, cave=True)  # 동굴 객실이 예산 초과 → 일반 트윈
+        c2 = full_facts(cand("CV2", options=[o1, o3]))
+        e2 = ev(c2, SEG_B)
+        self.assertEqual(e2["chosen"]["name"], "Stone Twin")
+        self.assertEqual(e2["categories"]["cave"]["indicators"]["cave.bookable"]["evidence"], 0.0)
+
+    def test_ski_segment_indicators(self):
+        c = full_facts(cand("SK", options=[opt("T", "2 single beds", 100000)]))
+        c["facts"].update({"ski_access": "walk", "ski_storage": True, "snow_access": "easy"})
+        e = ev(c, SEG_C)
+        self.assertIn("reviews", e["categories"])
+        self.assertNotIn("value.quality", e["categories"]["value"]["indicators"])  # 이중 계산 방지
+        self.assertEqual(e["categories"]["location"]["indicators"]["loc.ski_access"]["score"], 4.0)
+        self.assertEqual(e["categories"]["amenities"]["indicators"]["amen.ski_storage"]["score"], 5.0)
+        self.assertAlmostEqual(score.fact_score("rev.volume", c, {"rating": {"count": 100, "platforms": ["x"]}})[0], 3.5)
+
+    def test_d_taksim_radius_and_area_fit(self):
+        near = full_facts(cand("NEAR", options=[opt("T", "2 single beds", 100000)], coord=[41.0365, 28.9845]))
+        e = ev(near, SEG_D)
+        self.assertEqual(e["status"], "eliminated")
+        self.assertTrue(any("탁심 광장" in r for r in e["eliminated_reasons"]))
+        kar = full_facts(cand("KAR", options=[opt("T", "2 single beds", 100000)], coord=[41.0225, 28.9770],
+                              area="Karakoy"))
+        e2 = ev(kar, SEG_D)
+        self.assertNotEqual(e2["status"], "eliminated")
+        self.assertEqual(e2["categories"]["location"]["indicators"]["loc.area_fit"]["score"], 5.0)
+        far = full_facts(cand("FAR", options=[opt("T", "2 single beds", 100000)], coord=[41.0100, 28.9550],
+                              area="Laleli"))
+        e3 = ev(far, SEG_D)
+        self.assertEqual(e3["categories"]["location"]["indicators"]["loc.area_fit"]["score"], 3.0)
+        self.assertEqual(e3["status"], "eliminated")  # non_preferred: eliminate
+        self.assertTrue(any("선호 지역" in r for r in e3["eliminated_reasons"]))
+
+    def test_availability_gate(self):
+        a = full_facts(cand("AV", options=[opt("T", "2 single beds", 100000)]))
+        u = full_facts(cand("UN", options=[opt("T", "2 single beds", 90000)]))
+        u["availability"] = {"status": "unknown"}
+        evs = [ev(a), ev(u)]
+        rk = score.rank_segment(evs, SEG_A, CFG)
+        self.assertEqual([p["id"] for p in rk["picks"]], ["AV"])
+        self.assertEqual(rk["unconfirmed"], ["UN"])
+        off = dict(CFG, evidence=dict(CFG["evidence"], require_confirmed_availability=False))
+        rk2 = score.rank_segment([ev(a), ev(u)], SEG_A, off)
+        self.assertEqual(len(rk2["picks"]), 2)
+
+
+class RecordScriptTests(unittest.TestCase):
+    """scripts/record.py: 브라우저로 확인한 값 기록."""
+
+    def setUp(self):
+        import record
+        self.r = record
+        self.tmp = tempfile.TemporaryDirectory()
+        self.data = Path(self.tmp.name)
+        (self.data / "D").mkdir()
+        c = cand("D-x", name="Nabu Hotel", options=[opt("R", None, 50000, basis="reference")])
+        c["availability"] = {"status": "unknown"}
+        c["manual"] = {"options": [opt("T", "2 single beds", 120000, basis="neighbor_dated")]}
+        c["facts"] = {"parking": {"type": "none"}}
+        (self.data / "D" / "D-x.json").write_text(json.dumps(c, ensure_ascii=False), encoding="utf-8")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def load(self):
+        return json.loads((self.data / "D" / "D-x.json").read_text(encoding="utf-8"))
+
+    def test_option_replaces_neighbor_and_sets_available(self):
+        self.r.main(["--data", str(self.data), "option", "--segment", "D", "--hotel", "nabu", "--name", "Std Twin",
+                     "--bed", "2 single beds", "--total", "300000", "--site", "Booking.com",
+                     "--cancel-until", "2026-12-29", "--source", "https://example.invalid"])
+        c = self.load()
+        self.assertEqual(len(c["manual"]["options"]), 1)
+        self.assertEqual(c["manual"]["options"][0]["price"]["basis"], "dated")
+        self.assertEqual(c["manual"]["availability"]["status"], "available")
+        with self.assertRaises(SystemExit):  # 예약 가능 기록을 매진으로 덮으려면 --force
+            self.r.main(["--data", str(self.data), "unavailable", "--segment", "D", "--hotel", "nabu"])
+
+    def test_rating_fact_mention(self):
+        self.r.main(["--data", str(self.data), "rating", "--segment", "D", "--hotel", "D-x", "--platform",
+                     "booking.com", "--score", "8.6", "--count", "412", "--cat", "cleanliness=8.9"])
+        self.r.main(["--data", str(self.data), "fact", "--segment", "D", "--hotel", "nabu", "--key",
+                     "parking.walk_m", "--value", "50"])
+        self.r.main(["--data", str(self.data), "mention", "--segment", "D", "--hotel", "nabu", "--indicator",
+                     "bath.heating", "--pos", "3", "--neg", "1", "--note", "Booking 최근 20건"])
+        c = self.load()
+        self.assertEqual({r["platform"] for r in c["manual"]["ratings"]}, {"example", "booking.com"})
+        self.assertEqual(c["manual"]["facts"]["parking"], {"type": "none", "walk_m": 50})
+        self.assertEqual(c["manual"]["mentions"]["bath.heating"]["pos"], 3)
+        with self.assertRaises(SystemExit):
+            self.r.main(["--data", str(self.data), "fact", "--segment", "D", "--hotel", "zzz", "--key", "a",
+                         "--value", "1"])
+
+
 if __name__ == "__main__":
     unittest.main()

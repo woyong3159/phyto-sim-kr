@@ -1,0 +1,211 @@
+{
+ "id": "D-galata-guest-teori",
+ "segment": "D",
+ "name": "Galata Guest Teori",
+ "area": "Karakoy",
+ "type": "hotel",
+ "character": [
+  "Karakoy"
+ ],
+ "address": "Büyük Hendek Caddesi no.1, Beyoglu, Istanbul, Istanbul Province, 34421, Türkiye",
+ "coord": [
+  41.025614,
+  28.97397
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-125225482/galata-guest-teori/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.1,
+   "scale": 10,
+   "count": 145,
+   "categories": {
+    "cleanliness": 9,
+    "location": 9.1,
+    "service": 9.1,
+    "facilities": 9.1
+   },
+   "positive_reviews": 8,
+   "negative_reviews": null,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-125225482/galata-guest-teori/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Deluxe Studio",
+   "bed_text": "1 king bed",
+   "area": "60m²",
+   "window": null
+  },
+  {
+   "name": "Family Studio Suite, City View",
+   "bed_text": "1 queen bed and 1 king bed",
+   "area": "8.4m²",
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 82.0,
+    "currency": "USD",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-125225482/galata-guest-teori/",
+    "note": "From US$82"
+   }
+  }
+ ],
+ "facts": {
+  "elevator": true,
+  "private_bathroom": true,
+  "transit_walk_min": 8
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 1,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-16] they don't clean the space well",
+    "[2026-03-22] the rooms are clean and functional, and all necessary household and kitchen utensils are available"
+   ]
+  },
+  "clean.bathroom": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-16] poor ventilation creates lots of black mould in the shower and around the window"
+   ]
+  },
+  "clean.odor_mold": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-16] poor ventilation creates lots of black mould in the shower and around the window"
+   ]
+  },
+  "loc.food": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-27] i'd especially like to mention the convenient location, with plenty of sights and cafes nearby",
+    "[2026-03-22] excellent location right next to the galata tower"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-16] the host is great and very helpful"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 6,
+  "winter_count": 0,
+  "skipped_older": 2,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "ru": 2,
+   "tr": 1,
+   "en": 2,
+   "es": 1
+  },
+  "read_as": {
+   "en": 6
+  },
+  "tags_used": [],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "450m from metro station (Şişhane), approx. 8 mins on foot",
+  "checkin_policy": {
+   "Check-in": "After 15:00",
+   "Check-out": "Before 11:00",
+   "note2": "Self check-in: Contact the property for the access code"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Galata Tower",
+    "distance": "<100m",
+    "walk_m": "10"
+   },
+   {
+    "name": "Bosphorus",
+    "distance": "2.7 km",
+    "walk_m": "2670"
+   },
+   {
+    "name": "Historic Areas of Istanbul",
+    "distance": "3.2 km",
+    "walk_m": "3190"
+   },
+   {
+    "name": "Taksim Square",
+    "distance": "4.2 km",
+    "walk_m": "4200"
+   },
+   {
+    "name": "Istiklal Avenue",
+    "distance": "2.7 km",
+    "walk_m": "2670"
+   },
+   {
+    "name": "Alaturka Hamam",
+    "distance": "470m",
+    "walk_m": "470"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Cleanliness",
+    "positive": true,
+    "based_on": 2,
+    "text": "Guests frequently mentioned that the rooms are clean, neat, and well-maintained, as depicted in the photos. The apartments offer a comfortable and cozy atmosphere, allowing guests to feel at home during their stay.(based on 2 reviews)"
+   },
+   {
+    "title": "Facilities",
+    "positive": true,
+    "based_on": 1,
+    "text": "The apartments are well-equipped with kitchen and bathroom amenities, including a washing machine, cooker, and dishwasher. The presence of an elevator is noteworthy in an area where this is rare, enhancing accessibility for guests.(based on 1 review)"
+   }
+  ],
+  "parking_raw": null
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 61,
+   "airport_mode": "도보 약 4분(시시하네역까지 직선 233m, 언덕) + 지하철 M2→가이레테페→M11 약 57분 EST",
+   "airport_source": "EST: 시시하네→가이레테페 M2 약 10분 + M2↔M11 환승 12~15분 + M11 약 30분 + 대기(위키백과 M11, 이용기 합산). 탁심 숙소 기준값(55분)에 1정거장 추가"
+  },
+  "analyst": {
+   "noise.nye": {
+    "score": 3.0,
+    "reason": "갈라타 탑 11m — 새해 밤 관광객 인파 가능 · 탁심 광장 직선 1,593m. 근거: istanbul.com 'New Year's Eve in Istanbul'(갈라타 다리·카라쾨이 해안은 새해 야경 관람 지점), In Your Pocket 'New Year's Eve in Istanbul 2026'(탁심은 대규모 인파·경찰 통제)",
+    "tag": "EST"
+   }
+  }
+ }
+}

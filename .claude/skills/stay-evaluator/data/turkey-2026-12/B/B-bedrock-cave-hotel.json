@@ -242,7 +242,9 @@
  "manual": {
   "facts": {
    "balloon_pickup": true,
-   "balloon_pickup_note": "열기구 업체 상품의 호텔 픽업 구역에 괴레메 포함(Civitatis·Headout 상품 안내). 업체마다 다르고, 차가 못 들어가는 골목은 가까운 지점에서 픽업 — 예약 시 숙소 이름으로 확인"
+   "balloon_pickup_note": "열기구 업체 상품의 호텔 픽업 구역에 괴레메 포함(Civitatis·Headout 상품 안내). 업체마다 다르고, 차가 못 들어가는 골목은 가까운 지점에서 픽업 — 예약 시 숙소 이름으로 확인",
+   "cave": "partial",
+   "cave_note": "객실 6종 중 동굴 2종(Superior Cave Room, Deluxe Cave Jakuzi), 나머지 Stone 객실. 후기 언급 없음"
   }
  }
 }

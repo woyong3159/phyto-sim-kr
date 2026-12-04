@@ -1,2 +1,3 @@
 data/*/_raw/
+data/*/_extract/
 __pycache__/

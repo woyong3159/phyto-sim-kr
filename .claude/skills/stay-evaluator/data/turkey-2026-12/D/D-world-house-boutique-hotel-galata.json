@@ -1,0 +1,284 @@
+{
+ "id": "D-world-house-boutique-hotel-galata",
+ "segment": "D",
+ "name": "World House Boutique Hotel Galata",
+ "area": "Karakoy",
+ "type": "hotel",
+ "character": [
+  "Karakoy"
+ ],
+ "address": "Sahkulu, Galip Dede Cd. No: 85/A, Beyoglu, Istanbul, Istanbul Province, 34420, Türkiye",
+ "coord": [
+  41.026657,
+  28.974584
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-68261094/world-house-boutique-hotel-galata/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.5,
+   "scale": 10,
+   "count": 105,
+   "categories": {
+    "cleanliness": 9.5,
+    "location": 9.5,
+    "service": 9.5,
+    "facilities": 9.5
+   },
+   "positive_reviews": 104,
+   "negative_reviews": 1,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-68261094/world-house-boutique-hotel-galata/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Deluxe Suite",
+   "bed_text": "Bedroom 1:1 King bed ● Living Room:1 Sofa bed",
+   "area": "50m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior Room",
+   "bed_text": "1 Queen bed or 1 Single bed",
+   "area": "30m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Attic Room With Balcony",
+   "bed_text": "1 Sofa bed and 1 King bed",
+   "area": "45m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Room",
+   "bed_text": "1 Queen bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Room",
+   "bed_text": "1 Queen bed",
+   "area": "24m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Partial Sea View Balcony Room",
+   "bed_text": "1 Queen bed",
+   "area": "24m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Suite, 2 Bedrooms, Connecting Rooms, City View",
+   "bed_text": "Bedroom 1:1 Queen bed ● Bedroom 2:1 Queen bed",
+   "area": "45m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Panoramic Room, 2 Bedrooms, Terrace, Sea View",
+   "bed_text": "Bedroom 1:1 Queen bed ● Bedroom 2:1 Queen bed",
+   "area": "55m²",
+   "window": "Has window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 100.0,
+    "currency": "USD",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-68261094/world-house-boutique-hotel-galata/",
+    "note": "From US$100"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "private_bathroom": true,
+  "transit_walk_min": 5,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Public (not only for guests) is available Off-site parking, and Charge, €10.00 (approx. US$10.84) Daily. Reservation not needed.",
+   "type": "far_or_uncertain",
+   "reservation": "not_needed"
+  }
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 3,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-15 겨울] cosy, clean and soundproof to the crowds outside",
+    "[2026-08-08] the rooms are so clean, and the design is very well thought out, we loved the attention to detail and comfort we had during our stay"
+   ]
+  },
+  "sleep.room_temp": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-06] ac and hot water worked perfectly"
+   ]
+  },
+  "bath.hot_water": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-06] ac and hot water worked perfectly"
+   ]
+  },
+  "loc.food": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-08] this is also the perfect location - couldn't have asked for better spot for our first time to istanbul",
+    "[2026-07-17] great central location for exploring the city, wonderful staff and lovely accommodations"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-16] 4th floor was not easy to climb up everytime ^^"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 4,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-15 겨울] very friendly and caring staff and an awesome coffee shop",
+    "[2026-08-12] very helpful staff"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 6,
+  "winter_count": 1,
+  "skipped_older": 4,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 6
+  },
+  "read_as": {
+   "en": 6
+  },
+  "tags_used": [],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "260m from metro station (Şişhane), approx. 5 mins on foot",
+  "checkin_policy": {
+   "Check-in": "14:00–24:00",
+   "Check-out": "12:00–12:30",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Galata Tower",
+    "distance": "180m",
+    "walk_m": "180"
+   },
+   {
+    "name": "Taksim Square",
+    "distance": "1.9 km",
+    "walk_m": "1850"
+   },
+   {
+    "name": "Bosphorus",
+    "distance": "2.8 km",
+    "walk_m": "2810"
+   },
+   {
+    "name": "Historic Areas of Istanbul",
+    "distance": "1.6 km",
+    "walk_m": "1570"
+   },
+   {
+    "name": "Istiklal Avenue",
+    "distance": "3.3 km",
+    "walk_m": "3250"
+   },
+   {
+    "name": "Galata Mevlevihanesi Müzesi",
+    "distance": "180m",
+    "walk_m": "180"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Location",
+    "positive": true,
+    "based_on": 3,
+    "text": "Situated in a very central area, close to Galata Tower, shops, restaurants and various attractions. Many users highlighted its convenient location for exploring Istanbul.(based on 3 reviews)"
+   },
+   {
+    "title": "Rooms",
+    "positive": true,
+    "based_on": 1,
+    "text": "Clean, some with balconies offering views of Galata Tower. Spacious in some cases, while others note rooms are small but still good. Also, soundproofing ensures minimal street noise.(based on 1 review)"
+   },
+   {
+    "title": "Staff",
+    "positive": true,
+    "based_on": 2,
+    "text": "Very friendly, helpful and welcoming, providing good service and useful recommendations for local places.(based on 2 reviews)"
+   },
+   {
+    "title": "Facilities",
+    "positive": true,
+    "based_on": 3,
+    "text": "Has a coffee shop downstairs, offers coffee, water and tea in rooms, and is in a lively neighborhood with many amenities(based on 3 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Public parking",
+    "label": "Additional charge",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: Off-site parking",
+     "Charges: Charge, €10.00 (approx. US$10.84) Daily",
+     "Reservations: Not required"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 60,
+   "airport_mode": "도보 약 3분(시시하네역까지 직선 137m, 언덕) + 지하철 M2→가이레테페→M11 약 57분 EST",
+   "airport_source": "EST: 시시하네→가이레테페 M2 약 10분 + M2↔M11 환승 12~15분 + M11 약 30분 + 대기(위키백과 M11, 이용기 합산). 탁심 숙소 기준값(55분)에 1정거장 추가"
+  },
+  "analyst": {
+   "noise.nye": {
+    "score": 3.0,
+    "reason": "갈라타 탑 124m — 새해 밤 관광객 인파 가능 · 탁심 광장 직선 1,470m. 근거: istanbul.com 'New Year's Eve in Istanbul'(갈라타 다리·카라쾨이 해안은 새해 야경 관람 지점), In Your Pocket 'New Year's Eve in Istanbul 2026'(탁심은 대규모 인파·경찰 통제)",
+    "tag": "EST"
+   }
+  }
+ }
+}

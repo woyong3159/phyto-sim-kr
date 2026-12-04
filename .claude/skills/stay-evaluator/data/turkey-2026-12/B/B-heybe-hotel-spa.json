@@ -294,7 +294,9 @@
     "note": "Trip.com '무료 자체 주차' + Hotels.com '호텔 내 무료 셀프 주차' 일치",
     "winter_access": "easy",
     "winter_access_note": "2026-03 후기: 평지에 위치(언덕길 없음)"
-   }
+   },
+   "cave": "none",
+   "cave_note": "석조(Stone) 객실. 후기 2026-11-27 'If you don't want to stay in a cave hotel… consider this place'"
   },
   "ratings_cross_check": [
    {

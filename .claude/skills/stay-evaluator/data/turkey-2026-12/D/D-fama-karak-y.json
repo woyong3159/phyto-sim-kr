@@ -1,0 +1,269 @@
+{
+ "id": "D-fama-karak-y",
+ "segment": "D",
+ "name": "Fama Karaköy",
+ "area": "Karakoy",
+ "type": "hotel",
+ "character": [
+  "Karakoy"
+ ],
+ "address": "Kemankeş Karamustafa Paşa, Arşın Sk, Beyoglu, Istanbul, Istanbul Province, 34425, Türkiye",
+ "coord": [
+  41.023486,
+  28.97592
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-81136764/fama-karaky/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.2,
+   "scale": 10,
+   "count": 41,
+   "categories": {
+    "cleanliness": 9.2,
+    "location": 9.2,
+    "service": 9.4,
+    "facilities": 9.2
+   },
+   "positive_reviews": 40,
+   "negative_reviews": 1,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-81136764/fama-karaky/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Standard Room, 1 Queen Bed, Terrace",
+   "bed_text": "1 Queen bed",
+   "area": "14m²",
+   "window": null
+  },
+  {
+   "name": "Standard Twin Room",
+   "bed_text": "2 Single bed",
+   "area": "14m²",
+   "window": null
+  },
+  {
+   "name": "Standard Queen Room",
+   "bed_text": "1 Queen bed",
+   "area": "14m²",
+   "window": null
+  },
+  {
+   "name": "Deluxe Queen Room with Terrace",
+   "bed_text": "1 Queen bed",
+   "area": "17m²",
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 71.0,
+    "currency": "USD",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-81136764/fama-karaky/",
+    "note": "From US$71"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "private_bathroom": true,
+  "transit_walk_min": 15,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Parking is available Off-site parking.",
+   "type": "far_or_uncertain"
+  }
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 3,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-23] the hotel was clean and the staff quite friendly,",
+    "[2026-11-01] 침구와 수건이 매우 깨끗하고"
+   ]
+  },
+  "clean.bedding": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-01] 침구와 수건이 매우 깨끗하고"
+   ]
+  },
+  "clean.odor_mold": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-01] 이스탄불의 많은 호텔처럼 하수구 냄새나 곰팡이 냄새가 나지 않습니다"
+   ]
+  },
+  "noise.road": {
+   "pos": 2,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-01] 6시부터 엄청나게 시끄럽습니다",
+    "[2026-10-12] quiet and cozy",
+    "[2026-09-17] 호텔 자체는 조용한 곳에 위치해 있어요"
+   ]
+  },
+  "noise.neighbors": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-17] 옆방 소리가 전혀 안 들렸어요"
+   ]
+  },
+  "bath.drainage": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-01] 이스탄불의 많은 호텔처럼 하수구 냄새나 곰팡이 냄새가 나지 않습니다"
+   ]
+  },
+  "loc.food": {
+   "pos": 8,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-12] the location is convenient, close to both the embankment and the center",
+    "[2026-11-01] 모든 곳이 가까워 정말 좋은 위치입니다"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 3,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-23] the hotel was clean and the staff quite friendly,",
+    "[2026-07-25] the staff is excellent and friendly"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 6,
+  "winter_count": 0,
+  "skipped_older": 5,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 1,
+   "it": 1,
+   "fr": 1,
+   "ru": 3
+  },
+  "read_as": {
+   "en": 4,
+   "ko": 2
+  },
+  "tags_used": [
+   "Great location(10건→5)→loc.food"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "760m from metro station (Şişhane), approx. 15 mins on foot",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "Before 12:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Bosphorus",
+    "distance": "240m",
+    "walk_m": "240"
+   },
+   {
+    "name": "Galata Tower",
+    "distance": "510m",
+    "walk_m": "510"
+   },
+   {
+    "name": "Maiden's Tower",
+    "distance": "240m",
+    "walk_m": "240"
+   },
+   {
+    "name": "Taksim Square",
+    "distance": "2.4 km",
+    "walk_m": "2430"
+   },
+   {
+    "name": "Golden Horn",
+    "distance": "480m",
+    "walk_m": "480"
+   },
+   {
+    "name": "Historic Areas of Istanbul",
+    "distance": "2.6 km",
+    "walk_m": "2620"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Free Amenities",
+    "positive": true,
+    "based_on": 3,
+    "text": "Guests can enjoy complimentary items including water, tea, coffee and homemade baked goods during their stay, with no extra charges for these daily offerings.(based on 3 reviews)"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 1,
+    "text": "Some customers suggest hotels should prepare quilts or pillows promptly on check-in, fix faulty TV remotes, improve lost item handling, and train staff to communicate politely and professionally.(based on 1 review)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Parking",
+    "label": "Additional charge",
+    "icon": "parking",
+    "info": [
+     "Location: Off-site parking"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 66,
+   "airport_mode": "도보 약 9분(시시하네역까지 직선 504m, 언덕) + 지하철 M2→가이레테페→M11 약 57분 EST",
+   "airport_source": "EST: 시시하네→가이레테페 M2 약 10분 + M2↔M11 환승 12~15분 + M11 약 30분 + 대기(위키백과 M11, 이용기 합산). 탁심 숙소 기준값(55분)에 1정거장 추가"
+  },
+  "analyst": {
+   "noise.nye": {
+    "score": 3.0,
+    "reason": "카라쾨이 해안·술집가 — 새해 밤 술집 소음·관람 인파 가능 · 탁심 광장 직선 1,704m. 근거: istanbul.com 'New Year's Eve in Istanbul'(갈라타 다리·카라쾨이 해안은 새해 야경 관람 지점), In Your Pocket 'New Year's Eve in Istanbul 2026'(탁심은 대규모 인파·경찰 통제)",
+    "tag": "EST"
+   }
+  }
+ }
+}

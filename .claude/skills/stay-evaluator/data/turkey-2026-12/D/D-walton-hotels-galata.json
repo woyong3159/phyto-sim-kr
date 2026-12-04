@@ -1,0 +1,365 @@
+{
+ "id": "D-walton-hotels-galata",
+ "segment": "D",
+ "name": "Walton Hotels Galata",
+ "area": "Karakoy",
+ "type": "hotel",
+ "character": [
+  "Karakoy"
+ ],
+ "address": "Bereketzade Mahallesi Bankalar Caddesi, Şair Eşref Paşa Sk. No: 4, Beyoglu, Istanbul, Istanbul Province, 34724, Türkiye",
+ "coord": [
+  41.025872,
+  28.972358
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-4971192/walton-hotels-galata/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.1,
+   "scale": 10,
+   "count": 115,
+   "categories": {
+    "cleanliness": 9.2,
+    "location": 9.4,
+    "service": 9,
+    "facilities": 8.7
+   },
+   "positive_reviews": 111,
+   "negative_reviews": 4,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-4971192/walton-hotels-galata/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Family Connecting (No Window)",
+   "bed_text": "2 Queen bed",
+   "area": "30m²",
+   "window": "No window"
+  },
+  {
+   "name": "Deluxe Room",
+   "bed_text": "1 Queen bed",
+   "area": "26m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Economy Double Room-No Window",
+   "bed_text": "1 Queen bed",
+   "area": "15m²",
+   "window": "No window"
+  },
+  {
+   "name": "Superior Room",
+   "bed_text": "1 Queen bed",
+   "area": "26m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Double Bed Room(Extra Bed)",
+   "bed_text": "1 Queen bed and 1 Single bed",
+   "area": "32m²",
+   "window": "No window"
+  },
+  {
+   "name": "Junior Suite (Annex Building)",
+   "bed_text": "1 Queen bed",
+   "area": "25m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Economy Room - Annex Building (No Window)",
+   "bed_text": "1 Queen bed",
+   "area": "15m²",
+   "window": "No window"
+  },
+  {
+   "name": "Deluxe Single",
+   "bed_text": "1 King bed",
+   "area": "32m²",
+   "window": "Has window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 33.0,
+    "currency": "USD",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-4971192/walton-hotels-galata/",
+    "note": "From US$33"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "transit_walk_min": 9,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Public (not only for guests) is available Off-site parking. Reservation not possible"
+  }
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 5,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-18] it was clean, and cleaned daily",
+    "[2026-08-07] my room was spotlessly clean, well-maintained, and very comfortable"
+   ]
+  },
+  "clean.bedding": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-01-04 겨울] 깨끗한 침대와 수건도 인상적이었고요",
+    "[2026-11-19] clean, comfortable bedding and can't beat the location"
+   ]
+  },
+  "noise.road": {
+   "pos": 4,
+   "neg": 3,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-03] the only thing i wouldn't recommend is the top floor, as you can hear noise from the furniture on the terrace",
+    "[2026-06-11] it can get a little noisy in the evenings,",
+    "[2026-04-11] 마지막 날에는 엘리베이터가 고장 나서 특히 더 시끄러웠",
+    "[2026-08-07] the atmosphere was extremely peaceful and quiet, making it the perfect place to rest and unwind",
+    "[2026-08-03] very convenient location on a quiet street"
+   ]
+  },
+  "noise.night": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-13] tucked away on a side street, so it was quiet and comfortable for sleeping at night"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 10,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-03] the bed was moderately soft, and the bedding was very pleasant, which is important to me",
+    "[2026-07-19] the room felt very cozy and home-like, with a comfortable bed and pillows"
+   ]
+  },
+  "sleep.pillow_duvet": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-19] the room felt very cozy and home-like, with a comfortable bed and pillows"
+   ]
+  },
+  "bath.pressure": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-18] as for the downsides, the hot water in the shower was difficult to regulate, probably due to low pressure"
+   ]
+  },
+  "bath.hot_water": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-18] as for the downsides, the hot water in the shower was difficult to regulate, probably due to low pressure"
+   ]
+  },
+  "loc.food": {
+   "pos": 12,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-09] hotels is very  good location from galata tower and lovely  viwe over the river and sunset  time",
+    "[2026-08-03] very convenient location on a quiet street"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 3,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-19] we had to walk uphill with our suitcases in the heat to the nearest metro station (a 10-minute walk)",
+    "[2026-12-02] it was located uphill and very difficult for taxi to pick up from hotel",
+    "[2026-06-23] 기차나 배로 도착할 경우 매우 가파른 언덕길을 짐을 끌고 올라가야 해서 이동이 다소 불편합니다"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 3,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-09] only manageer or myb receptionist not good behaviour his not friendly supporting all pic i click from roof top",
+    "[2026-08-07] a huge thank you to the staff, who were exceptionally friendly, helpful, and always ready to assist with a smile",
+    "[2026-07-19] the staff were incredibly friendly and spoke excellent english"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 7,
+   "neg": 3,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-12-02] breakfast is at best mediocre",
+    "[2026-11-26] it should be much better for example , slippers and some stuff must be put in advance , breakfast is not delicious i don't think so it worth",
+    "[2026-05-12] most importantly the breakfast is phenomenal, super tasty and healthy",
+    "[2026-08-07] not least, the breakfast was outstanding—a great variety of delicious and fresh options to start the day",
+    "[2026-08-21] breakfast is good 👍🏻"
+   ]
+  }
+ },
+ "red_flags": [
+  {
+   "type": "safety",
+   "recent_count": 1,
+   "auto": true,
+   "quotes": [
+    "처음에는 괜찮다고 생각했는데, 그들의 실수를 우리에게 떠넘기기 시작하면서 생각이 바뀌었습니다. 체크인할 때 방에 수건이 하나밖에 없었지만, 아내만 쓸 거라서 그냥 넘어갔습니다. 다음 날 체크아웃하면서 짐 보관소에 짐을 맡겨도 되냐고 물었고, 흔쾌히 허락해 주었습니다. 4~5시간 후에 짐을 찾으러 갔더니, 수건이 네 개나 놓여 있다는 걸 알고 있냐고 묻더군요. 하나밖에 없다고 했더니, 직원들이 가져다 놓은 거라고 했습니다. 하지"
+   ]
+  }
+ ],
+ "review_sample": {
+  "count_read": 22,
+  "winter_count": 3,
+  "skipped_older": 6,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 8,
+   "ru": 10,
+   "th": 1,
+   "de": 1,
+   "tr": 2
+  },
+  "read_as": {
+   "en": 15,
+   "ko": 7
+  },
+  "tags_used": [
+   "Delicious breakfast(27건→5)→amen.breakfast",
+   "Convenient location(21건→5)→loc.food",
+   "Comfortable bed(8건→5)→sleep.mattress"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "470m from metro station (Şişhane), approx. 9 mins on foot",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "Before 12:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Galata Tower",
+    "distance": "190m",
+    "walk_m": "190"
+   },
+   {
+    "name": "Bosphorus",
+    "distance": "720m",
+    "walk_m": "720"
+   },
+   {
+    "name": "Historic Areas of Istanbul",
+    "distance": "3.1 km",
+    "walk_m": "3100"
+   },
+   {
+    "name": "Taksim Square",
+    "distance": "4.1 km",
+    "walk_m": "4110"
+   },
+   {
+    "name": "Istiklal Avenue",
+    "distance": "2.6 km",
+    "walk_m": "2580"
+   },
+   {
+    "name": "Alaturka Hamam",
+    "distance": "400m",
+    "walk_m": "400"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Location",
+    "positive": true,
+    "based_on": 1,
+    "text": "The hotel is in a strategic location, close to Galata Tower and public transport like Sishane metro. It's situated in a quiet street, making it convenient for exploring Istanbul's attractions while providing a peaceful environment.(based on 1 review)"
+   },
+   {
+    "title": "Service Quality",
+    "positive": true,
+    "based_on": 1,
+    "text": "Guests consistently praise the friendly and helpful staff who provide excellent service, often going above and beyond to ensure a comfortable stay. English-speaking staff and complimentary drinks are appreciated touches.(based on 1 review)"
+   },
+   {
+    "title": "Breakfast",
+    "positive": true,
+    "based_on": 1,
+    "text": "Breakfast receives high marks for its variety and deliciousness, with many guests enjoying the fresh and plentiful options. It's served on a rooftop terrace offering views of the city and Galata Tower.(based on 1 review)"
+   },
+   {
+    "title": "Room Comfort and Cleanliness",
+    "positive": true,
+    "based_on": null,
+    "text": "Rooms are described as clean, comfortable, and well-maintained. Guests appreciate the attention to detail, with amenities like fresh towels available on request and cozy bedding."
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 4,
+    "text": "Some customers suggest improving the accuracy of room interior photos online, enhancing the quality of breakfast offerings, and addressing soundproofing issues for a better guest experience.(based on 4 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Public parking",
+    "label": "Off-site",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Reservations: Reservation not possible"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 61,
+   "airport_mode": "도보 약 4분(시시하네역까지 직선 232m, 언덕) + 지하철 M2→가이레테페→M11 약 57분 EST",
+   "airport_source": "EST: 시시하네→가이레테페 M2 약 10분 + M2↔M11 환승 12~15분 + M11 약 30분 + 대기(위키백과 M11, 이용기 합산). 탁심 숙소 기준값(55분)에 1정거장 추가"
+  },
+  "analyst": {
+   "noise.nye": {
+    "score": 3.0,
+    "reason": "갈라타 탑 149m — 새해 밤 관광객 인파 가능 · 탁심 광장 직선 1,657m. 근거: istanbul.com 'New Year's Eve in Istanbul'(갈라타 다리·카라쾨이 해안은 새해 야경 관람 지점), In Your Pocket 'New Year's Eve in Istanbul 2026'(탁심은 대규모 인파·경찰 통제)",
+    "tag": "EST"
+   }
+  }
+ }
+}

@@ -1,11 +1,218 @@
 [
  {
+  "name": "The Wilson Galata Hotel",
+  "area": "Karakoy",
+  "rating": "7.9 (trip.com, 103건)",
+  "ref_price": "USD 36 참고가",
+  "deep": false,
+  "note": "평점 7.9·트윈 객실 유형 없음",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-11106518/beytul-galata/"
+ },
+ {
+  "name": "Galata Guest Teori",
+  "area": "Karakoy",
+  "rating": "9.1 (trip.com, 145건)",
+  "ref_price": "USD 82 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-125225482/galata-guest-teori/"
+ },
+ {
+  "name": "Center Port Hotel Karakoy",
+  "area": "Karakoy",
+  "rating": "9.4 (trip.com, 22건)",
+  "ref_price": "USD 65 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-126893100/center-port-hotel-karakoy/"
+ },
+ {
+  "name": "The Tram Karakoy",
+  "area": "Karakoy",
+  "rating": "8.7 (trip.com, 32건)",
+  "ref_price": "USD 70 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-133396038/the-tram-karakoy/"
+ },
+ {
+  "name": "The Galata Istanbul Hotel - MGallery",
+  "area": "Karakoy",
+  "rating": "8.6 (trip.com, 61건)",
+  "ref_price": "USD 121 참고가",
+  "deep": false,
+  "note": "예산 초과 가능성 큼(참고가 US$121 ≈ 159,684원)",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-15155641/the-galata-istanbul-hotel-mgallery-by-sofitel/"
+ },
+ {
+  "name": "Twins Rooms",
+  "area": "Karakoy",
+  "rating": "0 (trip.com, 0건)",
+  "ref_price": "미확인",
+  "deep": false,
+  "note": "Trip.com 평점·객실 정보 없음",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-22924279/twins-rooms/"
+ },
+ {
+  "name": "Duo Galata Hotel",
+  "area": "Karakoy",
+  "rating": "8.5 (trip.com, 48건)",
+  "ref_price": "USD 42 참고가",
+  "deep": false,
+  "note": "트윈 객실 유형 없음",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-2499321/duo-galata-hotel/"
+ },
+ {
+  "name": "10 Karakoy Istanbul",
+  "area": "Karakoy",
+  "rating": "9.0 (trip.com, 187건)",
+  "ref_price": "USD 95 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-2945907/10-karakoy-istanbul/"
+ },
+ {
+  "name": "Galata Times Hotel",
+  "area": "Taksim",
+  "rating": "9.1 (trip.com, 112건)",
+  "ref_price": "USD 82 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-38425752/galata-times-boutique-hotel/"
+ },
+ {
+  "name": "Meroddi La Porta Hotel",
+  "area": "Karakoy",
+  "rating": "8.8 (trip.com, 70건)",
+  "ref_price": "USD 56 참고가",
+  "deep": false,
+  "note": "트윈 객실 유형 없음(더블만)",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-47203131/meroddi-la-porta-hotel/"
+ },
+ {
+  "name": "Hotel des Arts Galata",
+  "area": "Karakoy",
+  "rating": "9.3 (trip.com, 41건)",
+  "ref_price": "USD 61 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-47591530/hotel-des-arts-istanbul/"
+ },
+ {
+  "name": "Galatahan Hotel Istanbul Karakoy",
+  "area": "Karakoy",
+  "rating": "8.3 (trip.com, 234건)",
+  "ref_price": "USD 42 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-48637544/galatahan-hotel-istanbul-karakoy/"
+ },
+ {
+  "name": "Walton Hotels Galata",
+  "area": "Karakoy",
+  "rating": "9.1 (trip.com, 115건)",
+  "ref_price": "USD 33 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-4971192/walton-hotels-galata/"
+ },
+ {
+  "name": "Galata's Hotel",
+  "area": "Karakoy",
+  "rating": "8.9 (trip.com, 116건)",
+  "ref_price": "USD 136 참고가",
+  "deep": false,
+  "note": "예산 초과(참고가 US$136 ≈ 179,479원)",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-50330510/galatas-hotel-istanbul/"
+ },
+ {
+  "name": "Lampa Design Hotel-Special Category",
+  "area": "",
+  "rating": "9.2 (trip.com, 42건)",
+  "ref_price": "USD 53 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-5218445/lampa-design-hotel/"
+ },
+ {
+  "name": "Rhythm Hotel",
+  "area": "Fatih",
+  "rating": "9.2 (trip.com, 36건)",
+  "ref_price": "USD 26 참고가",
+  "deep": false,
+  "note": "파티흐(구시가지) — 카라쾨이·갈라타 아님",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-62445528/rhythm-hotel/"
+ },
+ {
+  "name": "World House Boutique Hotel Galata",
+  "area": "Karakoy",
+  "rating": "9.5 (trip.com, 105건)",
+  "ref_price": "USD 100 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-68261094/world-house-boutique-hotel-galata/"
+ },
+ {
+  "name": "Fama Karaköy",
+  "area": "Karakoy",
+  "rating": "9.2 (trip.com, 41건)",
+  "ref_price": "USD 71 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-81136764/fama-karaky/"
+ },
+ {
+  "name": "Ecole St. Pierre Hotel",
+  "area": "Karakoy",
+  "rating": "9.5 (trip.com, 77건)",
+  "ref_price": "USD 284 참고가",
+  "deep": false,
+  "note": "예산 초과(참고가 US$284 ≈ 374,795원)",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-86054470/ecole-st-pierre-hotel/"
+ },
+ {
+  "name": "Nabu Hotel",
+  "area": "Karakoy",
+  "rating": "9.0 (trip.com, 97건)",
+  "ref_price": "USD 70 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-9032226/nabu-hotel/"
+ },
+ {
+  "name": "Depiero Hotel Karakoy",
+  "area": "Karakoy",
+  "rating": "6.8 (trip.com, 15건)",
+  "ref_price": "USD 44 참고가",
+  "deep": false,
+  "note": "평점 6.8(15건)",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-91512741/depiero-hotel-karaky/"
+ },
+ {
+  "name": "Meroddi Barnathan Hotel",
+  "area": "Karakoy",
+  "rating": "9.1 (trip.com, 199건)",
+  "ref_price": "USD 87 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-92672715/meroddi-barnathan-hotel/"
+ },
+ {
+  "name": "Galata Rasso Hotel",
+  "area": "Karakoy",
+  "rating": "8.9 (trip.com, 80건)",
+  "ref_price": "USD 48 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/istanbul-hotel-detail-96211325/galata-rasso-hotel/"
+ },
+ {
   "name": "Akka Hotels Lush",
   "area": "Taksim",
   "rating": "9.0 (trip.com, 167건)",
   "ref_price": "KRW 110,008 참고가",
   "deep": true,
-  "note": "표시 객실 1 queen bed 1박 97,052원(12/26~28 날짜 가격); 트윈 2 single beds 1박 112,833원(12/26~28 날짜 가격) — D 날짜 아님",
+  "note": "탁심 지역 — D는 탁심 광장 1km 이내 제외(사용자 요청). 표시 객실 1 queen bed 1박 97,052원(12/26~28 날짜 가격); 트윈 2 single beds 1박 112,833원(12/26~28 날짜 가격) — D 날짜 아님",
   "source": "https://www.trip.com/hotels/istanbul-hotel-detail-11133676/akka-hotels-lush/"
  },
  {
@@ -14,7 +221,7 @@
   "rating": "9.3 (trip.com, 293건)",
   "ref_price": "KRW 76,450 참고가",
   "deep": true,
-  "note": "표시 객실 1 queen bed 1박 93,402원(12/26~28 날짜 가격); 트윈 2 single beds 1박 95,132원(12/26~28 날짜 가격) — D 날짜 아님",
+  "note": "탁심 지역 — D는 탁심 광장 1km 이내 제외(사용자 요청). 표시 객실 1 queen bed 1박 93,402원(12/26~28 날짜 가격); 트윈 2 single beds 1박 95,132원(12/26~28 날짜 가격) — D 날짜 아님",
   "source": "https://www.trip.com/hotels/istanbul-hotel-detail-47890433/akka-suites-taksim/"
  },
  {
@@ -23,7 +230,7 @@
   "rating": "9.0 (trip.com, 356건)",
   "ref_price": "KRW 76,251 참고가",
   "deep": true,
-  "note": "트윈 2 single beds 1박 120,641원(12/26~28 날짜 가격) — D 날짜 아님",
+  "note": "탁심 지역 — D는 탁심 광장 1km 이내 제외(사용자 요청). 트윈 2 single beds 1박 120,641원(12/26~28 날짜 가격) — D 날짜 아님",
   "source": "https://www.trip.com/hotels/istanbul-hotel-detail-2496349/germir-palas-hotel-special-class/"
  },
  {
@@ -41,7 +248,7 @@
   "rating": "9.3 (trip.com, 222건)",
   "ref_price": "KRW 95,115 참고가",
   "deep": true,
-  "note": "트윈 2 single beds 1박 216,576원(12/26~28 날짜 가격) — D 날짜 아님",
+  "note": "탁심 지역 — D는 탁심 광장 1km 이내 제외(사용자 요청). 트윈 2 single beds 1박 216,576원(12/26~28 날짜 가격) — D 날짜 아님",
   "source": "https://www.trip.com/hotels/istanbul-hotel-detail-744516/midtown-hotel/"
  },
  {
@@ -50,7 +257,7 @@
   "rating": "9.0 (trip.com, 197건)",
   "ref_price": "KRW 34,551 참고가",
   "deep": true,
-  "note": "",
+  "note": "탁심 지역 — D는 탁심 광장 1km 이내 제외(사용자 요청).",
   "source": "https://www.trip.com/hotels/istanbul-hotel-detail-3929075/mint-residence-taksim/"
  },
  {
@@ -77,7 +284,7 @@
   "rating": "9.0 (trip.com, 44건)",
   "ref_price": "KRW 66,918 참고가",
   "deep": true,
-  "note": "",
+  "note": "탁심 지역 — D는 탁심 광장 1km 이내 제외(사용자 요청).",
   "source": "https://www.trip.com/hotels/istanbul-hotel-detail-115059721/taksim-bosphorus-hotel/"
  },
  {
@@ -86,7 +293,7 @@
   "rating": "9.2 (trip.com, 151건)",
   "ref_price": "KRW 53,217 참고가",
   "deep": true,
-  "note": "표시 객실 1 double bed 1박 81,189원(12/26~28 날짜 가격) — D 날짜 아님",
+  "note": "탁심 지역 — D는 탁심 광장 1km 이내 제외(사용자 요청). 표시 객실 1 double bed 1박 81,189원(12/26~28 날짜 가격) — D 날짜 아님",
   "source": "https://www.trip.com/hotels/istanbul-hotel-detail-2509821/taxim-lounge-hotel-special-category/"
  },
  {
@@ -95,7 +302,7 @@
   "rating": "9.1 (trip.com, 224건)",
   "ref_price": "표시 객실 1 king bed 1박 408,330원(12/26~28 날짜 가격)",
   "deep": false,
-  "note": "예산 초과 — D 날짜 아님",
+  "note": "탁심 지역 — D는 탁심 광장 1km 이내 제외(사용자 요청). 예산 초과 — D 날짜 아님",
   "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US"
  },
  {
@@ -104,7 +311,7 @@
   "rating": "9.1 (trip.com, 313건)",
   "ref_price": "표시 객실 1 queen bed 1박 178,992원(12/26~28 날짜 가격)",
   "deep": false,
-  "note": "예산 초과 — D 날짜 아님",
+  "note": "탁심 지역 — D는 탁심 광장 1km 이내 제외(사용자 요청). 예산 초과 — D 날짜 아님",
   "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US"
  },
  {
@@ -131,7 +338,7 @@
   "rating": "8.5 (trip.com, 126건)",
   "ref_price": "표시 객실 1 queen bed 1박 65,958원(12/26~28 날짜 가격)",
   "deep": false,
-  "note": "날짜 가격은 예산 안 — 시간 제약으로 심층 평가 안 함 — D 날짜 아님",
+  "note": "탁심 지역 — D는 탁심 광장 1km 이내 제외(사용자 요청). 날짜 가격은 예산 안 — 시간 제약으로 심층 평가 안 함 — D 날짜 아님",
   "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US"
  },
  {
@@ -140,7 +347,7 @@
   "rating": "7.2 (trip.com, 474건)",
   "ref_price": "표시 객실 1 double bed 1박 35,576원(12/26~28 날짜 가격)",
   "deep": false,
-  "note": "평점 7점대·후기 확인 필요 — D 날짜 아님",
+  "note": "탁심 지역 — D는 탁심 광장 1km 이내 제외(사용자 요청). 평점 7점대·후기 확인 필요 — D 날짜 아님",
   "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US"
  },
  {

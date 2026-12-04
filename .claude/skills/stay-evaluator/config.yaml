@@ -46,6 +46,10 @@ evidence:
   min_coverage_pct: 60          # 근거 충족률 미만이면 최종 추천에서 제외(경고 목록으로)
   neutral_score: 2.5            # 정보 없음 지표의 점수
   platform_only_weight: 0.5     # 플랫폼 항목 점수만 있고 후기 언급이 없을 때 근거 인정 비율
+  # true면 그 날짜에 '예약 가능'(availability.status: available)을 확인한 숙소만 1·2순위·특별 경험에 올린다.
+  # 확인 전 후보는 보고서의 '잠정 순위' 표로만 보여준다. (2026-12-04 사용자 요청: 예약 가능한 숙소로)
+  require_confirmed_availability: true
+  check_targets: 10   # 보고서 '날짜 조회 대상' 표에 올릴 후보 수(구간별, 총점 순)
 
 bayes:
   m_reviews: 50          # 베이지안 평균의 가상 후기 수(이 정도 후기는 있어야 평점을 믿는다)
@@ -66,6 +70,10 @@ red_flags:
 weights:
   city:   {value: 30, clean: 15, noise: 10, sleep: 10, bath: 10, location: 15, parking: 0,  staff: 5, amenities: 3, cancel: 2}
   car:    {value: 25, clean: 13, noise: 8,  sleep: 9,  bath: 10, location: 8,  parking: 17, staff: 5, amenities: 3, cancel: 2}
+  # 렌터카 + 동굴 숙소 선호(카파도키아): 동굴 객실 15점 신설, 다른 항목을 비례로 줄임
+  car_cave: {value: 21, clean: 12, noise: 7, sleep: 8, bath: 9, location: 8, parking: 13, staff: 4, amenities: 2, cancel: 1, cave: 15}
+  # 렌터카 + 스키(에르지예스): 스키장 거리·접근성(위치 25), 후기(10), 편의(부대시설 7) 강화
+  ski:    {value: 15, reviews: 10, clean: 9, noise: 4, sleep: 7, bath: 8, location: 25, parking: 9, staff: 4, amenities: 7, cancel: 2}
 
 # 항목별 세부 지표 묶음. 지표 정의와 0~5점 기준은 references/rubric.md
 indicator_sets:
@@ -78,6 +86,8 @@ indicator_sets:
   amenities: [amen.breakfast, amen.wifi, amen.outlets, amen.elevator]
   cancel:    [cancel.deadline]
   parking:   [park.type, park.distance, park.fee, park.reservation, park.winter_access]
+  cave:      [cave.genuine, cave.bookable]
+  reviews:   [rev.rating, rev.volume]
   # location은 구간마다 다르므로 segments[].location_indicators에서 정한다
 
 segments:
@@ -103,8 +113,10 @@ segments:
     area: 괴레메 우선(열기구 픽업·식당 접근), 위르귑·우치히사르 비교
     checkin: "2026-12-28"
     checkout: "2026-12-30"
-    profile: car
+    profile: car_cave
     car: true
+    # 같은 숙소 안에서 동굴 객실(options[].cave: true) 예약 옵션을 먼저 고른다(예산 안일 때)
+    prefer_option_flag: cave
     airport: ASR
     key_spot: 괴레메 중심가(버스터미널 부근)
     # EST: 괴레메 버스터미널(오토가르) 부근 좌표. 지도 기준 추정값(±100m). 숙소 좌표와의 직선거리 계산용
@@ -122,7 +134,7 @@ segments:
     area: 에르지예스 스키 리조트(테키르 게이트·하чılar 게이트) 또는 카이세리 시내
     checkin: "2026-12-30"
     checkout: "2026-12-31"
-    profile: car
+    profile: ski
     car: true
     airport: ASR
     key_spot: 에르지예스 스키 리프트(곤돌라·체어리프트 탑승장)
@@ -132,7 +144,11 @@ segments:
     # EST: 테키르 게이트 리프트 구역 — Trip.com의 Radisson Blu Mount Erciyes 좌표(게이트 바로 옆) 기준
     key_spot_coord: [38.5322, 35.5273]
     departure_note: 12/31 16:00 카이세리(ASR) 출발 비행기 → 렌터카 반납 시간 고려
-    location_indicators: [loc.key_spot, loc.snow_access, loc.airport]
+    location_indicators: [loc.key_spot, loc.ski_access, loc.snow_access, loc.airport]
+    # 후기는 'reviews' 항목에서 따로 보므로 가격 대비 성능에서는 평판 지표를 뺀다(이중 계산 방지)
+    indicator_overrides:
+      value: [value.price_level, value.hidden_costs]
+      amenities: [amen.ski_storage, amen.breakfast, amen.wifi, amen.elevator]
     extra_indicators: {}
     extra_checks:
       - 리프트까지 거리(도보/셔틀)와 눈길 접근성(체인·제설)
@@ -141,14 +157,20 @@ segments:
   - id: D
     name: 이스탄불 2차(연말)
     city: Istanbul
-    area: 사비하 괵첸(SAW) 도착 추정, 1/2 21:55 이스탄불공항(IST) 출국
+    area: 카라쾨이·갈라타 등 탁심 광장에서 조금 떨어진 곳(사용자 요청 2026-12-04). SAW 도착 추정, 1/2 21:55 IST 출국
     checkin: "2026-12-31"
     checkout: "2027-01-02"
     profile: city
     car: false
     airport: IST
     arrival_note: 12/31 SAW 도착 추정(카이세리 16:00 출발편)
-    location_indicators: [loc.transit, loc.airport, loc.food, loc.hills]
+    location_indicators: [loc.transit, loc.airport, loc.food, loc.hills, loc.area_fit]
+    area_rule:
+      # EST: 탁심 광장(공화국 기념비) 좌표, 지도 기준 ±100m
+      avoid: {name: 탁심 광장, coord: [41.0370, 28.9855], within_m: 1000, reason: "사용자 요청: 탁심 광장보다 조금 떨어진 곳"}
+      preferred_regex: "karak[oö]y|galata|[sş]i[sş]hane|tophane|kemeralt|kuledibi|t[üu]nel|asmal[ıi]mescit|cihangir|perşembe|persembe"
+      preferred_label: 카라쾨이·갈라타·시시하네·토파네 등
+      non_preferred: eliminate   # 선호 지역 밖은 추천에서 뺀다(warn으로 바꾸면 점수만 낮춤)
     extra_indicators:
       noise: [noise.nye]
     extra_checks:
