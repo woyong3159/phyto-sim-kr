@@ -1,0 +1,757 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-84707965/zmrt-palas-otel/",
+ "fetched_at": "2026-12-04T08:11:39+00:00",
+ "hotel_id": "84707965",
+ "name": "Zümrüt Palas Otel",
+ "star": 3,
+ "address": "TEKİR YAYLASI KÜMEEVLER NO: 15, Hisarcik Erciyes Mahallesi, 38210, Türkiye",
+ "zone": "",
+ "lat": 38.538544,
+ "lng": 35.528249,
+ "traffic": "15.8 miles from Kayseri Erkilet Airport (straight line distance)",
+ "pois": [
+  {
+   "name": "Deep Up Extreme",
+   "distance": "50 ft",
+   "walk_m": "20"
+  },
+  {
+   "name": "Erciyes Kayak Merkezi - Kayak Kursu - Efsane Veysel Hoca",
+   "distance": "600 ft",
+   "walk_m": "190"
+  },
+  {
+   "name": "Erciyes Ski Resort",
+   "distance": "700 ft",
+   "walk_m": "220"
+  },
+  {
+   "name": "Erciyes Rumeysa Hoca",
+   "distance": "700 ft",
+   "walk_m": "210"
+  },
+  {
+   "name": "Erciyes VIP",
+   "distance": "700 ft",
+   "walk_m": "220"
+  },
+  {
+   "name": "Erciyes Zirve Kayak Okulu ve Kafe",
+   "distance": "800 ft",
+   "walk_m": "240"
+  },
+  {
+   "name": "Tekir kapı",
+   "distance": "1100 ft",
+   "walk_m": "330"
+  },
+  {
+   "name": "Beden Terbiyesi Kayak Evi",
+   "distance": "1550 ft",
+   "walk_m": "470"
+  },
+  {
+   "name": "Radisson Blu Mount Erciyes",
+   "distance": "2950 ft",
+   "walk_m": "900"
+  },
+  {
+   "name": "Erciyes Daily Picnic Area",
+   "distance": "1.3 miles",
+   "walk_m": "2100"
+  }
+ ],
+ "rating": {
+  "score": 8.4,
+  "count": 38,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 8.3,
+   "location": 8.5,
+   "service": 8.5,
+   "facilities": 8.4
+  },
+  "positive_reviews": 37,
+  "negative_reviews": 1,
+  "level": "Very good"
+ },
+ "tags": [
+  {
+   "name": "Great service",
+   "count": 5,
+   "positive": true
+  }
+ ],
+ "negative_tags": [],
+ "ai_summary": [
+  {
+   "title": "Staff Service",
+   "positive": true,
+   "based_on": 5,
+   "text": "Multiple users speak highly of the hotel staff, who are friendly, helpful, attentive and able to communicate in English. They can provide assistance related to local areas and meet guests' needs, and the service attitude is well-received.(based on 5 reviews)"
+  },
+  {
+   "title": "Price and Value",
+   "positive": true,
+   "based_on": 1,
+   "text": "Many users consider the hotel to be good value for money, with budget-friendly pricing, and it is a cost-effective accommodation option suitable for family stays and ski trips.(based on 1 review)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "12:30–23:30",
+  "Check-out": "Before 11:00",
+  "note2": "Front desk hours: 24/7",
+  "note3": "The property will provide check-in details after booking"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Parking": [
+   {
+    "name": "Parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": []
+   }
+  ],
+  "Transportation": [
+   {
+    "name": "Car rentals",
+    "label": "",
+    "icon": "carRental",
+    "info": []
+   },
+   {
+    "name": "Shuttle service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Airport pick-up",
+    "label": "Additional charge",
+    "icon": "pickup",
+    "info": [
+     "Name: Airport pick-up"
+    ]
+   },
+   {
+    "name": "Airport drop-off",
+    "label": "Additional charge",
+    "icon": "",
+    "info": [
+     "Name: Airport drop-off"
+    ]
+   }
+  ],
+  "Restaurant": [
+   {
+    "name": "Restaurant",
+    "label": "",
+    "icon": "restaurantline",
+    "info": [
+     "None: No additional info available"
+    ]
+   }
+  ],
+  "Business services": [
+   {
+    "name": "Multi-function room",
+    "label": "",
+    "icon": "multimedia",
+    "info": []
+   },
+   {
+    "name": "Conference room",
+    "label": "Additional charge",
+    "icon": "business",
+    "info": []
+   },
+   {
+    "name": "Fax/copying service",
+    "label": "",
+    "icon": "printer",
+    "info": []
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Safe at front desk",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Currency exchange",
+    "label": "",
+    "icon": "conversionLine",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Turkish",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Food & drink": [
+   {
+    "name": "Lobby bar",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Room service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Alcohol-free property",
+    "label": "",
+    "icon": "alcoholForbidden",
+    "info": []
+   },
+   {
+    "name": "Halal meals provided",
+    "label": "",
+    "icon": "",
+    "info": [
+     "Location: On site"
+    ]
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "No smoking in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Elevator",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Health & wellness": [
+   {
+    "name": "Mountain climbing",
+    "label": "Off-site",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Mountain biking",
+    "label": "",
+    "icon": "",
+    "info": [
+     "Location: On site"
+    ]
+   },
+   {
+    "name": "Ski gear storage",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Rock climbing",
+    "label": "",
+    "icon": "",
+    "info": [
+     "Location: On site"
+    ]
+   },
+   {
+    "name": "Ski equipment rental",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Skiing",
+    "label": "",
+    "icon": "skiing",
+    "info": []
+   },
+   {
+    "name": "Beauty and makeup",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Cleaning services": [
+   {
+    "name": "Dry cleaning",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (on-site)",
+    "label": "Additional charge",
+    "icon": "access",
+    "info": []
+   },
+   {
+    "name": "Ironing service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Clothes steamer",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Safety & security": [
+   {
+    "name": "First aid kit",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Intruder alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoke detector",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire extinguisher",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "CCTV in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Security personnel",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "First aid room",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Skiing",
+  "Parking",
+  "Airport pick-up",
+  "Restaurant",
+  "Airport drop-off",
+  "Car rentals",
+  "Currency exchange",
+  "Conference room",
+  "Multi-function room",
+  "Wi-Fi in public areas"
+ ],
+ "rooms": [
+  {
+   "name": "Standard Room",
+   "bed": "1 Double bed and 1 Single bed",
+   "bed_detail": [
+    "1 Double bed and 1 Single bed"
+   ],
+   "max_person": 3,
+   "area": "20m²",
+   "window": null,
+   "facilities": [
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "TV",
+    "Mountain view"
+   ]
+  },
+  {
+   "name": "Standard Suite Room",
+   "bed": "Bedroom 1:1 Double bed and 1 Single bed ● Living Room:1 Sofa bed",
+   "bed_detail": [
+    "Bedroom 1:1 Double bed and 1 Single bed ● Living Room:1 Sofa bed"
+   ],
+   "max_person": 3,
+   "area": "40m²",
+   "window": null,
+   "facilities": [
+    "Private bathroom",
+    "Minibar",
+    "Shower",
+    "Mountain view",
+    "Towels"
+   ]
+  },
+  {
+   "name": "Quadruple Room",
+   "bed": "2 Single bed and 1 Double bed",
+   "bed_detail": [
+    "2 Single bed and 1 Double bed"
+   ],
+   "max_person": 4,
+   "area": "28m²",
+   "window": null,
+   "facilities": [
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "TV",
+    "Towels"
+   ]
+  },
+  {
+   "name": "Roof Standard Room",
+   "bed": "1 Double bed and 1 Single bed",
+   "bed_detail": [
+    "1 Double bed and 1 Single bed"
+   ],
+   "max_person": 3,
+   "area": "20m²",
+   "window": null,
+   "facilities": [
+    "Shower",
+    "Mountain view",
+    "Bathrobes"
+   ]
+  },
+  {
+   "name": "Economy Twin Room",
+   "bed": "2 Single bed",
+   "bed_detail": [
+    "2 Single bed"
+   ],
+   "max_person": 2,
+   "area": "15m²",
+   "window": null,
+   "facilities": [
+    "Refrigerator",
+    "TV",
+    "Private toilet",
+    "Shampoo",
+    "Soap"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2026-03-25",
+   "stay_month": "2026-03",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "Quadruple Room",
+   "text": "Good place and good breakfast. Staff if very friendly. It is conveniently located at the slopes",
+   "text_en": "Good place and good breakfast. Staff if very friendly. It is conveniently located at the slopes",
+   "hotel_reply": false,
+   "id": "1886753308"
+  },
+  {
+   "date": "2026-11-13",
+   "stay_month": "2026-10",
+   "rating10": 8,
+   "sub": {
+    "ratingAll": 8,
+    "ratingLocation": 8,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 8
+   },
+   "lang": "ru",
+   "travel_type": "Solo traveler",
+   "room": "Standard Room",
+   "text": "Обычный трехзвездочный отель. Всё, что нужно, есть. Завтрак норм.",
+   "text_en": "An ordinary 3-star hotel. Has everything you need. Breakfast is okay.",
+   "hotel_reply": false,
+   "id": "2172663918"
+  },
+  {
+   "date": "2025-12-07",
+   "stay_month": "2025-11",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Quadruple Room",
+   "text": "We had a wonderful stay at  Zumrut Palas Hotel in Mount Erciyes! The hotel was  clean, beautifully decorated and very comfortable. We were pleasantly surprised when the friendly hotel management upgraded our room to a suite, which made our stay even more special.\n\nThe location is excellent — easy access to the public transport & enterance to teleferik and just a short walk to the nearby mosque, which was very convenient for us.  \n\nOur family truly enjoyed the warm hospitality and overall, it was a worthwhile stay. Highly recommended for anyone visiting Erciyes!",
+   "text_en": "We had a wonderful stay at  Zumrut Palas Hotel in Mount Erciyes! The hotel was  clean, beautifully decorated and very comfortable. We were pleasantly surprised when the friendly hotel management upgraded our room to a suite, which made our stay even more special.\n\nThe location is excellent — easy access to the public transport & enterance to teleferik and just a short walk to the nearby mosque, which was very convenient for us.  \n\nOur family truly enjoyed the warm hospitality and overall, it was a worthwhile stay. Highly recommended for anyone visiting Erciyes!",
+   "hotel_reply": false,
+   "id": "1774368412"
+  },
+  {
+   "date": "2024-12-27",
+   "stay_month": "2024-12",
+   "rating10": 6.5,
+   "sub": {
+    "ratingAll": 6.5,
+    "ratingLocation": 10,
+    "ratingFacility": 4,
+    "ratingService": 6,
+    "ratingRoom": 6
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Standard Room",
+   "text": "The hotel is quite basic and small, but overall it's decent. The location is close to the ski center. The breakfast is similar to a Turkish breakfast and is acceptable, as I am familiar with it. However, the service isn’t very good, possibly because they have many guests. \n\nPs.  I want to thank the doorman uncle (forgot to asking his name) —he was very helpful and a very nice person.",
+   "text_en": "The hotel is quite basic and small, but overall it's decent. The location is close to the ski center. The breakfast is similar to a Turkish breakfast and is acceptable, as I am familiar with it. However, the service isn’t very good, possibly because they have many guests. \n\nPs.  I want to thank the doorman uncle (forgot to asking his name) —he was very helpful and a very nice person.",
+   "hotel_reply": false,
+   "id": "1370284239",
+   "text_ko": "호텔은 매우 기본적이고 작지만 전반적으로 괜찮습니다. 스키 센터와 가까운 곳에 있습니다. 아침 식사는 터키식 아침 식사와 비슷하며, 제가 알고 있는 한 수용할 만한 수준입니다. 그러나 서비스는 그다지 좋지 않은데, 아마도 손님이 많기 때문일 것입니다. \n\nPs. 도어맨 삼촌(이름을 묻는 것을 잊었습니다)에게 감사드리고 싶습니다. 그는 매우 도움이 되었고 매우 친절한 사람이었습니다."
+  },
+  {
+   "date": "2025-01-21",
+   "stay_month": "2025-01",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "Economy Twin Room",
+   "text": "I liked the place. It was clean. Breakfasts and dinners were good.",
+   "text_en": "I liked the place. It was clean. Breakfasts and dinners were good.",
+   "hotel_reply": false,
+   "id": "1399851921",
+   "text_ko": "저는 그 장소를 좋아했습니다. 깨끗했습니다. 아침과 저녁 식사는 좋았습니다."
+  },
+  {
+   "date": "2025-11-30",
+   "stay_month": "2025-11",
+   "rating10": 9.5,
+   "sub": {
+    "ratingAll": 9.5,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 8
+   },
+   "lang": "tr",
+   "travel_type": "Couple",
+   "room": "Standard Room",
+   "text": "Konaklamamızdan memnun kaldık. Bölgede ailecek gidilebilecek küçük ve iyi bir otel. Oteldeki çalışanlar güler yüzlüydü ve bölge ile ilgili bize yardımcı oldular. Tekir teleferiğinin hemen karşısında olduğu için konumu çok iyiydi.",
+   "text_en": "We were pleased with our stay. It's a small, good hotel for families in the area. The staff were friendly and helpful with local information. The location was excellent, as it was right across from the Tekir cable car.",
+   "hotel_reply": false,
+   "id": "1767306065"
+  },
+  {
+   "date": "2025-01-31",
+   "stay_month": "2024-12",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "id",
+   "travel_type": "Family",
+   "room": "Roof Standard Room",
+   "text": "Sangat dekat dengan area main saljunya, ga pakai kendaran lagi",
+   "text_en": "Very close to the snow play area, no need to use a vehicle anymore",
+   "hotel_reply": false,
+   "id": "1407081736",
+   "text_ko": "눈놀이터와 매우 가까워서 더 이상 차량을 이용할 필요가 없습니다."
+  },
+  {
+   "date": "2024-01-06",
+   "stay_month": "2024-01",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Family",
+   "room": "Quadruple Room",
+   "text": "服務衞生都非常滿意，家庭友好，會回訂。",
+   "text_en": "Very satisfied with the service and hygiene, family friendly, will order again.",
+   "hotel_reply": false,
+   "id": "1012734077",
+   "text_ko": "서비스와 위생이 매우 만족스럽고, 가족끼리 가기에도 좋고, 다시 주문할 생각입니다."
+  },
+  {
+   "date": "2026-09-20",
+   "stay_month": "2026-09",
+   "rating10": 8.5,
+   "sub": {
+    "ratingAll": 8.5,
+    "ratingLocation": 8,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 6
+   },
+   "lang": "ru",
+   "travel_type": "Family",
+   "room": "Standard Room",
+   "text": "Прекрасное обслуживание! Очень доброжелательный персонал !",
+   "text_en": "",
+   "hotel_reply": false,
+   "id": "2109532945"
+  },
+  {
+   "date": "2026-05-10",
+   "stay_month": "2026-05",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Lovely hotel directly opposite the ski lifts. Fantastic staff who spoke English as a bonus. Comfortable rooms, good breakfast, evening meal was excellent.",
+   "text_en": "Lovely hotel directly opposite the ski lifts. Fantastic staff who spoke English as a bonus. Comfortable rooms, good breakfast, evening meal was excellent.",
+   "hotel_reply": false
+  },
+  {
+   "id": "1787932885",
+   "date": "2025-12-17",
+   "stay_month": "2025-12",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "",
+   "text": "Great location - 3 minutes walk to the ski resort accross the road. Comfortable room with a lovely view of the snow covered mountains.  Friendly and helpfull staff.  Breakfast selection was good and delicious. Most helpful that you can rent ski equiptment and alike through the hotel!",
+   "text_en": "Great location - 3 minutes walk to the ski resort accross the road. Comfortable room with a lovely view of the snow covered mountains.  Friendly and helpfull staff.  Breakfast selection was good and delicious. Most helpful that you can rent ski equiptment and alike through the hotel!",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1079206425",
+   "date": "2024-04-01",
+   "stay_month": "2024-04",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Other",
+   "room": "",
+   "text": "I had a perfect stay here! All the staff is very helpful and friendly(Mr Osman welcomed my son with baloons and candies at reception :) ), the rooms are very clean and spatious and the most important advantage is the location - just across the ski center. Extremly useful if travelling with small children.",
+   "text_en": "I had a perfect stay here! All the staff is very helpful and friendly(Mr Osman welcomed my son with baloons and candies at reception :) ), the rooms are very clean and spatious and the most important advantage is the location - just across the ski center. Extremly useful if travelling with small children.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1753141767",
+   "date": "2025-11-15",
+   "stay_month": "2025-11",
+   "rating10": 6,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Otelin konumu , çalışan ilgisi güleryüzü sohbetlerine diyecek hıc birsey yok.fakat asansör içine oda kokusu koyan işletmenın odaları kir kokmamalı nevresimleri sararmıs kirli kıl tüy pis kokulu olmamalı. Aksam saatinde giriş yapıp carsaf değişim talebinde bulunduk buyuk bir mahcubiyetle degiştirdiler , çalışanda detaylı temızlenmemişliği konusunda şaşkınlık yaşadı. Sezon acılmadıgı ıcın mi bu özensızlık pislik bilemiyorum.",
+   "text_en": "The hotel's location and the staff's attentiveness, friendliness, and conversation are excellent. However, a hotel that puts room fresheners in the elevator shouldn't have rooms that smell of dirt, yellowed, dirty, hairy, or foul-smelling linens. We checked in late in the evening and requested a change of sheets, which they changed with great embarrassment. The staff member was also surprised by the lack of thorough cleaning. I don't know if this carelessness and dirtiness is because it's not the peak season yet.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1372286403",
+   "date": "2024-12-28",
+   "stay_month": "2024-12",
+   "rating10": 10,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "Family",
+   "room": "",
+   "text": "Çok beğendik.temizlik iyiydi, su ve odalar sıcaktı.Calisanlar ve otel sahibi güler yuzlu ve ilgililerdi.yemekler gerçekten çok guzeldi. Otel konum itibari ile de kayak merkezinin karşısında olması nedeniyle çok pratik.ayrica kayak kiralama yerleri için ekstra yüzde 20 indirim yapıyorlar.bizim ihtiyaçlarımızı karşıladı.mutlu ayrıldık.herkese de tavsiye ederim.",
+   "text_en": "We loved it. The cleanliness was good, and the rooms and water were warm. The staff and hotel owner were friendly and attentive. The food was truly delicious. The hotel's location, right across from the ski resort, is very convenient. They also offer an extra 20% discount on ski rentals. It met our needs. We left happy. I recommend it to everyone.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1056547833",
+   "date": "2024-03-03",
+   "stay_month": "2024-03",
+   "rating10": 10,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Çok güzel ailecek beğendiğimiz bi otel tavsiyeleri ve yardımları için personele teşekkürler. Piste yakın olması ve alkolsüz bir tesis olması bizim seçme sebebimizdi yemekleri de lezzetliydi personel güler yüzlü ve yardım sever herkese tavsiye ederim",
+   "text_en": "Thank you to the staff for their recommendations and help as it is a very nice hotel that we as a family enjoy. We chose it because it was close to the track and it was an alcohol-free facility. The food was delicious, the staff was friendly and helpful, I recommend it to everyone.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From KRW 53,039",
+  "currency": "KRW",
+  "amount": 53039.0
+ },
+ "review_pages": [
+  {
+   "url": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-84707965/zmrt-palas-otel/review.html",
+   "fetched_at": "2026-12-04T08:24:45+00:00",
+   "added": 5
+  },
+  {
+   "url": "https://kr.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-84707965/zmrt-palas-otel/review.html",
+   "fetched_at": "2026-12-04T08:24:50+00:00",
+   "added": 0
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "id": "C-z-mr-t-palas-otel",
+ "segment": "C",
+ "name": "Zümrüt Palas Otel",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "TEKİR YAYLASI KÜMEEVLER NO: 15, Hisarcik Erciyes Mahallesi, 38210, Türkiye",
+ "coord": [
+  38.538544,
+  35.528249
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-84707965/zmrt-palas-otel/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 8.4,
+   "scale": 10,
+   "count": 38,
+   "categories": {
+    "cleanliness": 8.3,
+    "location": 8.5,
+    "service": 8.5,
+    "facilities": 8.4
+   },
+   "positive_reviews": 37,
+   "negative_reviews": 1,
+   "url": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-84707965/zmrt-palas-otel/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Standard Room",
+   "bed_text": "1 Double bed and 1 Single bed",
+   "area": "20m²",
+   "window": null
+  },
+  {
+   "name": "Standard Suite Room",
+   "bed_text": "Bedroom 1:1 Double bed and 1 Single bed ● Living Room:1 Sofa bed",
+   "area": "40m²",
+   "window": null
+  },
+  {
+   "name": "Quadruple Room",
+   "bed_text": "2 Single bed and 1 Double bed",
+   "area": "28m²",
+   "window": null
+  },
+  {
+   "name": "Roof Standard Room",
+   "bed_text": "1 Double bed and 1 Single bed",
+   "area": "20m²",
+   "window": null
+  },
+  {
+   "name": "Economy Twin Room",
+   "bed_text": "2 Single bed",
+   "area": "15m²",
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 53039.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-84707965/zmrt-palas-otel/",
+    "note": "From KRW 53,039"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "elevator": true,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Parking(Free)",
+   "type": "free_onsite",
+   "fee_krw_per_night": 0,
+   "note": "무료 표시, 위치 문구 없음 — 자체 주차로 가정하지 않으려면 확인"
+  },
+  "key_spot_m": 190,
+  "key_spot_basis": "Trip.com 주변 시설 도보 거리(가장 가까운 리프트·스키장 지점)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-07] the hotel was  clean, beautifully decorated and very comfortable"
+   ]
+  },
+  "loc.food": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-07] the location is excellent — easy access to the public transport & enterance to teleferik and just a short walk to the nearby mosque, which was very convenient f",
+    "[2025-12-17 겨울] great location - 3 minutes walk to the ski resort accross the road"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 7,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-03-25] staff if very friendly",
+    "[2025-12-17 겨울] friendly and helpfull staff"
+   ]
+  },
+  "staff.problem_solving": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-07] we were pleasantly surprised when the friendly hotel management upgraded our room to a suite, which made our stay even more special"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 3,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-03-25] good place and good breakfast",
+    "[2026-05-10] comfortable rooms, good breakfast, evening meal was excellent"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 6,
+  "winter_count": 1,
+  "skipped_older": 9,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 4,
+   "ru": 2
+  },
+  "read_as": {
+   "en": 6
+  },
+  "tags_used": [
+   "Great service(5건→5)→staff.friendliness"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "15.8 miles from Kayseri Erkilet Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "12:30–23:30",
+   "Check-out": "Before 11:00",
+   "note2": "Front desk hours: 24/7",
+   "note3": "The property will provide check-in details after booking"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Deep Up Extreme",
+    "distance": "50 ft",
+    "walk_m": "20"
+   },
+   {
+    "name": "Erciyes Kayak Merkezi - Kayak Kursu - Efsane Veysel Hoca",
+    "distance": "600 ft",
+    "walk_m": "190"
+   },
+   {
+    "name": "Erciyes Ski Resort",
+    "distance": "700 ft",
+    "walk_m": "220"
+   },
+   {
+    "name": "Erciyes Rumeysa Hoca",
+    "distance": "700 ft",
+    "walk_m": "210"
+   },
+   {
+    "name": "Erciyes VIP",
+    "distance": "700 ft",
+    "walk_m": "220"
+   },
+   {
+    "name": "Erciyes Zirve Kayak Okulu ve Kafe",
+    "distance": "800 ft",
+    "walk_m": "240"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Staff Service",
+    "positive": true,
+    "based_on": 5,
+    "text": "Multiple users speak highly of the hotel staff, who are friendly, helpful, attentive and able to communicate in English. They can provide assistance related to local areas and meet guests' needs, and the service attitude is well-received.(based on 5 reviews)"
+   },
+   {
+    "title": "Price and Value",
+    "positive": true,
+    "based_on": 1,
+    "text": "Many users consider the hotel to be good value for money, with budget-friendly pricing, and it is a cost-effective accommodation option suitable for family stays and ski trips.(based on 1 review)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": []
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 40,
+   "airport_mode": "렌터카, 카이세리 공항→테키르 게이트(문화관광부 안내 40분, skiresort.info 약 34분)",
+   "snow_access": "moderate",
+   "snow_access_note": "카이세리~스키장 산악도로는 혹한기에도 개방 유지(Hürriyet Daily News). 폭설 직후 체인 필요 가능(예약 사이트 언급, 미검증) → '완만·제설 보통'으로 판정"
+  },
+  "ratings_cross_check": [
+   {
+    "platform": "etstur.com",
+    "score": 8.7,
+    "scale": 10,
+    "count": null,
+    "url": "https://www.etstur.com/Zumrut-Palas-Otel",
+    "note": "검색 결과 요약에 나온 값(2026-12-04, 페이지 직접 열람 아님·미검증)"
+   },
+   {
+    "platform": "ucuzabilet.com",
+    "score": 8.6,
+    "scale": 10,
+    "count": 175,
+    "url": "https://www.ucuzabilet.com/otel/Zumrut-Palas-Otel",
+    "note": "검색 결과 요약에 나온 값(2026-12-04, 페이지 직접 열람 아님·미검증)"
+   },
+   {
+    "platform": "j2ski.com",
+    "score": 9.1,
+    "scale": 10,
+    "count": 52,
+    "url": "https://au.j2ski.com/ski_hotels/Turkey/Erciyes/Zumrut_Palas_Otel.html",
+    "note": "검색 결과 요약에 나온 값(2026-12-04, 페이지 직접 열람 아님·미검증)"
+   }
+  ],
+  "mentions": {
+   "amen.breakfast": {
+    "pos": 0,
+    "neg": 1,
+    "method": "manual",
+    "quotes": [
+     "조식 미제공(Kahvaltı dahil değil) — 터키 예약 사이트 숙소 안내 요약"
+    ],
+    "note": "조식 불포함·미제공 표시(etstur·obilet 숙소 안내, 검색 요약)"
+   }
+  },
+  "view_note": "테키르 게이트 바로 맞은편, 슬로프까지 약 150m(검색 요약). 일부 사이트: 커플 투숙 시 혼인 증명 요구 — 남성 2인 동성 투숙객과는 무관하나 보수적 운영",
+  "character": [
+   "에르지예스 테키르 게이트(스키장 안)"
+  ],
+  "area": "Erciyes Tekir"
+ }
+}

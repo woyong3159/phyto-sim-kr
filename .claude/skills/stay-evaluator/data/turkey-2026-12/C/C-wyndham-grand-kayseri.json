@@ -1,0 +1,343 @@
+{
+ "id": "C-wyndham-grand-kayseri",
+ "segment": "C",
+ "name": "Wyndham Grand Kayseri",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Gevhernesibe, Tekin Sk. No: 2, Kocasinan, Kayseri, Kayseri Province, 38110, Türkiye",
+ "coord": [
+  38.723219,
+  35.48537
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/kayseri-hotel-detail-2254111/wyndham-grand-kayseri/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 8.8,
+   "scale": 10,
+   "count": 129,
+   "categories": {
+    "cleanliness": 8.8,
+    "location": 9.4,
+    "service": 8.3,
+    "facilities": 8.5
+   },
+   "positive_reviews": 122,
+   "negative_reviews": 7,
+   "url": "https://www.trip.com/hotels/kayseri-hotel-detail-2254111/wyndham-grand-kayseri/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Presidential Suite",
+   "bed_text": "1 King bed",
+   "area": "127m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Junior Suite",
+   "bed_text": "1 King bed and 1 Sofa bed",
+   "area": "48m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Executive Deluxe Suite",
+   "bed_text": "1 King bed and 1 Single bed",
+   "area": "68m²",
+   "window": "Fixed window"
+  },
+  {
+   "name": "Deluxe Twin Room",
+   "bed_text": "2 Single bed",
+   "area": "23m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Executive King Suite With Terrace",
+   "bed_text": "1 King bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Deluxe King Room",
+   "bed_text": "1 King bed",
+   "area": "21m²",
+   "window": null
+  },
+  {
+   "name": "Executive Twin Room",
+   "bed_text": "2 Single bed",
+   "area": "41m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Executive King Room",
+   "bed_text": "1 King bed and 1 Sofa bed",
+   "area": "41m²",
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 63.0,
+    "currency": "USD",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/kayseri-hotel-detail-2254111/wyndham-grand-kayseri/",
+    "note": "From US$63"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "private_bathroom": true,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Private (exclusively for guests) is available On-site parking. Reservation needed.",
+   "type": "free_onsite",
+   "walk_m": 0,
+   "fee_krw_per_night": 0,
+   "reservation": "guaranteed_with_request"
+  },
+  "key_spot_m": 21550,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 2,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-26] there was hair on the bathroom floor, on the toilet seat, and on the pillows on the bed",
+    "[2026-07-10] the beds are comfortable and everything is clean",
+    "[2026-09-26] the glass water cups were covered in water stains, which i had to clean myself before using"
+   ]
+  },
+  "clean.bathroom": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-26] there was hair on the bathroom floor, on the toilet seat, and on the pillows on the bed"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-10] the beds are comfortable and everything is clean",
+    "[2026-08-05] they replied this is the only available room , next room has a door to my room and they kept smoking whole night and we couldn't sleep , i will do everything to"
+   ]
+  },
+  "sleep.room_temp": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-14] 객실은 대체로 따뜻했으며 더운날씨에는 객실도 더웠음"
+   ]
+  },
+  "loc.food": {
+   "pos": 13,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-24] excellent location",
+    "[2026-07-19] the central location is great"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 8,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-27] it should already be ready, beyond that issue everything was perfect, good hotel with nice staff and amazing facilities",
+    "[2026-07-26] excellent family hotel with friendly staff and lovely, comfortable rooms",
+    "[2026-07-24] staff were friendly and helpful"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 8,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-26] the breakfast was excellent, truly the only thing worth praising",
+    "[2026-11-10] the breakfast is quite good"
+   ]
+  }
+ },
+ "red_flags": [
+  {
+   "type": "hot_water_failure",
+   "recent_count": 1,
+   "auto": true,
+   "quotes": [
+    "출장중 머물렀던 호텔이며 5성호텔치고 너무 낡고 오래된 호텔이었음, 객실은 대체로 따뜻했으며 더운날씨에는 객실도 더웠음. 주말에 저녁시간대에 온수가 나오지않았으나 직원들은 별다른 조치를 안하는걸로보였음, 머문기간동안 이틀정도 온수가 안나오는 경험을 했음.가격은 5성호텔치고는 비싸진않지만, 다음에 또 가고싶진않음."
+   ]
+  }
+ ],
+ "review_sample": {
+  "count_read": 19,
+  "winter_count": 1,
+  "skipped_older": 11,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 8,
+   "de": 2,
+   "zh": 2,
+   "tr": 4,
+   "ko": 2,
+   "it": 1
+  },
+  "read_as": {
+   "en": 17,
+   "ko": 2
+  },
+  "tags_used": [
+   "Great service(22건→5)→staff.friendliness",
+   "Located downtown(15건→5)→loc.food",
+   "Convenient location(10건→5)→loc.food",
+   "Delicious breakfast(9건→5)→amen.breakfast",
+   "부정 태그: Shower difficult to use(5)"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "6.4 km from Kayseri Erkilet Airport, approx. 13 mins by car",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "Before 12:00",
+   "note2": "Front desk hours: 24/7",
+   "note3": "If you will arrive outside of check-in hours, contact the property in advance"
+  },
+  "special_facility_hint": [
+   "turkish bath (hammam)",
+   "sauna"
+  ],
+  "pois": [
+   {
+    "name": "Kursunlu Mosque",
+    "distance": "130m",
+    "walk_m": "130"
+   },
+   {
+    "name": "Avgunlu Madrasa",
+    "distance": "240m",
+    "walk_m": "240"
+   },
+   {
+    "name": "İmtaṣ Park",
+    "distance": "140m",
+    "walk_m": "140"
+   },
+   {
+    "name": "Sahabiye Çeşmesi",
+    "distance": "260m",
+    "walk_m": "260"
+   },
+   {
+    "name": "Seljuk Civilization Museum",
+    "distance": "220m",
+    "walk_m": "220"
+   },
+   {
+    "name": "Gevher Nesibe Hastahanesi",
+    "distance": "280m",
+    "walk_m": "280"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Staff and Service",
+    "positive": true,
+    "based_on": 9,
+    "text": "Guests consistently praise the friendly, helpful, and professional staff. The reception staff, in particular, are noted for their welcoming demeanor and efficiency, contributing positively to the overall experience.(based on 9 reviews)"
+   },
+   {
+    "title": "Facilities",
+    "positive": true,
+    "based_on": 1,
+    "text": "The hotel offers a range of facilities, including a spacious and clean pool, a health club, sauna, and hammam. The presence of a gym and the availability of free parking are additional benefits appreciated by guests.(based on 1 review)"
+   },
+   {
+    "title": "Cleanliness and Comfort",
+    "positive": true,
+    "based_on": 6,
+    "text": "Most guests find the rooms to be clean and comfortable, with good amenities such as comfortable beds, pillows, and mattresses. A few guests noted the cleanliness of the bathrooms and overall room condition as satisfactory.(based on 6 reviews)"
+   },
+   {
+    "title": "Free Services",
+    "positive": true,
+    "based_on": null,
+    "text": "Guests appreciate the availability of free services such as additional beds for children, which enhances the family-friendliness of the hotel. The provision of free parking is also seen as a significant advantage."
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 7,
+    "text": "Some customers suggest improving staff friendliness, fixing room maintenance issues, and revising pool access policies.(based on 7 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Private parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Private (exclusively for guests)",
+     "Location: On-site parking",
+     "Reservations: Required"
+    ]
+   },
+   {
+    "name": "Valet parking",
+    "label": "Free",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 15,
+   "airport_mode": "렌터카, 시내→카이세리 공항 EST(공항이 시내 북쪽 약 5~10km)",
+   "snow_access": "moderate",
+   "snow_access_note": "숙소 자체는 시내 평지. 대신 스키장까지 산악도로 약 30~40분(문화관광부: 시내→스키장 30분)을 12/30·12/31 두 번 올라가야 함. 도로는 혹한기에도 개방 유지(Hürriyet), 폭설 직후 체인 가능"
+  },
+  "character": [
+   "카이세리 시내(스키장까지 차로 30~40분)"
+  ],
+  "area": "Kayseri 시내",
+  "red_flags": [
+   {
+    "type": "hot_water_failure",
+    "recent_count": 1,
+    "auto": true,
+    "quotes": [
+     "출장중 머물렀던 호텔이며 5성호텔치고 너무 낡고 오래된 호텔이었음, 객실은 대체로 따뜻했으며 더운날씨에는 객실도 더웠음. 주말에 저녁시간대에 온수가 나오지않았으나 직원들은 별다른 조치를 안하는걸로보였음, 머문기간동안 이틀정도 온수가 안나오는 경험을 했음.가격은 5성호텔치고는 비싸진않지만, 다음에 또 가고싶진않음."
+    ],
+    "verified": "인용문 확인: 주말 저녁 온수가 이틀 정도 안 나왔고 직원 조치가 없었다는 한국어 후기 1건 — 유지(단발 → 경고)"
+   }
+  ]
+ }
+}

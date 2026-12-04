@@ -1,0 +1,297 @@
+{
+ "id": "B-henna-hotel",
+ "segment": "B",
+ "name": "Henna Hotel",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Orta Mahalle, Konak Sk. no: 2/A, Goreme, 50180, Türkiye",
+ "coord": [
+  38.642249,
+  34.828357
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/goreme-hotel-detail-9851282/henna-konak-hotel/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.4,
+   "scale": 10,
+   "count": 107,
+   "categories": {
+    "cleanliness": 9.4,
+    "location": 9.7,
+    "service": 9.3,
+    "facilities": 9.1
+   },
+   "positive_reviews": 105,
+   "negative_reviews": 2,
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-9851282/henna-konak-hotel/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Deluxe Room",
+   "bed_text": "1 Queen bed",
+   "area": "30-35m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Suite Room",
+   "bed_text": "1 King bed",
+   "area": "40-45m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Room",
+   "bed_text": "1 Queen bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Luxury Room",
+   "bed_text": "2 Queen bed",
+   "area": "75m²",
+   "window": null
+  },
+  {
+   "name": "King Suite",
+   "bed_text": "2 King bed",
+   "area": "75m²",
+   "window": "Has window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 93129.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/goreme-hotel-detail-9851282/henna-konak-hotel/",
+    "note": "From KRW 93,129"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "parking": {
+   "type": null,
+   "note": "Trip.com 시설 목록에 '주차' 미제공 표시(아이콘 defect) — 주변 공영주차 직접 확인 필요"
+  },
+  "key_spot_m": 130,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 5,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-19] the cave walls shed a bit of dust and the room was quite humid overall,",
+    "[2026-10-13] the room was clean, with hot water and a good view",
+    "[2026-08-15] they also helped clean it up"
+   ]
+  },
+  "clean.odor_mold": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-22 겨울] only problem was ventilation - we got the stone room, and there was immediately a bit of a sewer smell lingering in the room that hit us, which was a bit unplea"
+   ]
+  },
+  "sleep.room_temp": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-18] having a window made it feel much less stuffy"
+   ]
+  },
+  "bath.heating": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-01-19 겨울] the room was warm as if it had floor heating",
+    "[2026-01-26 겨울] 겨울임에도 바닥 난방 덕분에 한국인 입맛에 맞게 아주 따뜻하고 쾌적했습니다"
+   ]
+  },
+  "bath.hot_water": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-13] the room was clean, with hot water and a good view"
+   ]
+  },
+  "loc.food": {
+   "pos": 17,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-22] there are plenty of restaurants and supermarkets nearby, and it's very convenient to get around the town",
+    "[2026-08-18] the room was very spacious and excellent, and the location was super convenient"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 3,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-13] because of the geography of cappadocia, there are a lot of hills, and you may have to walk up a slightly steep slope to get to your room",
+    "[2026-08-17] we booked one on the ground floor and another halfway up the hill",
+    "[2026-10-03] in the end, we went to the airport hungry, and two of us girls had to carry two 30-inch suitcases down a stone slope by ourselves"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 5,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-13] the staff were very helpful and friendly",
+    "[2026-08-15] the hotel service was excellent"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 9,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-15] the hotel breakfast was incredibly rich and delicious",
+    "[2026-03-31] comfy clean and cozy room in excellent location , in walking distance to most of the restaurants and sightseeing places, yummy spread og breakfast, special than"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 19,
+  "winter_count": 4,
+  "skipped_older": 7,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 7,
+   "zh": 10,
+   "ko": 2
+  },
+  "read_as": {
+   "en": 16,
+   "ko": 3
+  },
+  "tags_used": [
+   "Delicious breakfast(28건→5)→amen.breakfast",
+   "Convenient location(12건→5)→loc.food",
+   "Located downtown(7건→5)→loc.food"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "18.7 miles from Nevsehir Kapadokya Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "14:00–24:00",
+   "Check-out": "Before 12:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Hot Air Balloon Cappadocia",
+    "distance": "1200 ft",
+    "walk_m": "370"
+   },
+   {
+    "name": "Cappadocia Cultural Antique Collection",
+    "distance": "100 ft",
+    "walk_m": "30"
+   },
+   {
+    "name": "Cappadocia | UNESCO World Heritage Sites",
+    "distance": "450 ft",
+    "walk_m": "140"
+   },
+   {
+    "name": "Balon Kalkış Noktası",
+    "distance": "450 ft",
+    "walk_m": "140"
+   },
+   {
+    "name": "Children park",
+    "distance": "800 ft",
+    "walk_m": "240"
+   },
+   {
+    "name": "Göreme Milli Parkı",
+    "distance": "350 ft",
+    "walk_m": "100"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Location",
+    "positive": true,
+    "based_on": 45,
+    "text": "Located in the center of Goreme, convenient to reach restaurants, sightseeing places and bus stations, no need to climb hills. Many guests mentioned the good location. (based on 45 reviews)"
+   },
+   {
+    "title": "Room Facilities",
+    "positive": true,
+    "based_on": 25,
+    "text": "Rooms are large, clean and warm. Some rooms have terraces where hot air balloons can be directly seen. Facilities are comfortable. (based on 25 reviews)"
+   },
+   {
+    "title": "Service Quality",
+    "positive": true,
+    "based_on": 37,
+    "text": "Staff are friendly, help with luggage, arrange activities and transportation. (based on 37 reviews)"
+   },
+   {
+    "title": "Breakfast",
+    "positive": true,
+    "based_on": 27,
+    "text": "Breakfast has a good variety, including traditional Turkish breakfast. (based on 27 reviews)"
+   },
+   {
+    "title": "Environment View",
+    "positive": true,
+    "based_on": null,
+    "text": "The hotel has beautiful terraces and town views, and can see hot air balloons. "
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 2,
+    "text": "Some customers suggest improving front desk communication and cancellation handling to prevent disputes, and ensuring all room facilities are checked before check-in.(based on 2 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Parking",
+    "label": "",
+    "icon": "defect",
+    "info": []
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "balloon_pickup": true,
+   "balloon_pickup_note": "열기구 업체 상품의 호텔 픽업 구역에 괴레메 포함(Civitatis·Headout 상품 안내). 업체마다 다르고, 차가 못 들어가는 골목은 가까운 지점에서 픽업 — 예약 시 숙소 이름으로 확인"
+  }
+ }
+}

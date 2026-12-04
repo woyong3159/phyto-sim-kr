@@ -1,0 +1,279 @@
+{
+ "id": "C-four-mansions-hotel",
+ "segment": "C",
+ "name": "Four Mansions Hotel",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Tacettin Veli Mahallesi Yalcin Sokak No: 11, Kayseri, Kayseri Province, 38030, Türkiye",
+ "coord": [
+  38.715933,
+  35.484328
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/kayseri-hotel-detail-109050776/four-mansions-hotel/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.5,
+   "scale": 10,
+   "count": 108,
+   "categories": {
+    "cleanliness": 9.5,
+    "location": 9.5,
+    "service": 9.6,
+    "facilities": 9.5
+   },
+   "positive_reviews": 107,
+   "negative_reviews": 1,
+   "url": "https://www.trip.com/hotels/kayseri-hotel-detail-109050776/four-mansions-hotel/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Standard Room",
+   "bed_text": "1 King bed",
+   "area": "23m²",
+   "window": "Fixed window"
+  },
+  {
+   "name": "Traditional Room",
+   "bed_text": "1 King bed",
+   "area": "38m²",
+   "window": "Fixed window"
+  },
+  {
+   "name": "Loft Suite",
+   "bed_text": "Bedroom 1:1 King bed",
+   "area": "78m²",
+   "window": "Fixed window"
+  },
+  {
+   "name": "Jacuzzi Deluxe Room",
+   "bed_text": "1 King bed",
+   "area": "29m²",
+   "window": "Fixed window"
+  },
+  {
+   "name": "Jacuzzi Suite",
+   "bed_text": "1 King bed",
+   "area": "43m²",
+   "window": "Fixed window"
+  },
+  {
+   "name": "Family Connecting Suite",
+   "bed_text": "1 Double bed",
+   "area": "38m²",
+   "window": "Fixed window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 70.0,
+    "currency": "USD",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/kayseri-hotel-detail-109050776/four-mansions-hotel/",
+    "note": "From US$70"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": false,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Private (exclusively for guests) is available On-site parking. Reservation not needed.",
+   "type": "free_onsite",
+   "walk_m": 0,
+   "fee_krw_per_night": 0,
+   "reservation": "not_needed"
+  },
+  "key_spot_m": 20768,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-13] great location, very cozy and clean",
+    "[2026-01-08 겨울] the room itself was good and clean,"
+   ]
+  },
+  "clean.odor_mold": {
+   "pos": 1,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-01-08 겨울] there was a strong, ingrained tobacco smell, and the window couldn't be opened",
+    "[2026-01-08 겨울] , upon request, they changed our room to an identical one with no smell"
+   ]
+  },
+  "noise.road": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-01-08 겨울] excellent location, nestled in a quiet, historic (and very atmospheric) district"
+   ]
+  },
+  "loc.food": {
+   "pos": 3,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-10] the hotel's location is perfect for seeing all the main sights on foot",
+    "[2026-08-13] great location, very cozy and clean"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 3,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-22] located in an old building in the city center, the staff are friendly",
+    "[2026-11-25] lovely character hotel, great staff, comfortable rooms and the best breakfast we have had in turkey",
+    "[2026-08-13] the staff is attentive and friendly"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 3,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-25] lovely character hotel, great staff, comfortable rooms and the best breakfast we have had in turkey",
+    "[2026-05-14] very good breakfast"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 8,
+  "winter_count": 1,
+  "skipped_older": 5,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 1,
+   "de": 2,
+   "ru": 3,
+   "fr": 1,
+   "tr": 1
+  },
+  "read_as": {
+   "en": 8
+  },
+  "tags_used": [],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "8 km from Kayseri Erkilet Airport, approx. 16 mins by car",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "08:00–12:00",
+   "note2": "Front desk hours: 24/7",
+   "note3": "The property will provide check-in details after booking",
+   "note4": "If you will arrive outside of check-in hours, contact the property in advance"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Old Kayseri Houses",
+    "distance": "150m",
+    "walk_m": "150"
+   },
+   {
+    "name": "Çayırağası Konağı",
+    "distance": "230m",
+    "walk_m": "230"
+   },
+   {
+    "name": "Veli Altınkaya Basın Müzesi",
+    "distance": "260m",
+    "walk_m": "260"
+   },
+   {
+    "name": "KARATAŞ YEM",
+    "distance": "270m",
+    "walk_m": "270"
+   },
+   {
+    "name": "Tekkeönü Cami",
+    "distance": "300m",
+    "walk_m": "300"
+   },
+   {
+    "name": "Peynirli Camii",
+    "distance": "490m",
+    "walk_m": "490"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Location",
+    "positive": true,
+    "based_on": 1,
+    "text": "The hotel is situated in a historical part of the city, offering a unique and atmospheric experience. Its central location makes it convenient for exploring the city and nearby attractions, with easy access to restaurants and cultural sites.(based on 1 review)"
+   },
+   {
+    "title": "Cleanliness and Comfort",
+    "positive": true,
+    "based_on": 3,
+    "text": "Rooms are frequently mentioned as being clean and comfortable, with attention to detail in maintaining hygiene standards. Guests also appreciate the hotel's ambiance, which is described as cozy and welcoming, contributing to a restful stay.(based on 3 reviews)"
+   },
+   {
+    "title": "Breakfast",
+    "positive": true,
+    "based_on": 3,
+    "text": "Breakfast options are varied and flavorful, with guests specifically highlighting the quality and traditional Turkish flavors. The availability of diverse choices ensures a satisfying start to the day.(based on 3 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Private parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Private (exclusively for guests)",
+     "Location: On-site parking",
+     "Reservations: Not required"
+    ]
+   },
+   {
+    "name": "Valet parking",
+    "label": "Free",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 15,
+   "airport_mode": "렌터카, 시내→카이세리 공항 EST(공항이 시내 북쪽 약 5~10km)",
+   "snow_access": "moderate",
+   "snow_access_note": "숙소 자체는 시내 평지. 대신 스키장까지 산악도로 약 30~40분(문화관광부: 시내→스키장 30분)을 12/30·12/31 두 번 올라가야 함. 도로는 혹한기에도 개방 유지(Hürriyet), 폭설 직후 체인 가능"
+  },
+  "character": [
+   "카이세리 시내(스키장까지 차로 30~40분)"
+  ],
+  "area": "Kayseri 시내"
+ }
+}

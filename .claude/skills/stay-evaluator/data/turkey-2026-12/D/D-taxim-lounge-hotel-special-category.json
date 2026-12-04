@@ -1,0 +1,387 @@
+{
+ "id": "D-taxim-lounge-hotel-special-category",
+ "segment": "D",
+ "name": "Taxim Lounge Hotel Special Category",
+ "area": "Taksim",
+ "type": "hotel",
+ "character": [
+  "Taksim"
+ ],
+ "address": "Mahallesi, Katip Mustafa Çelebi, Hasnun Galip Sk. No: 9, Beyoglu, Istanbul, 34433, Türkiye",
+ "coord": [
+  41.034596,
+  28.981609
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-2509821/taxim-lounge-hotel-special-category/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.2,
+   "scale": 10,
+   "count": 151,
+   "categories": {
+    "cleanliness": 9.3,
+    "location": 9.3,
+    "service": 9.5,
+    "facilities": 8.9
+   },
+   "positive_reviews": 145,
+   "negative_reviews": 6,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-2509821/taxim-lounge-hotel-special-category/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Standard Double Room",
+   "bed_text": "1 Queen bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Comfort Triple Room",
+   "bed_text": "3 Single bed",
+   "area": "35m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Economy Double Room",
+   "bed_text": "1 Double bed",
+   "area": "14m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Twin Room",
+   "bed_text": "2 Single bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Comfort Quarduple Room",
+   "bed_text": "1 Queen bed and 2 Single bed",
+   "area": "35m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior Double Room",
+   "bed_text": "1 Queen bed",
+   "area": "25m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Family Quadruple Room, 1 Bedroom",
+   "bed_text": "1 Queen bed and 2 Single bed",
+   "area": "41m²",
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 53217.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-2509821/taxim-lounge-hotel-special-category/",
+    "note": "From KRW 53,217"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "transit_walk_min": 9,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Public (not only for guests) is available Off-site parking, and Charge, €10.00 (approx. KRW 14,307) Daily. Reservation not needed.",
+   "type": "far_or_uncertain",
+   "reservation": "not_needed"
+  }
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 7,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-28] the hotel is very clean, with beautiful, luxurious vintage-style décor",
+    "[2026-10-25] everything is very clean, and it's in a very convenient spot within walking distance to both the subway and several attractions"
+   ]
+  },
+  "clean.bedding": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-18] housekeeping every morning, fresh towels, clean bed linen, and the floors are mopped"
+   ]
+  },
+  "clean.odor_mold": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-03] unpleasant smell from the drain"
+   ]
+  },
+  "noise.road": {
+   "pos": 3,
+   "neg": 9,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-19] the only downside was the loud music playing late into the night",
+    "[2026-10-24] the karaoke bar next door kept making noise until 3 am, so i didn't get a good rest",
+    "[2026-10-18] the bars make noise from 9:00 pm to 4:00 am",
+    "[2026-10-18] therefore, if you want peace and quiet after a day of walking, this is definitely not the hotel for you,",
+    "[2026-10-13] it's quiet during the day"
+   ]
+  },
+  "noise.venues": {
+   "pos": 0,
+   "neg": 7,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-19] the only downside was the loud music playing late into the night",
+    "[2026-10-24] the karaoke bar next door kept making noise until 3 am, so i didn't get a good rest",
+    "[2026-10-18] the bars make noise from 9:00 pm to 4:00 am"
+   ]
+  },
+  "noise.night": {
+   "pos": 0,
+   "neg": 5,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-19] the only downside was the loud music playing late into the night",
+    "[2026-09-20] the only issue is the room facing the street and has bar with loud music very night till 2am",
+    "[2026-09-17] the surrounding bars were a bit noisy on saturday night"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 5,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": []
+  },
+  "sleep.room_temp": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-01] 그래서 신선한 공기와 시끄러운 음악을 즐기거나 답답한 정적을 견뎌야 합니다"
+   ]
+  },
+  "sleep.darkness": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-08] 창문이 세 개나 있었으며 암막 커튼이 설치되어 있었습니다"
+   ]
+  },
+  "bath.drainage": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-03] unpleasant smell from the drain"
+   ]
+  },
+  "loc.food": {
+   "pos": 14,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-03] the location is very convenient,  i had a hard time in sleeping",
+    "[2026-07-28] the hotel is located in the taksim area, near a pedestrian shopping street, offering convenient access and walking distance to major landmarks",
+    "[2026-10-25] great location"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 11,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-01] the staff are exceptionally warm and provide great service, and they even helped me arrange a late check-out",
+    "[2026-08-21] good hotel, friendly reception"
+   ]
+  },
+  "staff.problem_solving": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-03] the unfortunate thing is that these were not fixed during our stay"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 9,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-18] yes, the breakfast is the same every day,",
+    "[2026-09-17] the breakfast was delicious, and the staff were friendly",
+    "[2026-03-09] clean breakfast is nice"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 20,
+  "winter_count": 0,
+  "skipped_older": 6,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "zh": 5,
+   "ru": 8,
+   "en": 5,
+   "nl": 1,
+   "ko": 1
+  },
+  "read_as": {
+   "en": 15,
+   "ko": 5
+  },
+  "tags_used": [
+   "Delicious breakfast(46건→5)→amen.breakfast",
+   "Convenient location(14건→5)→loc.food",
+   "Comfortable bed(8건→5)→sleep.mattress"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "2,150 ft from Taksim Station, approx. 9 mins on foot",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "Before 12:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Istiklal Avenue",
+    "distance": "1300 ft",
+    "walk_m": "390"
+   },
+   {
+    "name": "Historic Areas of Istanbul",
+    "distance": "1950 ft",
+    "walk_m": "600"
+   },
+   {
+    "name": "Bosphorus",
+    "distance": "4350 ft",
+    "walk_m": "1320"
+   },
+   {
+    "name": "Aga Hamami",
+    "distance": "700 ft",
+    "walk_m": "210"
+   },
+   {
+    "name": "Hatay Medeniyetler Sofrasi Taksim",
+    "distance": "1200 ft",
+    "walk_m": "370"
+   },
+   {
+    "name": "Çiçek Pasajı",
+    "distance": "1250 ft",
+    "walk_m": "380"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Location",
+    "positive": true,
+    "based_on": 1,
+    "text": "The hotel is conveniently located near Istiklal Street, offering easy access to Taksim Square and major landmarks. It's ideal for exploring the city and is close to public transportation, making it a strategic choice for visitors.(based on 1 review)"
+   },
+   {
+    "title": "Service Quality",
+    "positive": true,
+    "based_on": null,
+    "text": "The staff is consistently praised for their friendliness and helpfulness. Guests appreciate their attentiveness and willingness to assist with any needs, often going above and beyond to ensure a pleasant stay."
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 6,
+    "text": "Some customers suggest improving the responsiveness and attentiveness of the service team, as well as ensuring fair treatment of all guests regardless of nationality, particularly in room allocations.(based on 6 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Public parking",
+    "label": "Additional charge",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: Off-site parking",
+     "Charges: Charge, €10.00 (approx. KRW 14,307) Daily",
+     "Reservations: Not required"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "analyst": {
+   "noise.nye": {
+    "score": 2.0,
+    "reason": "이스티클랄 거리 인근. 새해 전야 탁심 광장·이스티클랄 거리는 대규모 인파와 경찰 통제 구역(In Your Pocket 'New Year's Eve in Istanbul 2026' 안내; 과거 연도 bianet·Hürriyet Daily News 보도: 도로 통제·검문·게지공원 출입 통제)",
+    "tag": "EST"
+   }
+  },
+  "facts": {
+   "airport_min": 64,
+   "airport_mode": "도보 9분 + 지하철 M2→M11(환승 포함) 약 55분 EST",
+   "airport_source": "EST(공개 자료 합산): M2 탁심→가이레테페 3정거장 약 8분 + M2↔M11 환승 12~15분(FlyerTalk 이용기) + M11 가이레테페→이스탄불공항 약 30분(위키백과 M11·ftnnews) + 대기. Havaist 버스는 약 90분(wego·istanbul.com 안내)"
+  },
+  "options": [
+   {
+    "name": "Economy Double Room",
+    "bed_text": "1 double bed",
+    "price": {
+     "amount": 162378,
+     "currency": "KRW",
+     "per": "stay",
+     "basis": "neighbor_dated",
+     "taxes_included": true,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US",
+     "note": "A 구간(12/26~28) 날짜로 조회한 2박 총액 — D(12/31~1/2) 가격 아님. Total price: KRW 162,378 1 room × 2 nights incl. taxes & fees"
+    },
+    "cancel_text": null,
+    "breakfast_included": null,
+    "list": "전체 목록(표시 객실)"
+   },
+   {
+    "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+    "bed_text": null,
+    "price": {
+     "amount": 53217.0,
+     "currency": "KRW",
+     "per": "night",
+     "basis": "reference",
+     "taxes_included": null,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/istanbul-hotel-detail-2509821/taxim-lounge-hotel-special-category/",
+     "note": "From KRW 53,217"
+    }
+   }
+  ]
+ }
+}

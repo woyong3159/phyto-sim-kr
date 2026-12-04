@@ -1,0 +1,133 @@
+{
+ "id": "C-kaf-mount-erci-yes",
+ "segment": "C",
+ "name": "KAF MOUNT ERCİYES",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Yukari Mah. Tekir Yaylasi Küme Evler, Hacilar, 38210, Türkiye",
+ "coord": [
+  38.592014,
+  35.464032
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/hacilar-1-hotel-detail-126844896/kaf-mount-erciyes/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 8.0,
+   "scale": 10,
+   "count": 1,
+   "categories": {
+    "cleanliness": 8,
+    "location": 8,
+    "service": 8,
+    "facilities": 8
+   },
+   "positive_reviews": 1,
+   "negative_reviews": null,
+   "url": "https://www.trip.com/hotels/hacilar-1-hotel-detail-126844896/kaf-mount-erciyes/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Suite",
+   "bed_text": "Bedroom 1:1 Double bed ● Living Room:1 Single bed",
+   "area": "16m²",
+   "window": null
+  },
+  {
+   "name": "Standard Double or Twin Room with Mountain View",
+   "bed_text": "1 Double bed or 2 Single bed",
+   "area": "16m²",
+   "window": null
+  }
+ ],
+ "options": [],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "private_bathroom": true,
+  "key_spot_m": 210,
+  "key_spot_basis": "Trip.com 주변 시설 도보 거리(가장 가까운 리프트·스키장 지점)"
+ },
+ "mentions": {},
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 1,
+  "winter_count": 1,
+  "skipped_older": 0,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "tr": 1
+  },
+  "read_as": {
+   "en": 1
+  },
+  "tags_used": [],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "12 miles from Kayseri Erkilet Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "Before 12:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Erciyes Kayak Merkezi",
+    "distance": "700 ft",
+    "walk_m": "210"
+   },
+   {
+    "name": "Hacilar Kapi Teleferik",
+    "distance": "1150 ft",
+    "walk_m": "350"
+   },
+   {
+    "name": "Nur tepesi",
+    "distance": "1.4 miles",
+    "walk_m": "2240"
+   },
+   {
+    "name": "Kaptan Paintball",
+    "distance": "4.7 miles",
+    "walk_m": "7530"
+   },
+   {
+    "name": "Hunat Hatun Complex",
+    "distance": "4.7 miles",
+    "walk_m": "7520"
+   },
+   {
+    "name": "Halis Akvaryum",
+    "distance": "4.5 miles",
+    "walk_m": "7290"
+   }
+  ],
+  "ai_summary": [],
+  "parking_raw": null
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 35,
+   "airport_mode": "렌터카, 하즐라르(Hacılar) 쪽 접근 EST — 공항과 직선거리가 테키르보다 짧음. 도로 정보 부족"
+  },
+  "character": [
+   "에르지예스 하즐라르 게이트(스키장 안)"
+  ],
+  "area": "Erciyes Hacılar"
+ }
+}

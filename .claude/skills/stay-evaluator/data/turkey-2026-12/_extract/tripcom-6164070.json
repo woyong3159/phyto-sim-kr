@@ -1,0 +1,924 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/goreme-hotel-detail-6164070/heybe-hotel-and-spa/",
+ "fetched_at": "2026-12-04T08:11:12+00:00",
+ "hotel_id": "6164070",
+ "name": "Heybe Hotel & Spa",
+ "star": 3,
+ "address": "Aydınlı - Orta, Uzundere Cad No: 27, Goreme, 50180, Türkiye",
+ "zone": "",
+ "lat": 38.643122,
+ "lng": 34.826394,
+ "traffic": "18.6 miles from Nevsehir Kapadokya Airport (straight line distance)",
+ "pois": [
+  {
+   "name": "Hot Air Balloon Cappadocia",
+   "distance": "1350 ft",
+   "walk_m": "410"
+  },
+  {
+   "name": "Children park",
+   "distance": "350 ft",
+   "walk_m": "110"
+  },
+  {
+   "name": "Kervan carpet &kilim",
+   "distance": "250 ft",
+   "walk_m": "80"
+  },
+  {
+   "name": "Discovery Balloons",
+   "distance": "550 ft",
+   "walk_m": "160"
+  },
+  {
+   "name": "Cappadocia Cultural Antique Collection",
+   "distance": "850 ft",
+   "walk_m": "260"
+  },
+  {
+   "name": "Cappadocia | UNESCO World Heritage Sites",
+   "distance": "900 ft",
+   "walk_m": "270"
+  },
+  {
+   "name": "Balon Kalkış Noktası",
+   "distance": "900 ft",
+   "walk_m": "270"
+  },
+  {
+   "name": "Cappadocia Rug Collection",
+   "distance": "700 ft",
+   "walk_m": "220"
+  },
+  {
+   "name": "Oz Cappadocia",
+   "distance": "600 ft",
+   "walk_m": "190"
+  },
+  {
+   "name": "Cappadocia Workshop House",
+   "distance": "1100 ft",
+   "walk_m": "330"
+  }
+ ],
+ "rating": {
+  "score": 9.0,
+  "count": 97,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 8.6,
+   "location": 9.4,
+   "service": 9,
+   "facilities": 8.9
+  },
+  "positive_reviews": 95,
+  "negative_reviews": 2,
+  "level": "Great"
+ },
+ "tags": [
+  {
+   "name": "Clean pool",
+   "count": 26,
+   "positive": true
+  },
+  {
+   "name": "Great swimming pool",
+   "count": 26,
+   "positive": true
+  },
+  {
+   "name": "Awesome stay",
+   "count": 19,
+   "positive": true
+  },
+  {
+   "name": "Great location",
+   "count": 17,
+   "positive": true
+  },
+  {
+   "name": "Delicious breakfast",
+   "count": 16,
+   "positive": true
+  },
+  {
+   "name": "Great service",
+   "count": 13,
+   "positive": true
+  },
+  {
+   "name": "Loved the view",
+   "count": 7,
+   "positive": true
+  },
+  {
+   "name": "Convenient location",
+   "count": 5,
+   "positive": true
+  }
+ ],
+ "negative_tags": [],
+ "ai_summary": [
+  {
+   "title": "Cleanliness and accommodation experience",
+   "positive": true,
+   "based_on": null,
+   "text": "Most guests reported tidy, comfortable rooms with good bedding, and stable sleep quality. Check-in and check-out procedures are fast and convenient, and the hotel allows extended stays for guests who wish to prolong their visit."
+  },
+  {
+   "title": "Guest Suggestion",
+   "positive": false,
+   "based_on": 2,
+   "text": "Some customers suggest hotel rooms have moldy smell, poor cleaning, outdated furniture, unfulfilled promised manager communication, and false recently renovated advertisement.(based on 2 reviews)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "14:00–24:00",
+  "Check-out": "Before 11:00",
+  "note2": "Front desk hours: 24/7"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "Free",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Indoor swimming pool": [
+   {
+    "name": "Heated pool",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Parking": [
+   {
+    "name": "Public parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: On-site parking",
+     "Reservations: Not required"
+    ]
+   },
+   {
+    "name": "Valet parking",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Parking (설명)": [
+   {
+    "name": "Public (not only for guests) is available On-site parking. Reservation not needed.",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Transportation": [
+   {
+    "name": "Car rentals",
+    "label": "",
+    "icon": "carRental",
+    "info": []
+   },
+   {
+    "name": "Shuttle service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Airport pick-up",
+    "label": "Additional charge",
+    "icon": "pickup",
+    "info": [
+     "Name: Airport pick-up"
+    ]
+   },
+   {
+    "name": "Airport drop-off",
+    "label": "Additional charge",
+    "icon": "",
+    "info": [
+     "Name: Airport drop-off"
+    ]
+   },
+   {
+    "name": "Taxi booking service",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Restaurant": [
+   {
+    "name": "Restaurant",
+    "label": "",
+    "icon": "defect",
+    "info": [
+     "None: No additional info available"
+    ]
+   }
+  ],
+  "Business services": [
+   {
+    "name": "Postal service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fax/copying service",
+    "label": "",
+    "icon": "printer",
+    "info": []
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Concierge service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Translation tools available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Express check-in and check-out",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Safe at front desk",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Luggage storage",
+    "label": "",
+    "icon": "baggage",
+    "info": []
+   },
+   {
+    "name": "Wake-up call",
+    "label": "",
+    "icon": "wakeUp",
+    "info": []
+   },
+   {
+    "name": "Tour and ticket booking service",
+    "label": "",
+    "icon": "polyglot",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Arabic",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Turkish",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Food & drink": [
+   {
+    "name": "Cafe",
+    "label": "",
+    "icon": "coffee",
+    "info": []
+   },
+   {
+    "name": "Bar",
+    "label": "",
+    "icon": "bar",
+    "info": []
+   },
+   {
+    "name": "Lobby bar",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "No smoking in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Garden",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoking area",
+    "label": "",
+    "icon": "smoking",
+    "info": []
+   },
+   {
+    "name": "Water purifier",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Health & wellness": [
+   {
+    "name": "Spa",
+    "label": "Additional charge",
+    "icon": "spa",
+    "info": []
+   },
+   {
+    "name": "Horse riding",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Massage room",
+    "label": "",
+    "icon": "massage",
+    "info": []
+   },
+   {
+    "name": "Sauna",
+    "label": "Additional charge",
+    "icon": "sauna",
+    "info": []
+   },
+   {
+    "name": "Turkish bath (Hammam)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Bathing facilities",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Hiking",
+    "label": "",
+    "icon": "onfoot",
+    "info": []
+   }
+  ],
+  "Cleaning services": [
+   {
+    "name": "Ironing service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Clothes dryer",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (on-site)",
+    "label": "Additional charge",
+    "icon": "access",
+    "info": []
+   }
+  ],
+  "Safety & security": [
+   {
+    "name": "Smoke detector",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "CCTV in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "First aid room",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "First aid kit",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire extinguisher",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Security personnel",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Carbon monoxide alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Indoor swimming pool",
+  "Horse riding",
+  "Hiking",
+  "Sauna",
+  "Spa",
+  "Massage room",
+  "Public parking",
+  "Airport pick-up",
+  "Luggage storage",
+  "Bar",
+  "Cafe",
+  "Airport drop-off",
+  "Taxi booking service",
+  "Car rentals",
+  "Wake-up call",
+  "Wi-Fi in public areas"
+ ],
+ "rooms": [
+  {
+   "name": "Standard Room",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed"
+   ],
+   "max_person": 2,
+   "area": "20m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Shower",
+    "Tea bags",
+    "Daily housekeeping"
+   ]
+  },
+  {
+   "name": "Suite",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed(1m wide)"
+   ],
+   "max_person": 2,
+   "area": "30m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Tea bags",
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "Stone Twin Room",
+   "bed": "2 Single bed",
+   "bed_detail": [
+    "2 Single bed(0m wide)"
+   ],
+   "max_person": 2,
+   "area": "20m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Tea bags",
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "Economy Room",
+   "bed": "2 Single bed",
+   "bed_detail": [
+    "2 Single bed(0m wide)"
+   ],
+   "max_person": 2,
+   "area": "18m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Shower",
+    "Tea bags",
+    "Private toilet"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2026-11-28",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "Economy Room",
+   "text": "Cozy !\nNice hotel \nPerfect for the Winter !\nNice rooftop for the breakfast with Balloons 🎈",
+   "text_en": "Cozy !\nNice hotel \nPerfect for the Winter !\nNice rooftop for the breakfast with Balloons 🎈",
+   "hotel_reply": false,
+   "id": "2188370552"
+  },
+  {
+   "date": "2026-11-02",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Traveling with friends",
+   "room": "Stone Twin Room",
+   "text": "Красивая зона бассейна, бассейн тёплый, очень приятное и уютное место для отдыха, на лежаках мягкие полотенца. Вкусный завтрак и видовая терраса. Вообще дизайн отеля и номеров очень понравился, проникаешься атмосферой Каппадокии ещё больше. Местоположение тоже очень понравилось, везде в городе близко дойти пешком. Для поездок по окрестностям лучше взять в аренду машину.",
+   "text_en": "The pool area is beautiful—the water is warm, and it’s a truly pleasant, cozy spot to relax, with soft towels provided on the loungers. The breakfast is delicious, and the terrace offers stunning views. Overall, we loved the hotel’s design and room decor—it really deepens the Cappadocia experience. The location is also excellent: everything in town is within easy walking distance. For exploring the surrounding region, however, we recommend renting a car.",
+   "hotel_reply": false,
+   "text_ko": "수영장 구역은 아름답고 따뜻하며, 선베드에 놓인 부드러운 타월 덕분에 편안하게 휴식을 취하기에 아주 좋은 아늑한 공간입니다. 아침 식사도 맛있었고, 테라스에서는 멋진 전망을 감상할 수 있었습니다. 전반적으로 호텔과 객실 디자인이 정말 마음에 들었고, 카파도키아의 분위기에 흠뻑 빠져들 수 있었습니다. 위치도 훌륭해서 마을의 모든 곳을 걸어서 갈 수 있었습니다. 주변 지역을 둘러보려면 렌터카를 이용하는 것이 가장 좋습니다.",
+   "id": "2161266954"
+  },
+  {
+   "date": "2026-10-20",
+   "stay_month": "2026-10",
+   "rating10": 8.5,
+   "sub": {
+    "ratingAll": 8.5,
+    "ratingLocation": 10,
+    "ratingFacility": 6,
+    "ratingService": 8,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Couple",
+   "room": "Economy Room",
+   "text": "Выбирали отель именно с бассейном, в поселке Гёреме, а также с завтраками. Случайно забронировали отель с раздельными кроватями, но отель быстро ответил и успокоил, что кровать будет двухспальная. Персонал совсем не говорит по русски, наверное, для нас это был больше минус. Есть небольшая парковка прямо у отеля, всегда было местечко для нас. Бассейн теплый, есть полотенца. Завтрак самый обычный, выбор небольшой. Красивая терасса. А теперь минусы … очень сильная слышимость, дверь закрывается на античный замок, но от ветра она открывалась и каждый мог заглянуть к нам 🤭 номер эконом очень маленький, с видом на соседний дом и мусор, в ванной тесно даже одному человеку. В следующий раз, экономить уж точно не будем, возьмем отель получше.",
+   "text_en": "We specifically looked for a hotel in Göreme with a swimming pool and breakfast included. We accidentally booked a room with twin beds, but the hotel responded promptly and reassured us that it would be a double bed. The staff doesn't speak Russian at all, which was probably a bit of a downside for us. There is a small parking lot right at the hotel, and we always managed to find a spot. The pool is warm and towels are provided. Breakfast is very basic with a limited selection. The terrace is lovely. Now for the negatives… the sound insulation is very poor; the door has an old-fashioned lock, but the wind kept blowing it open, allowing anyone to peek inside 🤭 The economy room is extremely tiny, with a view of the neighboring house and trash, and the bathroom is cramped even for one person. Next time we definitely won't skimp on the budget and will choose a better hotel.",
+   "hotel_reply": false,
+   "text_ko": "저희는 괴레메 마을에 있는 수영장이 있고 조식이 포함된 호텔을 일부러 골랐습니다. 그런데 실수로 트윈 침대가 있는 방을 예약했는데, 호텔 측에서 바로 연락을 줘서 더블 침대로 바뀌겠다고 안심시켜 주었습니다. 직원들이 러시아어를 전혀 못 한다는 점은 좀 아쉬웠습니다. 호텔 바로 옆에 작은 주차장이 있어서 주차는 항상 가능했습니다. 수영장은 따뜻했고 수건도 제공되었습니다. 조식은 종류가 많지 않고 기본적인 구성이었습니다. 테라스는 정말 아름다웠습니다. 이제 단점을 말씀드리자면... 호텔이 너무 시끄러웠고, 문에 달린 오래된 자물쇠도 바람이 불면 열려서 누군가 안을 들여다볼 수 있었습니다. 🤭 이코노미룸은 너무 작고 옆 건물과 쓰레기가 보이는 창밖으로 보였으며, 욕실은 한 사람이 쓰기에도 비좁았습니다. 다음에는 절대 돈을 아끼지 않고 더 좋은 호텔을 예약할 생각입니다.",
+   "id": "2146492380"
+  },
+  {
+   "date": "2026-09-07",
+   "stay_month": "2026-08",
+   "rating10": 8.5,
+   "sub": {
+    "ratingAll": 8.5,
+    "ratingLocation": 8,
+    "ratingFacility": 8,
+    "ratingService": 10,
+    "ratingRoom": 8
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Standard Room",
+   "text": "I made a mistake with my booking but the hotel made my stay easy and let me stay in the same room I’ve previously wanted to book for longer.",
+   "text_en": "I made a mistake with my booking but the hotel made my stay easy and let me stay in the same room I’ve previously wanted to book for longer.",
+   "hotel_reply": false,
+   "text_ko": "예약을 잘못해서 곤란했지만, 호텔 측에서 제가 원래 예약하고 싶었던 방에서 더 오래 머물 수 있도록 조치해주셔서 편안하게 지낼 수 있었습니다.",
+   "id": "2095163880"
+  },
+  {
+   "date": "2026-07-23",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Solo traveler",
+   "room": "Standard Room",
+   "text": "Отличный отель \nЗаселили ранишь времени \nОтличный вид с террасы \nХорошие завтраки",
+   "text_en": "Excellent hotel.\nChecked in early.\nGreat view from the terrace.\nGood breakfasts.",
+   "hotel_reply": false,
+   "text_ko": "훌륭한 호텔입니다. 체크인 시간보다 일찍 입실하게 해주셔서 좋았습니다. 테라스 뷰도 최고였고, 아침 식사도 훌륭했습니다.",
+   "id": "2033570510"
+  },
+  {
+   "date": "2026-06-22",
+   "stay_month": "2026-06",
+   "rating10": 9.2,
+   "sub": {
+    "ratingAll": 9.2,
+    "ratingLocation": 10,
+    "ratingFacility": 9,
+    "ratingService": 9,
+    "ratingRoom": 9
+   },
+   "lang": "zh",
+   "travel_type": "Couple",
+   "room": "Stone Twin Room",
+   "text": "非常漂亮的一家酒店，喜歡整體的氛圍感。住了一晚石窟酒店，換一個風格也不錯。\n房間乾淨整潔，無味，廁所浴室偏小。浴室的淋浴頭是像電話筒一樣，要拎起來架上去很好玩。\n酒店對面就是拉麪店，還挺好找。\n酒店的員工服裝都是定製的，很好看，員工更是俊男靚女，哈哈哈去了你們就知道了。",
+   "text_en": "A truly beautiful hotel, I loved the overall vibe. After staying one night in a cave hotel, it was nice to experience a different style. The room was clean, tidy, and odor-free, though the toilet and bathroom were a bit small. The showerhead in the bathroom was like a telephone receiver, which was fun to pick up and place back on the holder. There's a ramen shop right opposite the hotel, and it's quite easy to find. The hotel staff's uniforms are all custom-made and look great, and the staff themselves are all handsome men and beautiful women, haha, you'll see what I mean when you go there.",
+   "hotel_reply": false,
+   "text_ko": "정말 멋진 호텔이었고, 전반적인 분위기가 좋았습니다. 석굴 호텔에서 하룻밤 묵었는데, 다른 스타일도 괜찮네요.\n방은 깨끗하고 깔끔했으며, 냄새도 없었습니다. 화장실과 욕실은 좀 작았습니다. 욕실 샤워기는 전화기처럼 들고 거는 방식이라 재미있었어요.\n호텔 바로 맞은편에 라멘집이 있어서 찾기 쉬웠습니다.\n호텔 직원 유니폼이 모두 맞춤 제작되어 멋있었고, 직원분들도 다들 훈남훈녀라서 깜짝 놀랐습니다. 하하하, 가보시면 아실 거예요.",
+   "id": "1994033235"
+  },
+  {
+   "date": "2026-09-16",
+   "stay_month": "2026-09",
+   "rating10": 9.5,
+   "sub": {
+    "ratingAll": 9.5,
+    "ratingLocation": 8,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Couple",
+   "room": "Stone Twin Room",
+   "text": "Вежливый персонал . Отличные завтраки на шикарной террасе . Все близко . Есть спа ( надо резервировать заранее) в спа работает мастер из индонезии. Кападокия прекрасна . ОтельРекомендую",
+   "text_en": "Polite staff. Excellent breakfasts on a gorgeous terrace. Everything is close by. There's a spa (needs advance reservation), and a master from Indonesia works there. Cappadocia is wonderful. I recommend this hotel.",
+   "hotel_reply": false,
+   "text_ko": "친절한 직원. 멋진 테라스에서 훌륭한 아침 식사. 모든 것이 가깝습니다. 스파가 있습니다 (미리 예약해야 함). 스파에는 인도네시아에서 온 전문가가 있습니다. 카파도키아는 아름답습니다. 호텔을 추천합니다.",
+   "id": "2105569685"
+  },
+  {
+   "date": "2026-11-27",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Room",
+   "text": "不想住洞穴酒店的可以考慮這家，地理位置不錯房間也很乾凈。",
+   "text_en": "If you don't want to stay in a cave hotel, you might want to consider this place. The location is great and the rooms are very clean.",
+   "hotel_reply": false,
+   "text_ko": "동굴 호텔에서 묵고 싶지 않으신 분들께 추천합니다. 위치도 좋고 방도 매우 깨끗해요.",
+   "id": "2187976888"
+  },
+  {
+   "date": "2026-05-04",
+   "stay_month": "2026-03",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Traveling with friends",
+   "room": "Stone Twin Room",
+   "text": "Отличный атмосферный отельчик. Все чисто и уютно.  Обслуживание на уровне. Спасибо за всё",
+   "text_en": "Excellent atmospheric hotel. Everything is clean and cozy. The service is top-notch. Thanks for everything!",
+   "hotel_reply": false,
+   "id": "1935436864"
+  },
+  {
+   "date": "2026-02-22",
+   "stay_month": "2026-02",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Economy Room",
+   "text": "Absolutely amazing hotel!! Location is perfect, the rooms were super cozy with all amenities. The staff were incredibly kind and helpful. And the breakfast was fantastic!! I’d highly recommend staying here; their service was excellent. It was so nice that we even extended our stay for another night! Thank you for such an amazing and welcoming stay!",
+   "text_en": "Absolutely amazing hotel!! Location is perfect, the rooms were super cozy with all amenities. The staff were incredibly kind and helpful. And the breakfast was fantastic!! I’d highly recommend staying here; their service was excellent. It was so nice that we even extended our stay for another night! Thank you for such an amazing and welcoming stay!",
+   "hotel_reply": false,
+   "text_ko": "정말 환상적인 호텔이었어요!! 위치도 최고였고, 객실은 모든 편의시설이 갖춰져 있어서 아주 아늑했습니다. 직원분들도 정말 친절하고 도움을 많이 주셨어요. 그리고 조식도 정말 훌륭했습니다!! 강력 추천합니다. 서비스가 정말 최고였어요. 너무 좋아서 하루 더 연장했답니다! 이렇게 멋지고 따뜻한 숙박 경험을 제공해주셔서 감사합니다!",
+   "id": "1853750273"
+  },
+  {
+   "id": "2050165369",
+   "date": "2026-08-05",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "친구와 여행",
+   "room": "스톤 트윈룸",
+   "text": "Excellent experience with nice staff and tidy room. The water pressure was a bit low but everything else was fine",
+   "text_en": "Excellent experience with nice staff and tidy room. The water pressure was a bit low but everything else was fine",
+   "text_ko": "친절한 직원과 깔끔한 객실 덕분에 훌륭한 경험이었습니다. 수압이 조금 약했지만 다른 모든 것은 괜찮았습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1175184441",
+   "date": "2024-07-12",
+   "stay_month": "2024-07",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "가족 단위",
+   "room": "스톤 트윈룸",
+   "text": "수영장이 너무 예뻐서 예약을 결정한 곳!\n우리는 안탈리아에서 야간 버스를 타고 와서 아침에 피곤했는데 얼리체크인이 가능해서 일찍부터 쉴 수 있었어요!\n그리고 직원들은 항상 친절하고 적극적이라서 너무 고마웠습니다 ㅎㅎ 가격도 만족!",
+   "text_en": "",
+   "text_ko": "수영장이 너무 예뻐서 예약을 결정한 곳!\n우리는 안탈리아에서 야간 버스를 타고 와서 아침에 피곤했는데 얼리체크인이 가능해서 일찍부터 쉴 수 있었어요!\n그리고 직원들은 항상 친절하고 적극적이라서 너무 고마웠습니다 ㅎㅎ 가격도 만족!",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2091670957",
+   "date": "2026-09-04",
+   "stay_month": "2026-08",
+   "rating10": 9.5,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "친구와 여행",
+   "room": "버짓룸",
+   "text": "房間水壓不足，熱水不穩，不主動提供沖涼液等，但可向reception 取。\n早餐10歐一位，天台有地毯睇熱球但不大",
+   "text_en": "",
+   "text_ko": "객실 수압이 약하고, 온수 공급이 불안정하며, 샤워젤을 적극적으로 제공하지 않지만 프런트에서 받을 수 있습니다.\n조식은 1인당 10유로이며, 옥상 카펫에서 따뜻한 햇살을 감상할 수 있지만 규모는 크지 않습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1878209161",
+   "date": "2026-03-17",
+   "stay_month": "2026-03",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ru",
+   "travel_type": "친구와 여행",
+   "room": "스톤 트윈룸",
+   "text": "В отеле останавливались на две ночи.  Местоположение отеля в городе Гёреме большого значения не имеет, потому что городок маленький, отовсюду до центра 5 минут пешком. Но есть отели, в которые нужно подниматься круто в гору. Наш отель располагается на ровной поверхности.  На все экскурсии, на полёт, в аэропорт гостей забирают прямо из отеля, что очень удобно.  Полёт и экскурсии можно заказывать на ресепшене. \nОтель оформлен интересно, аутентично, под старину.\nЗавтраки в отеле не покупали - ничего не могу сказать. \nА ещё у нас потерялся багаж в аэропорту вместе с нашими купальниками, поэтому в бассейн, спа зону мы тоже не попали. \nОчень удобные кровати в номере. Вода в бутылках неограниченно. В номере чайник, есть чай, кофе. \nОчень благодарны сотруднику ресепшена - он помогал нам с розыском багажа, и он же нам принёс потерянную сумку. Порадовал нас 😄. \nНе против снова остановиться в этом отеле.",
+   "text_en": "",
+   "text_ko": "저희는 이 호텔에서 이틀 밤을 묵었습니다. 괴레메 시내 자체가 작아서 호텔 위치는 그다지 중요하지 않았습니다. 시내 중심가까지 걸어서 5분이면 모든 곳에 갈 수 있었거든요. 하지만 다른 호텔들은 언덕길을 올라가야 하는 곳도 있는데, 저희 호텔은 평지에 있어서 좋았습니다. 호텔에서 모든 관광, 항공편, 공항 픽업 서비스를 제공해줘서 매우 편리했습니다. 항공편과 관광은 프런트에서 예약할 수 있습니다.\n\n호텔은 고풍스럽고 독특한 분위기로 꾸며져 있었습니다.\n\n저희는 조식을 이용하지 않아서 조식에 대해서는 말씀드릴 수 없습니다.\n\n공항에서 수영복과 함께 짐을 잃어버려서 수영장과 스파를 이용하지 못했습니다.\n\n객실 침대는 매우 편안했습니다. 생수도 무제한으로 제공되었고, 차와 커피를 마실 수 있는 전기 주전자도 있었습니다.\n\n프런트 직원분께 정말 감사했습니다. 짐을 찾는 데 도움을 주셨고, 잃어버린 가방까지 가져다주셨습니다. 정말 고마웠습니다 😄.\n\n다음에 또 이 호텔에 묵을 의향이 있습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1867724405",
+   "date": "2026-03-06",
+   "stay_month": "2026-02",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "가족 단위",
+   "room": "스톤 트윈룸",
+   "text": "房間乾淨整潔，設施齊全，床品舒適，睡得很安穩。前台服務熱情周到，辦理入住退房快捷方便。地理位置優越，出行便利，周邊配套完善。整體體驗非常好，性價比高，下次還會選擇入住，強烈推薦！",
+   "text_en": "",
+   "text_ko": "객실은 깨끗하고 정돈되어 있었으며, 필요한 모든 것이 갖춰져 있었고 침구도 편안해서 아주 잘 잤습니다. 프런트 데스크 직원들은 친절하고 세심했으며, 체크인과 체크아웃 절차도 빠르고 편리했습니다. 위치도 훌륭해서 여행하기 편리하고 주변에 편의시설도 많았습니다. 전반적으로 매우 만족스러운 경험이었고, 가격 대비 만족도가 높아 다음에 또 숙박할 의향이 있습니다. 강력 추천합니다!",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2043149241",
+   "date": "2026-07-31",
+   "stay_month": "2026-07",
+   "rating10": 7,
+   "sub": {},
+   "lang": "fr",
+   "travel_type": "가족 단위",
+   "room": "버짓룸",
+   "text": "Bien placé calme. Ménage très moyen car plein de poussière sous les table et pas un seul coup de balai ou aspirateur en 3 jours.\nPetit déjeuner très bien et personnel très sympa",
+   "text_en": "Well-located and quiet. Housekeeping was very mediocre as there was a lot of dust under the tables, and it seemed like no one had swept or vacuumed in 3 days. Breakfast was very good and the staff were very friendly.",
+   "text_ko": "위치도 좋고 조용했어요. 하지만 청소 상태는 매우 아쉬웠습니다. 테이블 밑에 먼지가 많았고, 3일 동안 한 번도 청소나 진공청소를 하지 않은 것 같았어요.\n\n아침 식사는 아주 맛있었고 직원들도 친절했습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2112225343",
+   "date": "2026-09-22",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ru",
+   "travel_type": "커플",
+   "room": "버짓룸",
+   "text": "Отличное расположение! Аутентичный интерьер. Вкусный завтрак. И наличие бассейна. Правда непонятно со спа зоной. Видимо надо заранее бронировать.",
+   "text_en": "",
+   "text_ko": "위치가 정말 좋아요! 독특한 인테리어에 맛있는 아침 식사, 그리고 수영장까지! 스파 시설은 좀 애매한데, 아마 미리 예약해야 할 것 같아요.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1871885740",
+   "date": "2026-03-10",
+   "stay_month": "2026-03",
+   "rating10": 8.5,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Standard Room",
+   "text": "Big room, but toilet showering system can be improved,water spilled everywhere",
+   "text_en": "Big room, but toilet showering system can be improved,water spilled everywhere",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2128326137",
+   "date": "2026-10-06",
+   "stay_month": "2026-08",
+   "rating10": 3.5,
+   "sub": {},
+   "lang": "de",
+   "travel_type": "Couple",
+   "room": "Economy Room",
+   "text": "In den Zimmer stinkt es nach Schimmel , sehr dreckig und alte Möbel ich empfehle es nicht weiter",
+   "text_en": "The rooms smell musty, are very dirty, and have old furniture. I do not recommend it.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1952646487",
+   "date": "2026-05-18",
+   "stay_month": "2026-05",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Suite",
+   "text": "We had a good time at the hotel , close to the city centre  and great spot if you want to take pictures of the balloons , swimming available at anytime during the day ,m",
+   "text_en": "We had a good time at the hotel , close to the city centre  and great spot if you want to take pictures of the balloons , swimming available at anytime during the day ,m",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From KRW 86,180",
+  "currency": "KRW",
+  "amount": 86180.0
+ },
+ "review_pages": [
+  {
+   "url": "https://kr.trip.com/hotels/goreme-hotel-detail-6164070/heybe-hotel-and-spa/review.html",
+   "fetched_at": "2026-12-04T08:23:10+00:00",
+   "added": 7
+  },
+  {
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-6164070/heybe-hotel-and-spa/review.html",
+   "fetched_at": "2026-12-04T08:23:05+00:00",
+   "added": 3
+  }
+ ]
+}

@@ -1,0 +1,1055 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/istanbul-hotel-detail-744510/ramada-plaza-by-wyndham-istanbul-city-center/",
+ "fetched_at": "2026-12-04T08:09:15+00:00",
+ "hotel_id": "744510",
+ "name": "Ramada Plaza by Wyndham Istanbul City Center",
+ "star": 5,
+ "address": "Ergenekon, Halaskargazi Cd. No: 63, 34373, Sisli, Istanbul, 34373, Türkiye",
+ "zone": "Nisantasi",
+ "lat": 41.05128,
+ "lng": 28.98732,
+ "traffic": "1,000 ft from metro station (Osmanbey), approx. 6 mins on foot",
+ "pois": [
+  {
+   "name": "Istanbul Congress Center",
+   "distance": "3400 ft",
+   "walk_m": "1040"
+  },
+  {
+   "name": "Bosphorus",
+   "distance": "1.7 miles",
+   "walk_m": "2730"
+  },
+  {
+   "name": "Istanbul Lutfi Kirdar International Convention & Exhibition Center",
+   "distance": "2250 ft",
+   "walk_m": "680"
+  },
+  {
+   "name": "Cemal Reşit Rey Concert Hall",
+   "distance": "2900 ft",
+   "walk_m": "880"
+  },
+  {
+   "name": "Yapı Kredi bomontiada",
+   "distance": "1.6 miles",
+   "walk_m": "2500"
+  },
+  {
+   "name": "İBB Maçka Democracy Park",
+   "distance": "4150 ft",
+   "walk_m": "1260"
+  },
+  {
+   "name": "Harbiye Cemil Topuzlu Open Air Theatre",
+   "distance": "3700 ft",
+   "walk_m": "1120"
+  },
+  {
+   "name": "Istiklal Avenue",
+   "distance": "1.6 miles",
+   "walk_m": "2540"
+  },
+  {
+   "name": "KüçükÇiftlik Park",
+   "distance": "4800 ft",
+   "walk_m": "1460"
+  },
+  {
+   "name": "Dolmabahce Palace",
+   "distance": "1.3 miles",
+   "walk_m": "2170"
+  }
+ ],
+ "rating": {
+  "score": 8.8,
+  "count": 274,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 8.8,
+   "location": 9.4,
+   "service": 8.6,
+   "facilities": 8.4
+  },
+  "positive_reviews": 260,
+  "negative_reviews": 14,
+  "level": "Very good"
+ },
+ "tags": [
+  {
+   "name": "Great service",
+   "count": 49,
+   "positive": true
+  },
+  {
+   "name": "Awesome stay",
+   "count": 40,
+   "positive": true
+  },
+  {
+   "name": "Easy to get around",
+   "count": 19,
+   "positive": true
+  },
+  {
+   "name": "Delicious breakfast",
+   "count": 18,
+   "positive": true
+  },
+  {
+   "name": "Convenient location",
+   "count": 18,
+   "positive": true
+  },
+  {
+   "name": "Close to metro",
+   "count": 11,
+   "positive": true
+  },
+  {
+   "name": "Clean pool",
+   "count": 8,
+   "positive": true
+  },
+  {
+   "name": "Great swimming pool",
+   "count": 8,
+   "positive": true
+  }
+ ],
+ "negative_tags": [],
+ "ai_summary": [
+  {
+   "title": "Cleanliness",
+   "positive": true,
+   "based_on": 64,
+   "text": "Many guests appreciate the cleanliness of the hotel, noting that rooms and common areas are well-maintained. The housekeeping staff is praised for their friendliness and attentiveness, contributing positively to the overall stay.(based on 64 reviews)"
+  },
+  {
+   "title": "Guest Suggestion",
+   "positive": false,
+   "based_on": 14,
+   "text": "Some customers suggest improving room cleanliness, transaction transparency, room readiness, and customer service.(based on 14 reviews)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "After 15:00",
+  "Check-out": "Before 11:00",
+  "note2": "Front desk hours: 24/7"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "Free",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Outdoor swimming pool": [
+   {
+    "name": "Rooftop pool",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Heated pool",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Opening times",
+    "label": "",
+    "icon": "",
+    "info": [
+     "None: Open all year"
+    ]
+   }
+  ],
+  "Parking": [
+   {
+    "name": "Public parking",
+    "label": "Additional charge",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: On-site parking",
+     "Charges: Charge, €19.00 (approx. KRW 27,183) Daily",
+     "Reservations: Not required"
+    ]
+   },
+   {
+    "name": "Car charging facilities",
+    "label": "",
+    "icon": "carChargingStation",
+    "info": [
+     "Location: On site",
+     "Charging method: Fast",
+     "Type: Standard charging station",
+     "Availability: Limited parking spaces"
+    ]
+   }
+  ],
+  "Parking (설명)": [
+   {
+    "name": "Public (not only for guests) is available On-site parking, and Charge, €19.00 (approx. KRW 27,183) Daily. Reservation not needed.",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Transportation": [
+   {
+    "name": "Taxi booking service",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Restaurant": [
+   {
+    "name": "Restaurant",
+    "label": "",
+    "icon": "restaurantline",
+    "info": [
+     "None: No additional info available"
+    ]
+   }
+  ],
+  "Business services": [
+   {
+    "name": "Fax/copying service",
+    "label": "",
+    "icon": "printer",
+    "info": []
+   },
+   {
+    "name": "Conference room",
+    "label": "Additional charge",
+    "icon": "business",
+    "info": []
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Translation tools available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Bellhop",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Luggage storage",
+    "label": "",
+    "icon": "baggage",
+    "info": []
+   },
+   {
+    "name": "Wake-up call",
+    "label": "",
+    "icon": "wakeUp",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Chinese (Mandarin)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "French",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Turkish",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Food & drink": [
+   {
+    "name": "Bar",
+    "label": "",
+    "icon": "bar",
+    "info": []
+   },
+   {
+    "name": "Lobby bar",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Room service",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "Non-smoking floor",
+    "label": "",
+    "icon": "noSmoking",
+    "info": []
+   },
+   {
+    "name": "Smoking area",
+    "label": "",
+    "icon": "smoking",
+    "info": []
+   },
+   {
+    "name": "Elevator",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Health & wellness": [
+   {
+    "name": "Spa",
+    "label": "",
+    "icon": "spa",
+    "info": []
+   },
+   {
+    "name": "Gym",
+    "label": "Free",
+    "icon": "gym",
+    "info": [
+     "Business hours: [Mon - Sun] 00:00-23:59"
+    ]
+   },
+   {
+    "name": "Massage room",
+    "label": "",
+    "icon": "massage",
+    "info": []
+   },
+   {
+    "name": "Sauna",
+    "label": "",
+    "icon": "sauna",
+    "info": []
+   },
+   {
+    "name": "Sunbathing area",
+    "label": "",
+    "icon": "sunbath",
+    "info": []
+   },
+   {
+    "name": "Turkish bath (Hammam)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Full-service spa",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Cleaning services": [
+   {
+    "name": "Dry cleaning",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Accessibility": [
+   {
+    "name": "Accessible rooms available",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Safety & security": [
+   {
+    "name": "Intruder alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoke detector",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "CCTV in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire extinguisher",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Security personnel",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Sunbathing area",
+  "Outdoor swimming pool",
+  "Sauna",
+  "Spa",
+  "Massage room",
+  "Gym",
+  "Public parking",
+  "EV charging station",
+  "Bar",
+  "Restaurant",
+  "Taxi booking service",
+  "Conference room",
+  "Wi-Fi in public areas",
+  "Luggage storage"
+ ],
+ "rooms": [
+  {
+   "name": "Standard Room",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed"
+   ],
+   "max_person": 2,
+   "area": "25m²",
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "TV",
+    "Shower"
+   ]
+  },
+  {
+   "name": "King Junior Suite",
+   "bed": "1 King bed and 1 Sofa bed",
+   "bed_detail": [
+    "1 King bed and 1 Sofa bed"
+   ],
+   "max_person": 3,
+   "area": "50m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "TV",
+    "Shower"
+   ]
+  },
+  {
+   "name": "King Suite",
+   "bed": "1 King bed and 1 Sofa bed",
+   "bed_detail": [
+    "1 King bed and 1 Sofa bed"
+   ],
+   "max_person": 3,
+   "area": "70m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "TV",
+    "Shower"
+   ]
+  },
+  {
+   "name": "Standard 2 Twin Room",
+   "bed": "2 Single bed",
+   "bed_detail": [
+    "2 Single bed"
+   ],
+   "max_person": 2,
+   "area": "25m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "TV",
+    "Shower"
+   ]
+  },
+  {
+   "name": "Superior King Room",
+   "bed": "1 King bed",
+   "bed_detail": [
+    "1 King bed"
+   ],
+   "max_person": 3,
+   "area": "35m²",
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "TV",
+    "Shower"
+   ]
+  },
+  {
+   "name": "Superior Twin Room",
+   "bed": "2 Single bed",
+   "bed_detail": [
+    "2 Single bed"
+   ],
+   "max_person": 2,
+   "area": "35m²",
+   "window": "Fixed window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "TV",
+    "Shower"
+   ]
+  },
+  {
+   "name": "Premium Room",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed(1m wide)"
+   ],
+   "max_person": 2,
+   "area": "35m²",
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "TV",
+    "Shower"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2026-10-09",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Business traveler",
+   "room": "Standard Room",
+   "text": "Perfect location. New renovation. Good breakfast. Nice pool on the top of the building with grate view of Istanbul city.",
+   "text_en": "Perfect location. New renovation. Good breakfast. Nice pool on the top of the building with grate view of Istanbul city.",
+   "hotel_reply": false,
+   "id": "2134508723"
+  },
+  {
+   "date": "2026-09-15",
+   "stay_month": "2026-09",
+   "rating10": 9.5,
+   "sub": {
+    "ratingAll": 9.5,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Room",
+   "text": "The hotel is very nice. The staff are all very helpful and super generous too. They let me check out late 2 hours and even get me upgraded the room. Will stay again.",
+   "text_en": "The hotel is very nice. The staff are all very helpful and super generous too. They let me check out late 2 hours and even get me upgraded the room. Will stay again.",
+   "hotel_reply": true,
+   "id": "2104315219"
+  },
+  {
+   "date": "2026-10-13",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Family",
+   "room": "Superior King Room",
+   "text": "Спасибо большое за все",
+   "text_en": "Thank you so much for everything.",
+   "hotel_reply": true,
+   "id": "2139244845"
+  },
+  {
+   "date": "2026-11-20",
+   "stay_month": "2026-11",
+   "rating10": 6.5,
+   "sub": {
+    "ratingAll": 6.5,
+    "ratingLocation": 8,
+    "ratingFacility": 4,
+    "ratingService": 6,
+    "ratingRoom": 8
+   },
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Standard Room",
+   "text": "The reception was not helpful to getting the extended 1 day I have been staying for 5 days in addition he told me to check out whence I went to reception I inform him there’s one room available after he checked out and found room. \n\nThe reception dealing was not perfect.",
+   "text_en": "The reception was not helpful to getting the extended 1 day I have been staying for 5 days in addition he told me to check out whence I went to reception I inform him there’s one room available after he checked out and found room. \n\nThe reception dealing was not perfect.",
+   "hotel_reply": true,
+   "id": "2180636086"
+  },
+  {
+   "date": "2026-11-18",
+   "stay_month": "2026-11",
+   "rating10": 3.5,
+   "sub": {
+    "ratingAll": 3.5,
+    "ratingLocation": 6,
+    "ratingFacility": 2,
+    "ratingService": 2,
+    "ratingRoom": 4
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Standard Room",
+   "text": "Wish they renovate the rooms because the room where I was is still the same it must be renovated",
+   "text_en": "Wish they renovate the rooms because the room where I was is still the same it must be renovated",
+   "hotel_reply": true,
+   "id": "2178555199"
+  },
+  {
+   "date": "2026-11-03",
+   "stay_month": "2026-10",
+   "rating10": 9.5,
+   "sub": {
+    "ratingAll": 9.5,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Standard Room",
+   "text": "The location of the hotel  is excellent with metro station just outside  the main gate and this connect u to everywhere u need to go in Istanbul. I really enjoy my stay in this hotel and I will definitely will come back.i also would like to thank Yulmez who is great guy and helps us during our stay in hotel and. Even upgrade our room.the breakfast as usual was superb as most hotels in Istanbul .",
+   "text_en": "The location of the hotel  is excellent with metro station just outside  the main gate and this connect u to everywhere u need to go in Istanbul. I really enjoy my stay in this hotel and I will definitely will come back.i also would like to thank Yulmez who is great guy and helps us during our stay in hotel and. Even upgrade our room.the breakfast as usual was superb as most hotels in Istanbul .",
+   "hotel_reply": true,
+   "id": "2162268260"
+  },
+  {
+   "date": "2026-12-02",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Standard 2 Twin Room",
+   "text": "I stayed here again during my stay because it was a nice pleasant experience as I had the newly renovated room. If you do not book the newly renovated room you will be sorely disappointed because the hotel itself is average in the sense that they don’t give any exceptional customer service it’s just average but the newly renovated rooms are quite nice and the hotel is located in a very central location",
+   "text_en": "I stayed here again during my stay because it was a nice pleasant experience as I had the newly renovated room. If you do not book the newly renovated room you will be sorely disappointed because the hotel itself is average in the sense that they don’t give any exceptional customer service it’s just average but the newly renovated rooms are quite nice and the hotel is located in a very central location",
+   "hotel_reply": false,
+   "id": "2192742250"
+  },
+  {
+   "date": "2026-10-24",
+   "stay_month": "2026-10",
+   "rating10": 3.5,
+   "sub": {
+    "ratingAll": 3.5,
+    "ratingLocation": 6,
+    "ratingFacility": 2,
+    "ratingService": 2,
+    "ratingRoom": 4
+   },
+   "lang": "ru",
+   "travel_type": "Family",
+   "room": "Premium Room",
+   "text": "Вообще не 5 ти звездочный отель. Не покупайтесь!\nЗавтраки скудные, фруктов мало.\nБассейн не соответствует фото. Не приятно",
+   "text_en": "This is definitely not a 5-star hotel. Don't fall for it! The breakfast is sparse with very few fruit options, and the pool looks nothing like the pictures. A disappointing experience.",
+   "hotel_reply": true,
+   "text_ko": "여기는 절대 5성급 호텔이 아닙니다. 가지 마세요!\n조식은 부실하고 과일도 충분하지 않습니다.\n수영장은 사진과 다릅니다. 불쾌합니다.",
+   "id": "2151308435"
+  },
+  {
+   "date": "2026-08-14",
+   "stay_month": "2026-08",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "fr",
+   "travel_type": "Business traveler",
+   "room": "Standard Room",
+   "text": "Une expérience vraiment merveilleuse.",
+   "text_en": "A truly wonderful experience.",
+   "hotel_reply": true,
+   "id": "2064064418"
+  },
+  {
+   "date": "2026-10-17",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Superior King Room",
+   "text": "Nice hotel good location close to nisantasi and also taksim square and in front of the metro station friendly staf",
+   "text_en": "Nice hotel good location close to nisantasi and also taksim square and in front of the metro station friendly staf",
+   "hotel_reply": false,
+   "id": "2143458261"
+  },
+  {
+   "id": "1526186470",
+   "date": "2025-05-20",
+   "stay_month": "2025-05",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "출장객",
+   "room": "스몰 퀸 스위트",
+   "text": "호텔 숙박은 정말 완벽했습니다. 객실은 아늑하고, 서비스도 훌륭했으며, 조식과 수영장 모두 만족스러웠습니다. 모든 것이 최고였고, 매우 즐거운 시간을 보냈습니다.\n\n하지만 Trip.com을 통해 예약한 것이 여행의 시작을 망쳐버렸습니다. 제가 미리 결제를 완료했음에도 불구하고 호텔 측에서는 결제 확인을 받지 못해 제때 체크인할 수 없었습니다. 결국 현장에서 다시 결제해야 했고, 다음 날에는 여러 번 고객센터에 전화해서 환불을 요청해야 했습니다. 이 과정은 매우 번거롭고 스트레스가 컸습니다.\n\nTrip.com을 통해 호텔을 예약하실 분들은 이 점을 꼭 유의하시기 바랍니다. 호텔 자체는 정말 훌륭했지만, 예약 플랫폼은 신뢰하기 어려웠습니다.",
+   "text_en": "",
+   "text_ko": "호텔 숙박은 정말 완벽했습니다. 객실은 아늑하고, 서비스도 훌륭했으며, 조식과 수영장 모두 만족스러웠습니다. 모든 것이 최고였고, 매우 즐거운 시간을 보냈습니다.\n\n하지만 Trip.com을 통해 예약한 것이 여행의 시작을 망쳐버렸습니다. 제가 미리 결제를 완료했음에도 불구하고 호텔 측에서는 결제 확인을 받지 못해 제때 체크인할 수 없었습니다. 결국 현장에서 다시 결제해야 했고, 다음 날에는 여러 번 고객센터에 전화해서 환불을 요청해야 했습니다. 이 과정은 매우 번거롭고 스트레스가 컸습니다.\n\nTrip.com을 통해 호텔을 예약하실 분들은 이 점을 꼭 유의하시기 바랍니다. 호텔 자체는 정말 훌륭했지만, 예약 플랫폼은 신뢰하기 어려웠습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1677708463",
+   "date": "2025-09-19",
+   "stay_month": "2025-09",
+   "rating10": 9.5,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "출장객",
+   "room": "슈페리어 킹룸",
+   "text": "가성비 정말 훌륭한 호텔입니다. 다음 출장에도 이용 의사 있습니다",
+   "text_en": "",
+   "text_ko": "가성비 정말 훌륭한 호텔입니다. 다음 출장에도 이용 의사 있습니다",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1771660687",
+   "date": "2025-12-05",
+   "stay_month": "2025-12",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "1인 여행자",
+   "room": "스탠다드룸",
+   "text": "위치가 너무 좋음\n청결도 만족",
+   "text_en": "",
+   "text_ko": "위치가 너무 좋음\n청결도 만족",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1222709457",
+   "date": "2024-08-16",
+   "stay_month": "2024-08",
+   "rating10": 7.5,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "출장객",
+   "room": "스탠다드룸",
+   "text": "교통펀은 좋습니다.\n시설은 좋다고 할수있지만 수압이 매우 낮아서 많이 불편했습니다.\n근처에 좋은 식당과 대형마트가 있어서 이용하기가 좋습니다.",
+   "text_en": "",
+   "text_ko": "교통펀은 좋습니다.\n시설은 좋다고 할수있지만 수압이 매우 낮아서 많이 불편했습니다.\n근처에 좋은 식당과 대형마트가 있어서 이용하기가 좋습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2026512128",
+   "date": "2026-07-18",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ar",
+   "travel_type": "1인 여행자",
+   "room": "스탠다드룸",
+   "text": "كان الفندق ممتاز ولاكن لايقدم الإفطار إلا لمن حجز او بالدفع للشخص الواحد تقريبا ١٠٠ ريال",
+   "text_en": "",
+   "text_ko": "호텔은 훌륭했지만, 아침 식사는 예약 또는 결제한 사람에게만 제공되었으며, 요금은 1인당 약 100리얄이었습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1894481613",
+   "date": "2026-04-01",
+   "stay_month": "2026-03",
+   "rating10": 9.5,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "커플",
+   "room": "Standard 2 Twin Room",
+   "text": "Mükemmel bir konumda. Çok merkezi bir yerde, metro istasyonunun merdivenlerinden çıkar çıkmaz otelin girişinde buluyorsunuz kendinizi. Spa merkezi var, sauna ve buhar odasını ücretsiz kullanabilirsiniz. En üst katta yüzme havuzu var. Personel yardımsever, güler yüzlü. Odalar yenilenmiş olmasına rağmen 5 yıldızı hak etmiyor. Bornoz yoktu, şampuan bitmişti. Diş seti, traş seti bulunmuyor, telefonla isteyince getiriyorlar. Odadaki buzdolabının kapağı şeffaf cam ve buzdolabı televizyon ile aynı hizada dolabın üstünde. Sürekli ışığı yanıyor ve bu da gece rahatsız ediyor. Saçma bir tasarım. Bu fiyata daha konforlu oteller var ama konumu için tercih ettik.",
+   "text_en": "",
+   "text_ko": "위치는 정말 최고입니다. 매우 중심가에 위치해 있어서 지하철역 계단을 나오자마자 바로 호텔 입구가 보입니다. 스파 센터에서 사우나와 스팀룸을 무료로 이용할 수 있고, 최상층에는 수영장도 있습니다. 직원들은 친절하고 도움이 많이 됩니다. 하지만 객실은 리모델링되었지만 5성급 호텔이라고 하기에는 부족합니다. 목욕 가운이 없었고 샴푸도 다 떨어져 있었습니다. 치약과 면도 세트도 제공되지 않아 요청해야만 가져다 줍니다. 객실 냉장고는 투명한 유리문으로 되어 있고 TV 위에, 수납장과 같은 높이에 있습니다. 게다가 조명이 항상 켜져 있어서 밤에는 불편했습니다. 정말 이상한 디자인입니다. 이 가격대에 더 편안한 호텔들이 많지만, 위치 때문에 이 호텔을 선택했습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1767353016",
+   "date": "2025-11-30",
+   "stay_month": "2025-11",
+   "rating10": 5.5,
+   "sub": {},
+   "lang": "ar",
+   "travel_type": "가족 단위",
+   "room": "스탠다드룸",
+   "text": "حجزنا ثلاث غرف استلمنا واحده الساعه الثالثه والأخيرتان لم يتم تجهيزها إلا بعد الرابعه والنصف ، المرافق قديمه والفرش مهترئ والنظافه لا تليق بالموقع ، القيمه لا تناسب الخدمه والمرافق ، ولن اكرر اقامتي في هذا الفندق",
+   "text_en": "",
+   "text_ko": "방 세 개를 예약했는데, 하나는 오후 3시에 받았고 나머지 두 개는 오후 4시 30분이 되어서야 준비가 되었습니다. 시설은 오래되었고 가구는 낡았으며, 청결 상태는 위치에 비해 형편없습니다. 가격 대비 서비스와 시설이 너무 형편없어서 이 호텔에 다시는 묵지 않을 겁니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2026807058",
+   "date": "2026-07-18",
+   "stay_month": "2026-07",
+   "rating10": 9.5,
+   "sub": {},
+   "lang": "ar",
+   "travel_type": "커플",
+   "room": "스탠다드룸",
+   "text": "موقعه يساعد على الوصول إلى أماكن التسوق مثل تقسيم ونيشان ناشئ وكذلك فيه حيوية والمطاعم قريبة منه",
+   "text_en": "",
+   "text_ko": "이곳은 탁심이나 니샨타시 같은 쇼핑 지역에 쉽게 갈 수 있는 위치에 있으며, 주변에 레스토랑이 많아 활기찬 분위기를 자랑합니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1901303054",
+   "date": "2026-04-07",
+   "stay_month": "2026-04",
+   "rating10": 6.5,
+   "sub": {},
+   "lang": "it",
+   "travel_type": "출장객",
+   "room": "Standard 2 Twin Room",
+   "text": "Room 801, next to fitness room. Super noisy from the gym with music coming through the AC system from next door. Never had so much hair from prior occupants in a room before. Not very plesant. Sink was clogged and didn't drain propperly. Shower was only a drizzle, barely enough to get soap off. Hotel is perfectly located but needs to improve!!",
+   "text_en": "",
+   "text_ko": "801호는 피트니스룸 바로 옆에 있었는데, 옆방에서 나오는 에어컨 바람을 통해 음악 소리가 너무 시끄러웠습니다. 게다가 이전 투숙객의 머리카락이 방에 이렇게 많이 있는 건 처음 봤습니다. 정말 불쾌했어요. 세면대는 막혀서 제대로 물이 빠지지 않았고, 샤워기에서는 물이 가랑비처럼 나와 비누를 헹굴 정도도 힘들었습니다. 호텔 위치는 정말 좋지만, 시설 개선이 시급합니다!",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2138216915",
+   "date": "2026-10-13",
+   "stay_month": "2026-10",
+   "rating10": 8,
+   "sub": {},
+   "lang": "fr",
+   "travel_type": "커플",
+   "room": "슈페리어 킹룸",
+   "text": "Hôtel qui a vieilli et les chambres méritent un rafraîchissement. \nPetit déjeuner correct.",
+   "text_en": "",
+   "text_ko": "호텔은 노후화되었고 객실은 리모델링이 필요해 보입니다.\n조식은 괜찮았습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1648398484",
+   "date": "2025-08-25",
+   "stay_month": "2025-08",
+   "rating10": 4.5,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "1인 여행자",
+   "room": "스탠다드룸",
+   "text": "Horrible for 5 and 4 start. I would give 3 max, everything very rusty, old, dirty. For instance iron with dirt and I can iron clothes, ac full of dust and dirty on the filter. Bad smell from fridge, furniture super old. Stuff at the reception is not friendly. Food is so so. Please change the status of this hotel ortake care and do renovation as soon as possible for whole building!",
+   "text_en": "Horrible for 5 and 4 start. I would give 3 max, everything very rusty, old, dirty. For instance iron with dirt and I can iron clothes, ac full of dust and dirty on the filter. Bad smell from fridge, furniture super old. Stuff at the reception is not friendly. Food is so so. Please change the status of this hotel ortake care and do renovation as soon as possible for whole building!",
+   "text_ko": "5점과 4점짜리는 최악입니다. 최대 3점을 주고 싶습니다. 모든 것이 녹슬고 낡고 더러워요. 예를 들어 다리미에 먼지가 묻어도 다림질은 가능하고, 에어컨은 먼지가 가득하고 필터에 먼지가 쌓여 있습니다. 냉장고에서 악취가 나고 가구는 너무 낡았습니다. 리셉션 직원은 불친절하고 음식은 그저 그렇습니다. 이 호텔의 등급을 변경하거나 건물 전체를 최대한 빨리 리노베이션해 주세요!",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1816898929",
+   "date": "2026-01-16",
+   "stay_month": "2026-01",
+   "rating10": 1,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "커플",
+   "room": "스탠다드룸",
+   "text": "服務：從入住前12小時內發現提早定的酒店直接降價三分之一 都不知道提前預訂的意義在哪裡 和客服聯繫不退差價升房價格是和自己付的一樣的 客服説不行 到了酒店開始推銷升房 辦理入住時沒有任何説明 連住了五天 最後一下子説我們有額外消費 房間有一個櫃子裏貼着價格 以為冰箱裏的是免費的 結果 全部是高價收費 光可樂的價格是外麪價格的5倍 就是一個消費陷阱欺騙外國遊客 而且 打掃房間 我們的拖鞋很舊了 前面兩天一直堆在地上 後來把舊拖鞋都扔掉了 也不給拖鞋 付費的給的很勤快 免費的連拖鞋也不能做到每天一給 真的是極其無語\n\n環境：環境很一般 根本無法達到5星標準 也就對標國內快捷酒店 水龍頭水温不穩定 還漏水 不知道5星是怎麼來的 \n真的要避雷！！",
+   "text_en": "",
+   "text_ko": "서비스: 체크인 후 12시간 이내에 호텔 가격이 조기 예약 할인으로 3분의 1이나 인하된 것을 알게 되었습니다. 사전 예약의 의미가 없어 보였습니다. 고객센터에 문의했지만, 업그레이드 비용이 제가 지불한 금액과 동일하다며 차액 환불을 거부했습니다. 고객센터는 환불을 거부했습니다. 호텔 도착 후 체크인 과정에서 아무런 설명 없이 객실 업그레이드를 강요하기 시작했습니다. 5일째 투숙 후 갑자기 추가 요금이 부과되었다고 했습니다. 객실 캐비닛에 가격표가 있었고, 냉장고에 있는 물품들은 무료인 줄 알았는데 모든 것이 터무니없이 비쌌습니다. 콜라 한 병 가격이 외부 가격의 다섯 배였습니다. 외국인 관광객을 속이는 소비자 함정입니다. 게다가 객실 청소 상태도 엉망이었습니다. 슬리퍼는 너무 낡아서 이틀 동안 바닥에 널려 있었습니다. 호텔 측에서 슬리퍼를 버린 후에도 새 슬리퍼를 제공해 주지 않았습니다. 유료 투숙객에게는 슬리퍼를 자주 제공하면서 무료 투숙객에게는 매일 슬리퍼를 제공하지 않는다는 것은 정말 어처구니없는 일입니다.\n\n환경: 호텔 환경은 매우 평범하며 5성급 호텔 기준과는 거리가 멉니다. 중국의 저가 호텔과 다를 바 없어요. 수도꼭지에서 나오는 물 온도가 일정하지 않고, 심지어 물까지 새더라고요. 어떻게 5성급 호텔인지 이해가 안 가네요.\n\n이 호텔은 절대 가지 마세요!!",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1893023107",
+   "date": "2026-03-30",
+   "stay_month": "2026-03",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "1인 여행자",
+   "room": "스탠다드룸",
+   "text": "Her daim memnun ayrıldığım bir tesis. Çalışanlarından olanaklarına kadar mükemmel diyebilirim.",
+   "text_en": "Her daim memnun ayrıldığım bir tesis. Çalışanlarından olanaklarına kadar mükemmel diyebilirim.",
+   "text_ko": "이곳은 제가 항상 만족스럽게 이용하는 곳입니다. 직원부터 편의시설까지 모든 면에서 훌륭하다고 자신 있게 말씀드릴 수 있습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1332648807",
+   "date": "2024-11-23",
+   "stay_month": "2024-11",
+   "rating10": 9.2,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "출장객",
+   "room": "스탠다드룸",
+   "text": "幫同事一起訂的房間，這裏地理位置不錯，離地鐵和公交站都超近，樓下就是。還有葯粧，麥當勞。非常方便。酒店員工也蠻熱情。給了搬行李小哥一美元小費。我們五個人行李。離開會地點也近，走路十二三分鐘。",
+   "text_en": "",
+   "text_ko": "저는 동료들을 위해 방을 예약했습니다. 위치가 좋고, 지하철역과 버스 정류장과 매우 ​​가깝습니다. 바로 아래층에 있어요. 약국 화장품과 맥도날드도 있습니다. 매우 편리해요. 호텔 직원도 매우 친절합니다. 나는 짐꾼에게 1달러를 팁으로 주었다. 우리는 짐을 들고 온 5명이었습니다. 또한 만남의 장소에서도 도보로 12~13분 거리에 있습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2141402668",
+   "date": "2026-10-15",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ru",
+   "travel_type": "Family",
+   "room": "Standard 2 Twin Room",
+   "text": "Идеальное расположение! Номер чистый, современный. В любом вопросе решение будет максимально оперативным. Советую.",
+   "text_en": "Perfect location! The room is clean and modern. Any questions or requests are handled extremely promptly. Highly recommended.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2127500908",
+   "date": "2026-10-05",
+   "stay_month": "2026-09",
+   "rating10": 7,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Standard Room",
+   "text": "Everything was fine but they didn’t return my deposit back they sayed you was i smoked in the room and that not right if they have the information they have to call me to be sure I am doing that",
+   "text_en": "Everything was fine but they didn’t return my deposit back they sayed you was i smoked in the room and that not right if they have the information they have to call me to be sure I am doing that",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2124281863",
+   "date": "2026-10-03",
+   "stay_month": "2026-09",
+   "rating10": 7.5,
+   "sub": {},
+   "lang": "nl",
+   "travel_type": "Traveling with friends",
+   "room": "Standard 2 Twin Room",
+   "text": "Locatie van het hotel is goed, de kamers zijn wat veroudert en de service laat soms wel wat te wensen over in een 5 sterren hotel verwacht ik bijvoorbeeld wel een tandenborstel en tandpasta.",
+   "text_en": "The hotel's location is good, but the rooms are a bit dated and the service sometimes leaves something to be desired. For a 5-star hotel, I would expect a toothbrush and toothpaste to be provided, for example.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2157882115",
+   "date": "2026-10-30",
+   "stay_month": "2026-09",
+   "rating10": 8,
+   "sub": {},
+   "lang": "nl",
+   "travel_type": "Traveling with friends",
+   "room": "Standard 2 Twin Room",
+   "text": "Bij het inchecken in het hotel hoorde we dat we een borg van 100 euro moesten betalen wat helemaal niet op de site van trip stond en toen we het uitlegden ging de balie personeel in discussie met ons van dat het er wel staat uiteindelijk wel betaald en iedere dag kwamen ze de minibar controleren of we wat hadden gebruikt je betaald het bord en toch komen ze iedere dag controleren slecht hotel met slechte personeel die er niet vrolijk uitzagen heel jammer!",
+   "text_en": "Upon checking in at the hotel, we were informed that we had to pay a €100 deposit, which wasn't mentioned on the Trip website at all. When we explained this, the front desk staff argued with us, insisting that it was indeed stated there. We ended up paying it anyway, and every single day they came to check the minibar to see if we had used anything—even though we paid the deposit, they still checked every day. A bad hotel with unfriendly staff who looked miserable. Such a shame!",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2108847332",
+   "date": "2026-09-19",
+   "stay_month": "2026-09",
+   "rating10": 9,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Premium Room",
+   "text": "Great location and i always stay at this hotel, Premier room on lobby floor is the best rooms that i like .\nI will definitely stay here when ever i visit iStanbul . \nI recommend this type of room if you stay at this hotel, be a little more but enjoy a great room environment .",
+   "text_en": "Great location and i always stay at this hotel, Premier room on lobby floor is the best rooms that i like .\nI will definitely stay here when ever i visit iStanbul . \nI recommend this type of room if you stay at this hotel, be a little more but enjoy a great room environment .",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From KRW 97,101",
+  "currency": "KRW",
+  "amount": 97101.0
+ },
+ "review_pages": [
+  {
+   "url": "https://kr.trip.com/hotels/istanbul-hotel-detail-744510/ramada-plaza-by-wyndham-istanbul-city-center/review.html",
+   "fetched_at": "2026-12-04T08:21:21+00:00",
+   "added": 14
+  },
+  {
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-744510/ramada-plaza-by-wyndham-istanbul-city-center/review.html",
+   "fetched_at": "2026-12-04T08:21:15+00:00",
+   "added": 5
+  }
+ ]
+}

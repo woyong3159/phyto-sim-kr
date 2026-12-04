@@ -1,0 +1,319 @@
+{
+ "id": "B-cappadocia-divin-house",
+ "segment": "B",
+ "name": "Cappadocia Divin House",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "İsali - Gaferli - Avcılar, Kantar Sk. No: 4, Goreme, 50180, Türkiye",
+ "coord": [
+  38.647174,
+  34.830615
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/goreme-hotel-detail-123847033/cappadocia-divin-house/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.2,
+   "scale": 10,
+   "count": 248,
+   "categories": {
+    "cleanliness": 9.3,
+    "location": 9.1,
+    "service": 9.3,
+    "facilities": 9
+   },
+   "positive_reviews": 241,
+   "negative_reviews": 7,
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-123847033/cappadocia-divin-house/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Deluxe Room",
+   "bed_text": "1 Queen bed",
+   "area": "24m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Queen Room With Jacuzzi",
+   "bed_text": "1 King bed",
+   "area": "28m²",
+   "window": "Has window"
+  },
+  {
+   "name": "King Room With Jacuzzi",
+   "bed_text": "1 King bed",
+   "area": "34m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Family Room",
+   "bed_text": "1 King bed and 1 Single bed",
+   "area": "34m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Twin Room",
+   "bed_text": "2 Single bed",
+   "area": "24m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Queen Room",
+   "bed_text": "1 Queen bed",
+   "area": "28m²",
+   "window": "Has window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 57983.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/goreme-hotel-detail-123847033/cappadocia-divin-house/",
+    "note": "From KRW 57,983"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "arranged",
+  "luggage_storage": true,
+  "elevator": false,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Street parking is available Off-site parking. Reservation not needed.",
+   "type": "far_or_uncertain",
+   "fee_krw_per_night": 0,
+   "reservation": "not_needed"
+  },
+  "key_spot_m": 453,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 7,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-13] the location is great, short enough distance to walk into the center and the hotel is very clean",
+    "[2026-08-04] the hotel boasts an excellent location, and our room was spacious, clean, and comfortable, with decor that perfectly captured the unique cappadocian style"
+   ]
+  },
+  "noise.road": {
+   "pos": 3,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-08] facilities: there's ongoing construction next door, with building noise affecting sleep",
+    "[2026-06-25] it was luckily quiet at night",
+    "[2026-06-14] it's a quiet place, and the higher floors offer great views, as expected"
+   ]
+  },
+  "noise.night": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-06-25] it was luckily quiet at night"
+   ]
+  },
+  "sleep.room_temp": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-05-09] 낮은 반팔을 입을 정도로 더웠"
+   ]
+  },
+  "bath.heating": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-05-09] 호텔에는 난방이 켜져 있어서 새벽까지는 아주 따뜻했어요"
+   ]
+  },
+  "loc.food": {
+   "pos": 11,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-13] the location is great, short enough distance to walk into the center and the hotel is very clean",
+    "[2026-08-08] location: conveniently located near the center of goreme town, with easy access to public transport"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 23,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-08] top notch, to welcoming of guests, the comfortable and large room, breakfast daily  and the friendly staff was a great way to start the day",
+    "[2026-08-13] the other man who worked at the front desk (i can't remember his name) was also super kind and helpful-everyone was just so friendly🥰 the hotel is cozy with a v"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 16,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-08] top notch, to welcoming of guests, the comfortable and large room, breakfast daily  and the friendly staff was a great way to start the day",
+    "[2026-08-04] breakfast was delicious, and we enjoyed it while admiring the beautiful views"
+   ]
+  },
+  "amen.wifi": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-23] wifi worked great"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 24,
+  "winter_count": 5,
+  "skipped_older": 1,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 7,
+   "zh": 17
+  },
+  "read_as": {
+   "en": 15,
+   "ko": 9
+  },
+  "tags_used": [
+   "Delicious breakfast(78건→5)→amen.breakfast",
+   "Located downtown(12건→5)→loc.food",
+   "Friendly staff(11건→5)→staff.friendliness"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "18.6 miles from Nevsehir Kapadokya Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "14:00–24:00",
+   "Check-out": "Before 11:00",
+   "note2": "Front desk hours: [Mon-Sun]08:30–24:00",
+   "note3": "The host or staff will greet you upon arrival",
+   "note4": "Self check-in: Contact the property for instructions on how to obtain the card/keys",
+   "note5": "If you arrive after 00:00 on your check-in day, you'll need to check in at a different address. Details will be provided after booking.",
+   "note6": "The property will provide check-in details after booking",
+   "note7": "If you plan to arrive after 00:00 on your check-in day, contact the property in advance by phone.At the same time, please provide your check-in time, proof of identification"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Hot Air Balloon Cappadocia",
+    "distance": "1550 ft",
+    "walk_m": "470"
+   },
+   {
+    "name": "Light Of Cappadocia Workshop",
+    "distance": "950 ft",
+    "walk_m": "290"
+   },
+   {
+    "name": "cappadocia airport transfer & Shuttle",
+    "distance": "950 ft",
+    "walk_m": "290"
+   },
+   {
+    "name": "Kapadokya ATV ve Vintage Bike Turları",
+    "distance": "1100 ft",
+    "walk_m": "330"
+   },
+   {
+    "name": "Berlin Campingt",
+    "distance": "1650 ft",
+    "walk_m": "510"
+   },
+   {
+    "name": "Atlas Balon",
+    "distance": "1550 ft",
+    "walk_m": "470"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Location",
+    "positive": true,
+    "based_on": null,
+    "text": "Situated in or near Goreme town center, convenient for traveling. Attractions like observation decks and souvenir shops are easily accessible."
+   },
+   {
+    "title": "Room",
+    "positive": true,
+    "based_on": null,
+    "text": "Rooms are spacious, clean and comfortable. Some have unique Cappadocia-style decoration. For instance, rooms are described as large, well-lit and tidy."
+   },
+   {
+    "title": "Breakfast",
+    "positive": true,
+    "based_on": null,
+    "text": "Breakfast is delicious and rich. Many reviews mention the breakfast is tasty and has various options, and some can enjoy it while appreciating the view."
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 7,
+    "text": "Some customers suggest the hotel improve booking and room assignment management, enhance staff communication and problem-solving professionalism, and add more flexible payment options.(based on 7 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Street parking",
+     "Location: Off-site parking",
+     "Reservations: Not required"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "balloon_pickup": true,
+   "balloon_pickup_note": "열기구 업체 상품의 호텔 픽업 구역에 괴레메 포함(Civitatis·Headout 상품 안내). 업체마다 다르고, 차가 못 들어가는 골목은 가까운 지점에서 픽업 — 예약 시 숙소 이름으로 확인",
+   "parking": {
+    "source": "Trip.com 시설 정보",
+    "raw": "Street parking is available Off-site parking. Reservation not needed.",
+    "type": "far_or_uncertain",
+    "fee_krw_per_night": 0,
+    "reservation": "not_needed",
+    "note": "출처 충돌: Trip.com은 '길가 주차(Off-site)', Hotels.com·Expedia는 '무료 자체 주차(보안)' — 확인 전까지 '불확실'로 둠"
+   }
+  },
+  "ratings_cross_check": [
+   {
+    "platform": "hotels.com/expedia",
+    "score": "9.4~9.8",
+    "scale": 10,
+    "count": 41,
+    "url": "https://www.expedia.co.uk/Nevsehir-Hotels-Cappadocia-Divin-House.h109753312.Hotel-Reviews",
+    "note": "검색 결과 요약에 나온 값(2026-12-04, 페이지 직접 열람 아님·미검증)"
+   }
+  ]
+ }
+}

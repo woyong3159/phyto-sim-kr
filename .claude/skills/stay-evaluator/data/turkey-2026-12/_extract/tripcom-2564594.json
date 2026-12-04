@@ -1,0 +1,584 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/goreme-hotel-detail-2564594/turquaz-cave-hotel/",
+ "fetched_at": "2026-12-04T08:11:01+00:00",
+ "hotel_id": "2564594",
+ "name": "Turquaz Cave Hotel",
+ "star": 2,
+ "address": "Aydınlı - Orta, Aydınlı Sk. No: 16, Goreme, 50180, Türkiye",
+ "zone": "",
+ "lat": 38.64023,
+ "lng": 34.825924,
+ "traffic": "18.6 miles from Nevsehir Kapadokya Airport (straight line distance)",
+ "pois": [
+  {
+   "name": "Hot Air Balloon Cappadocia",
+   "distance": "2550 ft",
+   "walk_m": "770"
+  },
+  {
+   "name": "Goreme to Pigeon Valley Walk",
+   "distance": "850 ft",
+   "walk_m": "260"
+  },
+  {
+   "name": "Balloons View Point",
+   "distance": "1000 ft",
+   "walk_m": "310"
+  },
+  {
+   "name": "Kelebek Spa",
+   "distance": "800 ft",
+   "walk_m": "240"
+  },
+  {
+   "name": "TRIBAL COLLECTIONS NOMADIC RUGS",
+   "distance": "1000 ft",
+   "walk_m": "300"
+  },
+  {
+   "name": "Cappadocia Cultural Antique Collection",
+   "distance": "1400 ft",
+   "walk_m": "430"
+  },
+  {
+   "name": "Children park",
+   "distance": "1100 ft",
+   "walk_m": "330"
+  },
+  {
+   "name": "Una Vida",
+   "distance": "1.0 mile",
+   "walk_m": "1760"
+  },
+  {
+   "name": "Goreme Kasabası Merkez Cami",
+   "distance": "1550 ft",
+   "walk_m": "470"
+  },
+  {
+   "name": "Goreme Roma Castle",
+   "distance": "1750 ft",
+   "walk_m": "540"
+  }
+ ],
+ "rating": {
+  "score": 9.0,
+  "count": 40,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 9,
+   "location": 9.1,
+   "service": 9,
+   "facilities": 9
+  },
+  "positive_reviews": 36,
+  "negative_reviews": 4,
+  "level": "Great"
+ },
+ "tags": [],
+ "negative_tags": [],
+ "ai_summary": [
+  {
+   "title": "Accommodation Features",
+   "positive": true,
+   "based_on": 3,
+   "text": "Unique cave-style rooms, with clean and comfortable furnishings. Rooms are equipped with heating and air conditioning, and some have wooden decor. The property also has a small parking area for guests arriving by car.(based on 3 reviews)"
+  },
+  {
+   "title": "Dining and Experience",
+   "positive": true,
+   "based_on": 1,
+   "text": "Breakfast is generally praised as tasty and well-prepared, served on a scenic terrace. The overall stay experience is highly recommended, with many guests noting it as one of their best hotel stays, offering a homely, relaxing atmosphere.(based on 1 review)"
+  },
+  {
+   "title": "Guest Suggestion",
+   "positive": false,
+   "based_on": 4,
+   "text": "Some customers suggest improving room conditions and addressing staff-related issues.(based on 4 reviews)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "After 14:00",
+  "Check-out": "10:30–11:00",
+  "note2": "Front desk hours: 24/7"
+ },
+ "facilities": {
+  "Parking": [
+   {
+    "name": "Parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Street parking",
+     "Location: Off-site parking",
+     "Reservations: Not required",
+     "Availability: Limited parking spaces"
+    ]
+   }
+  ],
+  "Parking (설명)": [
+   {
+    "name": "Street parking is available Off-site parking. Limited parking spaces Reservation not needed.",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Transportation": [
+   {
+    "name": "Car rentals",
+    "label": "",
+    "icon": "carRental",
+    "info": []
+   },
+   {
+    "name": "Taxi booking service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Airport pick-up",
+    "label": "Additional charge",
+    "icon": "pickup",
+    "info": [
+     "Name: Priority airport pick-up",
+     "Airports: Kayseri Erkilet Airport",
+     "Charges: Fees apply, €15.00 (approx. KRW 21,460) Per person",
+     "Reservations: Required",
+     "Car make: Mercedes-Benz",
+     "Please note: Ride may be shared with other guests"
+    ]
+   },
+   {
+    "name": "Airport drop-off",
+    "label": "Additional charge",
+    "icon": "",
+    "info": [
+     "Name: Priority airport drop-off",
+     "Airports: Kayseri Erkilet Airport",
+     "Charges: Fees apply, €15.00 (approx. KRW 21,460) Per person",
+     "Reservations: Required",
+     "Car make: Mercedes-Benz",
+     "Please note: Ride may be shared with other guests"
+    ]
+   }
+  ],
+  "Restaurant": [
+   {
+    "name": "Restaurant",
+    "label": "",
+    "icon": "restaurantline",
+    "info": [
+     "None: No additional info available"
+    ]
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "Garden",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Parking",
+  "Airport pick-up",
+  "Airport drop-off",
+  "Restaurant",
+  "Taxi booking service",
+  "Car rentals"
+ ],
+ "rooms": [
+  {
+   "name": "Economy Double Room With Double Bed",
+   "bed": "1 double bed",
+   "bed_detail": [
+    "1 double bed"
+   ],
+   "max_person": 2,
+   "area": "15m²",
+   "window": null,
+   "facilities": [
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "Standard Double Room",
+   "bed": "1 double bed",
+   "bed_detail": [
+    "1 double bed"
+   ],
+   "max_person": 2,
+   "area": "25m²",
+   "window": "Fixed window",
+   "facilities": [
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "Family Quadruple Room",
+   "bed": "2 single beds and 1 double bed",
+   "bed_detail": [
+    "2 single beds and 1 double bed"
+   ],
+   "max_person": 4,
+   "area": "45m²",
+   "window": null,
+   "facilities": [
+    "Mountain view",
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "Panoramic Family Room",
+   "bed": "2 single beds and 1 double bed",
+   "bed_detail": [
+    "2 single beds and 1 double bed"
+   ],
+   "max_person": 4,
+   "area": "40m²",
+   "window": "Fixed window",
+   "facilities": [
+    "Mountain view",
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "Standard Triple Room",
+   "bed": "1 single bed and 1 double bed",
+   "bed_detail": [
+    "1 single bed and 1 double bed"
+   ],
+   "max_person": 3,
+   "area": "35m²",
+   "window": "Fixed window",
+   "facilities": [
+    "Private toilet"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2025-10-25",
+   "stay_month": "2025-10",
+   "rating10": 6.7,
+   "sub": {
+    "ratingAll": 6.7,
+    "ratingLocation": 7,
+    "ratingFacility": 6,
+    "ratingService": 7,
+    "ratingRoom": 7
+   },
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Double Room",
+   "text": "酒店位於格雷梅小鎮較高位置，因此前往酒店的路坡道比較多，拖行李箱會有些麻煩。小鎮上的酒店都是洞穴風格，但衹有部分是自然洞穴，我們住了一天自然洞穴屋，房間算比較寬敞，但一天裏斷了起碼四五次電，不知道是不是偏山頂電荷不穩，但每次都較快修復了。早餐實在太少了！10:00結束但是9:30消耗完的已經不補了。露台可以看到熱氣球點火區。",
+   "text_en": "The hotel is located higher up in Goreme, so there are quite a few slopes leading up to it, which can be a bit tricky with luggage. All the hotels in town are cave-style, but only some are natural caves. We stayed in a natural cave room for one night. The room was quite spacious, but the power went out at least four or five times during the day. I'm not sure if it's because the electrical load is unstable closer to the hilltop, but it was always restored pretty quickly. The breakfast was really sparse! It ends at 10:00 AM, but by 9:30 AM, anything that's been consumed isn't refilled. From the terrace, you can see the hot air balloon launch area.",
+   "hotel_reply": false,
+   "text_ko": "호텔은 괴레메의 높은 지대에 위치해 있어 호텔로 가는 길이 경사가 심해 짐을 끌고 가기에는 불편할 수 있습니다. 마을의 호텔들은 모두 동굴형 숙소인데, 실제로 자연 동굴을 활용한 곳은 몇 군데밖에 없습니다. 저희는 자연 동굴 오두막에서 하룻밤 묵었는데, 방은 비교적 넓었지만 그날 하루에만 네다섯 번이나 정전이 되었습니다. 산악 지형이라 전기 시스템이 불안정해서 그런 건지는 모르겠지만, 정전이 될 때마다 금방 복구되긴 했습니다. 아침 식사는 종류가 너무 적었습니다! 오전 10시에 끝나는데, 9시 30분 전에 식사를 마치면 더 이상 채워주지 않습니다. 테라스에서는 열기구 점화 장소를 볼 수 있습니다.",
+   "id": "1727433665"
+  },
+  {
+   "date": "2024-02-09",
+   "stay_month": "2024-02",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Standard Double Room",
+   "text": "Stunning for location and atmosphere.  Highly recommended.",
+   "text_en": "Stunning for location and atmosphere.  Highly recommended.",
+   "hotel_reply": false,
+   "text_ko": "위치와 분위기가 정말 훌륭해요. 강력 추천합니다.",
+   "id": "1036819147"
+  },
+  {
+   "date": "2025-05-13",
+   "stay_month": "2025-05",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Family Quadruple Room",
+   "text": "很棒，距離周邊景點都不遠，風景不錯.",
+   "text_en": "Great, not far from surrounding attractions, nice scenery.",
+   "hotel_reply": false,
+   "text_ko": "좋아요. 주변 명소와 멀지 않고 경치도 좋습니다.",
+   "id": "1517281365"
+  },
+  {
+   "date": "2025-05-23",
+   "stay_month": "2025-05",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Triple Room",
+   "text": "Все замечательно. Отзывчивый и приветливый персонал.Владелец отеля любезно предоставил свое служебное помещение при ночном заезде. Завтрак хороший. Все вкусное и свежее. Красивые виды на окрестности, воздушные шары  летают над отелем. Номера  в пещере. Очень  интересно. Однозначно рекомендуем.",
+   "text_en": "Everything is great. Helpful and friendly staff. The owner of the hotel kindly provided his office space for a night check-in. Breakfast is good. Everything is tasty and fresh. Beautiful views of the surrounding area, hot air balloons fly over the hotel. Rooms in a cave. Very interesting. Definitely recommend.",
+   "hotel_reply": false,
+   "id": "1530273398"
+  },
+  {
+   "date": "2025-05-11",
+   "stay_month": "2025-05",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Solo traveler",
+   "room": "Standard Double Room",
+   "text": "服務：前台大叔很友好，夜裡到還幫忙找車位，還給介紹\n\n衞生：很好，連住了兩晚，中間的打掃也很到位",
+   "text_en": "Service: The uncle at the front desk was very friendly. He helped me find a parking space when I arrived at night and introduced me to the place.\n\nCleaning: Very good. I stayed for two nights and the cleaning was done well.",
+   "hotel_reply": false,
+   "text_ko": "서비스: 프런트 데스크의 아저씨가 매우 친절했습니다. 제가 밤에 도착했을 때 그는 주차 공간을 찾는 데 도움을 주었고 길을 알려주었습니다.\n\n청결도: 매우 좋음, 2박했는데 청소가 매우 좋았습니다.",
+   "id": "1515110621"
+  },
+  {
+   "date": "2025-03-14",
+   "stay_month": "2025-03",
+   "rating10": 8.5,
+   "sub": {
+    "ratingAll": 8.5,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 8
+   },
+   "lang": "ru",
+   "travel_type": "Couple",
+   "room": "Standard Double Room",
+   "text": "Можно увидеть летящие шары прямо над отелем",
+   "text_en": "You can see balloons flying right above the hotel",
+   "hotel_reply": false,
+   "text_ko": "호텔 바로 위를 날아다니는 풍선을 볼 수 있습니다.",
+   "id": "1449277210"
+  },
+  {
+   "date": "2024-03-04",
+   "stay_month": "2024-02",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Couple",
+   "room": "Standard Double Room",
+   "text": "Все понравилось, расположение 5-8 мин от автовокзала в горку, номера хорошие, не все одинаковые, и не все с каменным потолком, есть и деревянные. Завтрак не плохой, вид с террасы красивый.",
+   "text_en": "I liked everything, the location is 5-8 minutes uphill from the bus station, the rooms are good, not all are the same, and not all have a stone ceiling, some are wooden. Breakfast is not bad, the view from the terrace is beautiful.",
+   "hotel_reply": false,
+   "text_ko": "모든 게 마음에 들었어요. 위치는 버스 정류장에서 언덕 위에 있는 5~8분 거리이고, 객실도 좋았어요. 모든 객실이 똑같지는 않고, 돌 천장이 있는 객실도 있고, 나무 천장이 있는 객실도 있었어요. 아침 식사는 나쁘지 않고, 테라스에서 보이는 전망이 아름답습니다.",
+   "id": "1056182965"
+  },
+  {
+   "date": "2024-03-18",
+   "stay_month": "2024-03",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "id",
+   "travel_type": "Family",
+   "room": "Standard Double Room",
+   "text": "salah satu pengalaman terbaik bisa menginap di hotel goa",
+   "text_en": "one of the best experiences can be staying at a Goa hotel",
+   "hotel_reply": false,
+   "text_ko": "가장 좋은 경험 중 하나는 동굴 호텔에 머무는 것입니다",
+   "id": "1066747397"
+  },
+  {
+   "date": "2026-10-08",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Family",
+   "room": "Standard Double Room",
+   "text": "Очень удобно месторасположение, в самом центре. Вкусные завтраки, прекрасные виды с террасы на Гереме.",
+   "text_en": "",
+   "hotel_reply": false,
+   "id": "2133298671"
+  },
+  {
+   "date": "2026-01-04",
+   "stay_month": "2026-01",
+   "rating10": 2,
+   "sub": {
+    "ratingAll": 2,
+    "ratingLocation": 2,
+    "ratingFacility": 2,
+    "ratingService": 2,
+    "ratingRoom": 2
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "",
+   "text": "The property was very disgusting. Staff were not supportive at all. The person sitting at reception was very rude and nonsense. He even refuse to give water bottle also. ",
+   "text_en": "The property was very disgusting. Staff were not supportive at all. The person sitting at reception was very rude and nonsense. He even refuse to give water bottle also. ",
+   "hotel_reply": true
+  },
+  {
+   "id": "1795414367",
+   "date": "2025-12-27",
+   "stay_month": "2025-12",
+   "rating10": 2,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "기타",
+   "room": "",
+   "text": "We experienced unpleasant sewage or humidity odors in the room, which seriously affected comfort. The room maintenance was also below expectations, with poor lighting and outdated or faulty equipment. Our personal belongings have been stolen in our room white we were away, and the response from management was insufficient and unprofessional when problems were raised.   Odada kanalizasyon veya nem kaynaklı rahatsız edici kokular yaşadık; bu durum konforumuzu ciddi şekilde etkiledi. Oda bakımı beklentilerin altındaydı; aydınlatma yetersizdi ve ekipmanlar eski veya arızalıydı. Odada yokken kişisel eşyalarımız çalındı ve durumu bildirdiğimizde otel yönetiminin tepkisi yetersiz ve profesyonellikten uzaktı.",
+   "text_en": "",
+   "text_ko": "객실에서 불쾌한 하수구 냄새나 습기 냄새가 나서 매우 불편했습니다. 객실 관리 상태도 기대 이하였습니다. 조명이 어둡고 비품이 낡거나 고장이 나 있었습니다. 저희가 자리를 비운 사이에 객실에서 개인 소지품이 도난당했는데, 문제를 제기했을 때 관리측의 대응은 미흡하고 비전문적이었습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1481289781",
+   "date": "2025-04-01",
+   "stay_month": "2025-04",
+   "rating10": 2,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "친구와 여행",
+   "room": "",
+   "text": "One of the worst vacation experiences I've ever had. Unfortunately, the cleaning staff (a mother and daughter) stole my jacket from my room. I realized I'd forgotten it at the hotel an hour after checking out. Upon my return, the jacket was gone, and the cleaning staff had disappeared. The receptionist called them repeatedly, but they denied taking it. After reviewing the security camera footage, it was clear I'd entered the hotel that morning wearing the jacket and left without it after checking out. Although the receptionist and another staff member were helpful, I cannot recommend this accommodation, as some of the employees are thieves who disrespect tourists and prioritize making money over providing decent service.",
+   "text_en": "One of the worst vacation experiences I've ever had. Unfortunately, the cleaning staff (a mother and daughter) stole my jacket from my room. I realized I'd forgotten it at the hotel an hour after checking out. Upon my return, the jacket was gone, and the cleaning staff had disappeared. The receptionist called them repeatedly, but they denied taking it. After reviewing the security camera footage, it was clear I'd entered the hotel that morning wearing the jacket and left without it after checking out. Although the receptionist and another staff member were helpful, I cannot recommend this accommodation, as some of the employees are thieves who disrespect tourists and prioritize making money over providing decent service.",
+   "text_ko": "제가 경험한 최악의 휴가 중 하나였습니다. 안타깝게도 청소 직원(어머니와 딸)이 제 재킷을 방에서 훔쳐갔습니다. 체크아웃 한 시간 후에야 호텔에 두고 온 것을 깨달았습니다. 호텔에 돌아와 보니 재킷은 사라지고 청소 직원도 사라져 있었습니다. 리셉션 직원이 여러 번 전화했지만 가져갔다는 말은 듣지 못했습니다. CCTV 영상을 확인해 보니 그날 아침 재킷을 입고 호텔에 들어갔다가 체크아웃 후 재킷 없이 나간 것이 분명했습니다. 리셉션 직원과 다른 직원은 친절했지만, 이 숙소는 추천할 수 없습니다. 일부 직원들은 관광객을 무시하고 제대로 된 서비스보다 돈벌이를 우선시하는 도둑놈들이기 때문입니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1683807101",
+   "date": "2025-09-23",
+   "stay_month": "2025-09",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "커플",
+   "room": "",
+   "text": "A pure majesty location optimal for see the Ballons in the sky ! Magic cave rooms and good staff , good position close to the city center ! Absolutely fantastic ! Breakfast with milk tea vegetables , roof top with magic view , an atmosphere for our dreams !!!!!!!",
+   "text_en": "A pure majesty location optimal for see the Ballons in the sky ! Magic cave rooms and good staff , good position close to the city center ! Absolutely fantastic ! Breakfast with milk tea vegetables , roof top with magic view , an atmosphere for our dreams !!!!!!!",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1635451411",
+   "date": "2025-08-14",
+   "stay_month": "2025-08",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "친구와 여행",
+   "room": "",
+   "text": "The staff in general was very nice, especially the chef/host at the door. They organised transfer and tours for us too. Very good",
+   "text_en": "The staff in general was very nice, especially the chef/host at the door. They organised transfer and tours for us too. Very good",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1558807035",
+   "date": "2025-06-06",
+   "stay_month": "2025-06",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "커플",
+   "room": "",
+   "text": "Great location, vibe and hospitality.  The hotel is only a 5 minute walk to the Main Street and the room was nice. The breakfast is generous too, with a wide selection of dishes.  There are only 5-6 rooms, so the vibe is pretty relaxed. Would highly recommend.",
+   "text_en": "Great location, vibe and hospitality.  The hotel is only a 5 minute walk to the Main Street and the room was nice. The breakfast is generous too, with a wide selection of dishes.  There are only 5-6 rooms, so the vibe is pretty relaxed. Would highly recommend.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1135500517",
+   "date": "2024-05-31",
+   "stay_month": "2024-05",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "기타",
+   "room": "",
+   "text": "I like very much such people just like the owner of the property. The Old man talking to every guest, friendly, with knoledge about so many things. Room like a cave, not for everyone I think, but very natural and with unforgetable climate. Small windows, but wifi works good, the room and bathroom were clean, bed comfortable. Great breakfast, wonderful view.",
+   "text_en": "I like very much such people just like the owner of the property. The Old man talking to every guest, friendly, with knoledge about so many things. Room like a cave, not for everyone I think, but very natural and with unforgetable climate. Small windows, but wifi works good, the room and bathroom were clean, bed comfortable. Great breakfast, wonderful view.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1502243333",
+   "date": "2025-04-29",
+   "stay_month": "2025-04",
+   "rating10": 2,
+   "sub": {},
+   "lang": "it",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Letto terribile, materasso a molle deformato costituito da due singoli accoppiati (cosa ci vuole aggiungere un top) con cuscini adatti a fare venire il torcicollo; accoglienza sbrigativa, colazione in una terrazza a vetri molto piccola a partire dalle 8:30 (colazione fatta in piedi) quando tutti i tour iniziano alle 9, avevamo pagato per tre notti ma siamo scappati dopo la prima notte. Morale: da evitare",
+   "text_en": "Terrible bed, a deformed spring mattress made of two singles pushed together (what's the point of adding a top) with pillows that are enough to give you a stiff neck; a cursory welcome; breakfast on a tiny glass terrace starting at 8:30 (breakfast was eaten standing up) when all tours start at 9:00. We had paid for three nights but left after the first. Bottom line: avoid.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From KRW 139,992",
+  "currency": "KRW",
+  "amount": 139992.0
+ },
+ "review_pages": [
+  {
+   "url": "https://kr.trip.com/hotels/goreme-hotel-detail-2564594/turquaz-cave-hotel/review.html",
+   "fetched_at": "2026-12-04T08:23:51+00:00",
+   "added": 6
+  },
+  {
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-2564594/turquaz-cave-hotel/review.html",
+   "fetched_at": "2026-12-04T08:23:46+00:00",
+   "added": 1
+  }
+ ]
+}

@@ -1,0 +1,404 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/goreme-hotel-detail-6313383/bedrock-cave-hotel/",
+ "fetched_at": "2026-12-04T08:10:56+00:00",
+ "hotel_id": "6313383",
+ "name": "Bedrock Cave Hotel",
+ "star": 3,
+ "address": "İsali - Gaferli - Avcılar, Müdür Sk. no: 7, Goreme, 50180, Türkiye",
+ "zone": "",
+ "lat": 38.642192,
+ "lng": 34.830456,
+ "traffic": "18.8 miles from Nevsehir Kapadokya Airport (straight line distance)",
+ "pois": [
+  {
+   "name": "Hot Air Balloon Cappadocia",
+   "distance": "1250 ft",
+   "walk_m": "380"
+  },
+  {
+   "name": "Goreme Roma Castle",
+   "distance": "450 ft",
+   "walk_m": "130"
+  },
+  {
+   "name": "Gourd Lamps by Melih",
+   "distance": "450 ft",
+   "walk_m": "140"
+  },
+  {
+   "name": "Imperial Art Gallery",
+   "distance": "550 ft",
+   "walk_m": "170"
+  },
+  {
+   "name": "Göreme Milli Parkı",
+   "distance": "450 ft",
+   "walk_m": "130"
+  },
+  {
+   "name": "Tokalı Church",
+   "distance": "550 ft",
+   "walk_m": "170"
+  },
+  {
+   "name": "Otantik Bazaar",
+   "distance": "600 ft",
+   "walk_m": "180"
+  },
+  {
+   "name": "Cappadocia Cultural Antique Collection",
+   "distance": "700 ft",
+   "walk_m": "220"
+  },
+  {
+   "name": "Cappadocia | UNESCO World Heritage Sites",
+   "distance": "700 ft",
+   "walk_m": "210"
+  },
+  {
+   "name": "Balon Kalkış Noktası",
+   "distance": "700 ft",
+   "walk_m": "210"
+  }
+ ],
+ "rating": {
+  "score": 8.4,
+  "count": 110,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 8.3,
+   "location": 8.8,
+   "service": 8.5,
+   "facilities": 8.1
+  },
+  "positive_reviews": 103,
+  "negative_reviews": 7,
+  "level": "Very good"
+ },
+ "tags": [],
+ "negative_tags": [],
+ "ai_summary": [
+  {
+   "title": "Location",
+   "positive": true,
+   "based_on": 3,
+   "text": "Many users highlight the hotel's excellent location, being close to city attractions, shops, restaurants, and ideal for viewing hot air balloons.(based on 3 reviews)"
+  },
+  {
+   "title": "Cleanliness",
+   "positive": true,
+   "based_on": null,
+   "text": "Some users mention the hotel was clean, like 'The hotel was clean'."
+  },
+  {
+   "title": "Staff",
+   "positive": true,
+   "based_on": null,
+   "text": "Staff are described as professional, helpful, and accommodating, such as 'The staff very professional and knowledgeable' and 'Staff was helpful in getting our events set up'."
+  },
+  {
+   "title": "Breakfast",
+   "positive": true,
+   "based_on": null,
+   "text": "Breakfast has varied and delicious options, e.g., 'The breakfast was delicious with so many authentic food options' and 'Breakfast spread exceeded our expectations'."
+  },
+  {
+   "title": "Atmosphere",
+   "positive": true,
+   "based_on": null,
+   "text": "Lighting creates a nice atmosphere, and some hotels have beautiful spots for photos, like 'the lighting created a nice atmosphere'"
+  },
+  {
+   "title": "Guest Suggestion",
+   "positive": false,
+   "based_on": 7,
+   "text": "Some customers suggest room facilities with leaks, poor AC; lack of privacy from short curtains; booking duplicates and refunds issues(based on 7 reviews)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "After 14:00",
+  "Check-out": "Before 11:30",
+  "note2": "Front desk hours: 24/7"
+ },
+ "facilities": {},
+ "popular_facilities": [],
+ "rooms": [
+  {
+   "name": "Standart Stone Room",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed"
+   ],
+   "max_person": 2,
+   "area": "30m²",
+   "window": null,
+   "facilities": []
+  },
+  {
+   "name": "Superior Cave Room",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed"
+   ],
+   "max_person": 2,
+   "area": "30m²",
+   "window": null,
+   "facilities": []
+  },
+  {
+   "name": "Deluxe Cave Jakuzi",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed"
+   ],
+   "max_person": 2,
+   "area": "35m²",
+   "window": "No window",
+   "facilities": []
+  },
+  {
+   "name": "Superior Stone Jakuzi Room",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed"
+   ],
+   "max_person": 2,
+   "area": "30m²",
+   "window": "Has window",
+   "facilities": []
+  },
+  {
+   "name": "Deluxe Stone Jakuzi Room",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed"
+   ],
+   "max_person": 2,
+   "area": null,
+   "window": "Has window",
+   "facilities": []
+  },
+  {
+   "name": "King Suite",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed"
+   ],
+   "max_person": 2,
+   "area": null,
+   "window": "May not have a window",
+   "facilities": []
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2026-09-18",
+   "stay_month": "2026-09",
+   "rating10": 6.5,
+   "sub": {
+    "ratingAll": 6.5,
+    "ratingLocation": 10,
+    "ratingFacility": 4,
+    "ratingService": 8,
+    "ratingRoom": 4
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Deluxe Cave Jakuzi",
+   "text": "It’s very difficult to find it, and it’s was a bit far and u need to climb to go up and you’re taking the big luggage , bed a bit dirty",
+   "text_en": "It’s very difficult to find it, and it’s was a bit far and u need to climb to go up and you’re taking the big luggage , bed a bit dirty",
+   "hotel_reply": false,
+   "id": "2107745711"
+  },
+  {
+   "date": "2026-06-07",
+   "stay_month": "2026-04",
+   "rating10": 9,
+   "sub": {
+    "ratingAll": 9,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Deluxe Cave Jakuzi",
+   "text": "Great location -- you dont have to climb up so high every day. This town has narrow streets that cars cant always drop you off at your hotel's doorstep, so this hotel not being on a high hill was a plus. Great view from the rooftop",
+   "text_en": "Great location -- you dont have to climb up so high every day. This town has narrow streets that cars cant always drop you off at your hotel's doorstep, so this hotel not being on a high hill was a plus. Great view from the rooftop",
+   "hotel_reply": false,
+   "id": "1975545754"
+  },
+  {
+   "date": "2026-01-13",
+   "stay_month": "2026-01",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "Standart Stone Room",
+   "text": "Overall a good experience ......",
+   "text_en": "Overall a good experience ......",
+   "hotel_reply": false,
+   "id": "1813939155"
+  },
+  {
+   "date": "2026-04-22",
+   "stay_month": "2026-04",
+   "rating10": 5.5,
+   "sub": {
+    "ratingAll": 5.5,
+    "ratingLocation": 10,
+    "ratingFacility": 2,
+    "ratingService": 4,
+    "ratingRoom": 6
+   },
+   "lang": "ja",
+   "travel_type": "Traveling with friends",
+   "room": "Standart Stone Room",
+   "text": "ロケーションは最高です\n\n朝食はあまり期待しないでください",
+   "text_en": "The location is fantastic, but don't expect too much from the breakfast.",
+   "hotel_reply": false,
+   "id": "1919685444"
+  },
+  {
+   "date": "2026-03-12",
+   "stay_month": "2026-03",
+   "rating10": 8.5,
+   "sub": {
+    "ratingAll": 8.5,
+    "ratingLocation": 8,
+    "ratingFacility": 8,
+    "ratingService": 10,
+    "ratingRoom": 8
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "Deluxe Cave Jakuzi",
+   "text": "Nice view location in the city easy and very convenient. Really to recommend",
+   "text_en": "Nice view location in the city easy and very convenient. Really to recommend",
+   "hotel_reply": false,
+   "id": "1873109331"
+  },
+  {
+   "date": "2026-01-16",
+   "stay_month": "2026-01",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Deluxe Stone Jakuzi Room",
+   "text": "It’s really best place for stay",
+   "text_en": "It’s really best place for stay",
+   "hotel_reply": false,
+   "id": "1816973377"
+  },
+  {
+   "date": "2026-04-06",
+   "stay_month": "2026-04",
+   "rating10": 2,
+   "sub": {
+    "ratingAll": 2,
+    "ratingLocation": 2,
+    "ratingFacility": 2,
+    "ratingService": 2,
+    "ratingRoom": 2
+   },
+   "lang": "id",
+   "travel_type": "Family",
+   "room": "Standart Stone Room",
+   "text": "Hotel sangat jahatt kita tidak bisa terbang di akibatkan dengan adanya perang merka tidak memberikan solusi sama sekali padahal kita sdh berikan kita tidak bisa terbang kondisi perang sangat tidak manusiawi",
+   "text_en": "The hotel is very bad, we can't fly because of the war, they don't provide any solution at all, even though we have already given them, we can't fly, the war conditions are very inhumane.",
+   "hotel_reply": false,
+   "id": "1901204292"
+  },
+  {
+   "date": "2025-08-25",
+   "stay_month": "2025-08",
+   "rating10": 8.5,
+   "sub": {
+    "ratingAll": 8.5,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 8
+   },
+   "lang": "ru",
+   "travel_type": "Solo traveler",
+   "room": "Standard Stone Room",
+   "text": "Твердая четверочка. В отеле есть все необходимое для жилья. Питание не слишком разнообразное. В номере плохо работал кондиционер. В целом проживанием остались довольны",
+   "text_en": "A solid B. The hotel has everything you need for a comfortable stay. The food wasn't very varied. The air conditioning in the room didn't work well. Overall, we were satisfied with our stay.",
+   "hotel_reply": false,
+   "id": "1649476561",
+   "text_ko": "평점 B. 호텔에는 편안한 숙박에 필요한 모든 것이 갖춰져 있습니다. 음식은 종류가 다양하지 않았고, 객실 에어컨이 제대로 작동하지 않았습니다. 전반적으로 만족스러운 숙박이었습니다."
+  },
+  {
+   "date": "2024-07-22",
+   "stay_month": "2024-07",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Family",
+   "room": "Superior Cave Room",
+   "text": "除了房間有黴味，其他的都很完美",
+   "text_en": "Except for the musty smell in the room, everything else is perfect",
+   "hotel_reply": false,
+   "id": "1185903931",
+   "text_ko": "방에서 퀴퀴한 냄새 빼고 나머지는 다 완벽해요"
+  },
+  {
+   "date": "2026-07-28",
+   "stay_month": "2026-07",
+   "rating10": 6,
+   "sub": {
+    "ratingAll": 6,
+    "ratingLocation": 6,
+    "ratingFacility": 6,
+    "ratingService": 6,
+    "ratingRoom": 6
+   },
+   "lang": "en",
+   "travel_type": "Other",
+   "room": "",
+   "text": "We booked three rooms, and unfortunately all of them had problems.\nAll the rooms were extremely dusty because the walls were crumbling. The bathrooms flooded every time we took a shower, and the only shower with a proper glass door had a broken enclosure. We also found broken showers and even a broken toilet.\nThe biggest disappointment was the so-called triple room. Instead of a real third bed, the hotel provided a folding camp bed with a terrible mattress that would not stay open. They had no replacement available. If a hotel does not have a proper third bed, it should not sell the room as a triple.\nThe staff was not particularly friendly or courteous and showed little interest in helping or resolving these issues. Overall, this was far below our expectations, and we cannot recommend this hotel.",
+   "text_en": "We booked three rooms, and unfortunately all of them had problems.\nAll the rooms were extremely dusty because the walls were crumbling. The bathrooms flooded every time we took a shower, and the only shower with a proper glass door had a broken enclosure. We also found broken showers and even a broken toilet.\nThe biggest disappointment was the so-called triple room. Instead of a real third bed, the hotel provided a folding camp bed with a terrible mattress that would not stay open. They had no replacement available. If a hotel does not have a proper third bed, it should not sell the room as a triple.\nThe staff was not particularly friendly or courteous and showed little interest in helping or resolving these issues. Overall, this was far below our expectations, and we cannot recommend this hotel.",
+   "hotel_reply": false
+  }
+ ],
+ "price_reference": {
+  "text": "From KRW 81,811",
+  "currency": "KRW",
+  "amount": 81811.0
+ },
+ "review_pages": [
+  {
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-6313383/bedrock-cave-hotel/review.html",
+   "fetched_at": "2026-12-04T08:22:18+00:00",
+   "added": 0
+  },
+  {
+   "url": "https://kr.trip.com/hotels/goreme-hotel-detail-6313383/bedrock-cave-hotel/review.html",
+   "fetched_at": "2026-12-04T08:22:22+00:00",
+   "added": 0
+  }
+ ]
+}

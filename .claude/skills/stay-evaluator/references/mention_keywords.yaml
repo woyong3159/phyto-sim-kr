@@ -1,0 +1,286 @@
+# 후기 언급 자동 집계용 키워드 (scripts/mentions.py가 읽는다)
+# 각 지표: topic(주제어) 중 하나가 문장(절)에 있고, neg(부정 신호)가 있으면 부정 1건, pos(긍정 신호)가 있으면 긍정 1건.
+# 주제어 자체가 부정적인 표현(예: "bed bugs")이면 topic_neg에 둔다(신호 없이 부정 1건).
+# 부정어(not, no, wasn't …)가 긍정 신호 바로 앞(3단어 이내)에 있으면 부정으로 뒤집는다.
+# 영어 본문(또는 Trip.com 번역문) 기준. 자동 집계는 1차 값이며, 인용문을 보고 사람이 고칠 수 있다(note에 기록).
+
+common_pos: [clean, spotless, quiet, comfortable, comfy, warm, good, great, excellent, nice, perfect, amazing,
+             fantastic, wonderful, lovely, friendly, helpful, delicious, fast, strong, hot, spacious, cozy, cosy,
+             soft, well, best, superb, fine, plenty, varied, convenient, close, easy, dark, blackout]
+common_neg: [dirty, filthy, stain, stained, smell, smelly, stink, mold, mould, noisy, noise, loud, broken,
+             cold, freezing, uncomfortable, hard, small, tiny, weak, poor, terrible, awful, bad, horrible,
+             problem, issue, slow, rude, unhelpful, worn, old, thin, lukewarm, leak, leaking, clogged,
+             flood, flooded, steep, hill, uphill, stairs, far, disappointing, lacking, limited, mediocre,
+             did not work, didn't work, does not work, doesn't work, not working, only worked, stopped working]
+negators: [not, "n't", "no", never, without, hardly, barely, lack]
+
+indicators:
+  clean.room:
+    topic: [room, rooms, clean, cleanliness, tidy, housekeeping, dust, dusty, floor, carpet, hotel was]
+    pos: [clean, spotless, tidy, immaculate, neat, well maintained, well-maintained]
+    neg: [dirty, filthy, dust, dusty, stain, stained, hair, unclean, not clean, wasn't clean, grimy]
+  clean.bedding:
+    topic: [sheet, sheets, linen, linens, bedding, duvet cover, pillowcase, towel, towels]
+    pos: [clean, fresh, white, changed, crisp, spotless]
+    neg: [dirty, stain, stained, hair, holes, holey, smell, worn, rough, not changed]
+  clean.bathroom:
+    topic: [bathroom, toilet, shower, sink, bathtub, limescale]
+    only_with: [clean, dirty, filthy, stain, stained, hair, limescale, spotless, mold, mould]
+    pos: [clean, spotless]
+    neg: [dirty, filthy, stain, stained, hair, limescale, mold, mould]
+  clean.odor_mold:
+    topic: [smell, smelly, odor, odour, stink, musty, mold, mould, damp, humid, cigarette, smoke smell]
+    pos: [fresh, no smell, smelled nice]
+  clean.pests:
+    # 모기는 점수에는 반영하되 '심각 문제(빈대·벌레)' 탈락 사유로는 보지 않는다
+    topic_neg: [bed bug, bedbug, bed bugs, bedbugs, cockroach, cockroaches, roach, insects, insect, bites, ants, mouse, mice, flea,
+                mosquito, mosquitoes, bugs]
+  noise.road:
+    # 일반적인 '조용하다/시끄럽다'도 여기에 센다
+    topic: [street noise, traffic, road noise, street, soundproof, soundproofing, double glazing, quiet, noise, noisy, loud]
+    pos: [quiet, peaceful, silent, good soundproofing, well insulated]
+    neg: [noise, noisy, loud, could hear, hear everything, thin, no soundproofing, poor soundproofing]
+  noise.neighbors:
+    topic: [neighbor, neighbour, next room, corridor, hallway, walls, thin walls, door slam, upstairs, other guests]
+    pos: [quiet, peaceful, didn't hear, could not hear, couldn't hear]
+    neg: [noise, noisy, loud, could hear, hear everything, thin, slam, slamming]
+  noise.venues:
+    topic: [bar, bars, club, clubs, music, nightlife, party, restaurant noise, pub]
+    only_with: [noise, noisy, loud, music, quiet, late, night]
+    pos: [quiet, not noisy, didn't hear]
+    neg: [noise, noisy, loud, music, late, until]
+  noise.night:
+    topic: [night, morning, early, prayer, mosque, ezan, call to prayer, garbage, truck, 4am, 5am, 3am]
+    only_with: [noise, noisy, loud, woke, wake, quiet, sleep]
+    pos: [quiet, peaceful, slept well]
+    neg: [noise, noisy, loud, woke, wake, early, prayer]
+  sleep.mattress:
+    topic: [mattress, bed, beds, slept, sleep]
+    pos: [comfortable, comfy, soft, good, great, excellent, slept well, firm]
+    neg: [uncomfortable, hard, saggy, sagging, springs, back pain, creaky, squeaky, worn]
+  sleep.pillow_duvet:
+    topic: [pillow, pillows, duvet, blanket, blankets, quilt]
+    pos: [comfortable, soft, good, great, warm, fluffy, nice]
+    neg: [uncomfortable, hard, flat, thin, cold, too thin, lumpy, old]
+  sleep.bed_size:
+    topic: [single bed, single beds, twin bed, twin beds, bed size, narrow bed, small bed, big bed, king bed, large bed]
+    pos: [big, large, spacious, king, wide, enough]
+    neg: [small, narrow, tiny, short]
+  sleep.room_temp:
+    topic: [temperature, air conditioning, air conditioner, aircon, ac, a/c, hot room, stuffy, room was cold, warm room]
+    pos: [comfortable, good, warm, cool, fine]
+    neg: [stuffy, too hot, too cold, cold, hot, freezing, could not adjust, couldn't adjust]
+  sleep.darkness:
+    topic: [curtain, curtains, blackout, light, dark, window blinds]
+    pos: [blackout, dark]
+    neg: [thin curtains, light came, too bright, no curtains]
+  bath.heating:
+    topic: [heating, heater, radiator, radiators, heated, central heating, underfloor, floor heating, room was cold, cold room]
+    pos: [warm, good, worked, cozy, cosy, heated, comfortable, efficient]
+    neg: [cold, freezing, not working, didn't work, broken, weak, no heating, chilly]
+  bath.pressure:
+    topic: [water pressure, pressure, shower pressure]
+    pos: [good, strong, great, excellent, powerful]
+    neg: [low, weak, poor, bad, trickle]
+  bath.hot_water:
+    topic: [hot water, warm water, water temperature, boiler, cold water, cold shower, lukewarm]
+    pos: [plenty, always, good, hot, great]
+    neg: [no hot water, cold, ran out, lukewarm, not hot, took time, waited]
+  bath.drainage:
+    topic: [drain, drainage, flooded, flood, clogged, water on the floor, shower cabin, leak, leaking]
+    topic_neg: [clogged, flooded, flooding, water on the floor, leaking]
+  loc.food:
+    topic: [restaurant, restaurants, cafe, cafes, shop, shops, market, supermarket, food, location, area, neighborhood, neighbourhood]
+    only_with: [near, nearby, close, convenient, lots, many, plenty, great, good, perfect, excellent, far, nothing, few, limited, quiet area]
+  loc.hills:
+    topic: [hill, hilly, uphill, steep, stairs, slope, steps, climb, cobblestone]
+    pos: [flat, easy, no stairs]
+    neg: [hill, uphill, steep, stairs, climb, slope, steps, cobblestone]
+  staff.friendliness:
+    topic: [staff, reception, receptionist, front desk, host, owner, manager, service, team, employees]
+    only_with: [friendly, helpful, kind, nice, welcoming, rude, unhelpful, polite, attentive, excellent, great, bad, poor, unfriendly, warm, professional]
+  staff.problem_solving:
+    topic: [fixed, solved, resolved, changed our room, moved us, complaint, complained, compensation, refund, upgrade, upgraded, maintenance]
+    pos: [fixed, solved, resolved, quickly, immediately, upgraded, upgrade, helpful]
+    neg: [didn't fix, not fixed, no compensation, ignored, refused, nothing was done, didn't care]
+  amen.breakfast:
+    topic: [breakfast, buffet, brunch]
+    pos: [good, great, excellent, delicious, rich, varied, tasty, nice, plenty, amazing, wonderful, fresh, generous]
+    neg: [poor, bad, limited, basic, mediocre, cold, same every day, disappointing, small, nothing, crowded, busy]
+  amen.wifi:
+    topic: [wifi, wi-fi, internet, wireless, connection]
+    pos: [good, fast, strong, stable, great, excellent, reliable, worked]
+    neg: [slow, weak, bad, poor, unstable, didn't work, did not work, doesn't work, does not work, not working,
+          only worked, disconnect, disconnected, no wifi, no internet]
+  amen.outlets:
+    topic: [socket, sockets, outlet, outlets, plug, plugs, charging, usb, power point]
+    pos: [enough, plenty, many, convenient, usb, next to the bed]
+    neg: [few, only one, not enough, no socket, no outlet, far from the bed, broken, loose]
+
+# 심각 문제 후보(빨간불). 자동 탐지 후 인용문을 사람이 확인한다.
+red_flags:
+  bedbugs_insects: [bed bug, bedbug, bed bugs, bedbugs, cockroach, cockroaches, roaches, bitten, bites on, insects in, fleas]
+  heating_failure: [no heating, heating didn't work, heating did not work, heating wasn't working, heating not working,
+                    heating was broken, heater was broken, room was freezing, freezing cold room, heating was off]
+  hot_water_failure: [no hot water, without hot water, hot water didn't work, hot water did not work,
+                      only cold water, cold shower, hot water ran out]
+  safety: [unsafe, not safe, stolen, theft, robbed, broke into, security issue, dangerous, assaulted]
+  forced_cancellation: [cancelled our booking, canceled our booking, cancelled our reservation, canceled our reservation,
+                        overbooked, moved us to another hotel, sent us to another hotel, no room for us, they had no room]
+  forced_extra_charge: [charged extra, charged us extra, asked us to pay more, asked to pay more, additional charge,
+                        hidden fee, hidden fees, scam, double charged, charged twice, pay again, extra money]
+
+# Trip.com 후기 태그 → 지표(긍정 언급으로 계산). 태그 1개당 최대 반영 횟수는 tag_cap.
+tag_cap: 5
+tag_map:
+  Comfortable bed: [sleep.mattress]
+  Comfortable beds: [sleep.mattress]
+  Clean: [clean.room]
+  Clean rooms: [clean.room]
+  Very clean: [clean.room]
+  Spotless: [clean.room]
+  Clean and tidy: [clean.room]
+  Clean bathroom: [clean.bathroom]
+  Quiet: [noise.road, noise.neighbors]
+  Quiet environment: [noise.road, noise.neighbors]
+  Good soundproofing: [noise.road, noise.neighbors]
+  Delicious breakfast: [amen.breakfast]
+  Great breakfast: [amen.breakfast]
+  Rich breakfast: [amen.breakfast]
+  Good breakfast: [amen.breakfast]
+  Convenient location: [loc.food]
+  Great location: [loc.food]
+  Located downtown: [loc.food]
+  Convenient for dining: [loc.food]
+  Friendly staff: [staff.friendliness]
+  Excellent service: [staff.friendliness]
+  Great service: [staff.friendliness]
+  Attentive service: [staff.friendliness]
+  Helpful staff: [staff.friendliness]
+  Warm service: [staff.friendliness]
+  Good Wi-Fi: [amen.wifi]
+  Fast Wi-Fi: [amen.wifi]
+  Good water pressure: [bath.pressure]
+
+# ---------------------------------------------------------------------------
+# 한국어 후기(원문이 한국어이거나 kr.trip.com의 한국어 번역문)용 키워드.
+# 한국어는 띄어쓰기·활용이 다양해서 '부분 문자열'로 찾는다(어간 위주: 깨끗, 시끄럽, 춥 …).
+# 부정 처리: 신호 바로 앞이 '안 '·'못 '·'불'(불친절·불편·불안정)이거나,
+#           신호 뒤 4글자 안에 '지 않'·'지 못'·'진 않'·'없'이 오면 뒤집는다.
+#           예) "깨끗하지 않" → 부정, "소음이 없" → 긍정, "불친절" → 부정
+ko:
+  clause_split: ["지만", "는데", "으나", "그러나", "하지만", "다만", "그런데"]
+  before_negators: ["안 ", "안", "못 ", "불", "비"]
+  after_negators: ["지 않", "지않", "지 못", "지못", "진 않", "진않", "없"]
+  common_pos: [깨끗, 조용, 편안, 편했, 편하, 따뜻, 좋았, 좋아, 좋고, 좋은, 훌륭, 최고, 친절, 만족, 넓, 맛있, 충분, 편리, 가깝]
+  common_neg: [더럽, 지저분, 시끄럽, 시끄러, 소음, 불편, 춥, 추웠, 좁, 낡, 고장, 냄새, 별로, 최악, 실망, 아쉬, 부족, 멀]
+  indicators:
+    clean.room:
+      topic: [객실, 청소, 청결, 위생, 깨끗, 더럽, 지저분, 먼지, 바닥, 카펫, 방이, 방은, 방도]
+      pos: [깨끗, 청결, 깔끔, 위생적]
+      neg: [더럽, 지저분, 먼지, 얼룩, 머리카락, 비위생]
+    clean.bedding:
+      topic: [시트, 침구, 이불, 수건, 타월, 베개 커버, 베갯잇]
+      pos: [깨끗, 새것, 뽀송, 청결, 깔끔]
+      neg: [더럽, 얼룩, 머리카락, 구멍, 냄새, 낡]
+    clean.bathroom:
+      topic: [욕실, 화장실, 샤워, 세면대, 욕조]
+      only_with: [깨끗, 더럽, 지저분, 얼룩, 머리카락, 곰팡이, 물때, 청결, 깔끔]
+      pos: [깨끗, 청결, 깔끔]
+      neg: [더럽, 지저분, 얼룩, 머리카락, 곰팡이, 물때]
+    clean.odor_mold:
+      topic: [냄새, 악취, 곰팡이, 습기, 퀴퀴, 담배]
+      pos: [향기, 좋은 냄새, 냄새도 좋]
+      neg: [냄새, 악취, 곰팡이, 퀴퀴, 담배]
+    clean.pests:
+      topic_neg: [빈대, 바퀴벌레, 벌레, 개미, 모기, 쥐가, 진드기, 물렸]
+    noise.road:
+      topic: [소음, 시끄럽, 시끄러, 조용, 방음, 차 소리, 도로, 길거리, 거리 소리]
+      pos: [조용, 방음이 잘, 방음 잘, 고요]
+      neg: [소음, 시끄럽, 시끄러, 방음이 안, 방음 안, 방음이 약, 방음이 별로, 들렸, 들려]
+    noise.neighbors:
+      topic: [옆방, 옆 방, 복도, 벽이, 윗층, 위층, 다른 투숙객, 문 닫는]
+      pos: [조용]
+      neg: [소리, 시끄럽, 시끄러, 들렸, 들려, 쿵쿵]
+    noise.venues:
+      topic: [클럽, 음악 소리, 음악소리, 술집, 펍, 파티, 나이트]
+      pos: [조용]
+      neg: [시끄럽, 시끄러, 소음, 늦게까지, 새벽까지]
+    noise.night:
+      topic: [밤에, 밤새, 새벽, 기도, 모스크, 아잔, 쓰레기차]
+      only_with: [소음, 시끄럽, 시끄러, 깼, 깨어, 잠을, 조용]
+      pos: [조용, 푹 잤, 잘 잤]
+      neg: [소음, 시끄럽, 시끄러, 깼, 깨어, 잠을 설]
+    sleep.mattress:
+      topic: [매트리스, 침대, 잠자리, 잤, 수면]
+      pos: [편안, 편했, 편하, 푹신, 좋았, 좋아, 좋고, 훌륭, 푹 잤, 잘 잤]
+      neg: [불편, 딱딱, 꺼진, 꺼져, 스프링, 삐걱, 허리가]
+    sleep.pillow_duvet:
+      topic: [베개, 이불, 담요]
+      pos: [편안, 푹신, 좋았, 좋아, 따뜻, 포근]
+      neg: [불편, 딱딱, 얇, 춥, 납작, 낡]
+    sleep.bed_size:
+      topic: [싱글 침대, 싱글침대, 트윈 침대, 트윈침대, 침대 크기, 침대가 작, 침대가 좁, 침대가 크, 킹사이즈, 퀸사이즈, 큰 침대, 붙여]
+      pos: [크고, 크다, 컸, 넓, 넉넉]
+      neg: [작, 좁, 붙여, 붙인]
+    sleep.room_temp:
+      topic: [실내 온도, 온도, 에어컨, 덥, 더웠, 추웠, 춥, 답답]
+      pos: [적당, 쾌적, 따뜻, 시원]
+      neg: [덥, 더웠, 추웠, 춥, 답답, 조절이 안, 조절 안]
+    sleep.darkness:
+      topic: [커튼, 암막, 블라인드, 빛이]
+      pos: [암막, 어둡]
+      neg: [빛이 들어, 밝아서, 커튼이 얇]
+    bath.heating:
+      topic: [난방, 히터, 라디에이터, 보일러, 바닥 난방, 방이 추, 방이 춥]
+      pos: [따뜻, 잘 되, 잘 돼, 훈훈, 뜨끈]
+      neg: [춥, 추웠, 안 되, 안 돼, 고장, 약했, 약해, 난방이 없]
+    bath.pressure:
+      topic: [수압]
+      pos: [좋, 세고, 세서, 강, 충분]
+      neg: [약, 낮, 별로, 졸졸]
+    bath.hot_water:
+      topic: [온수, 뜨거운 물, 따뜻한 물, 찬물, 미지근]
+      pos: [잘 나, 충분, 콸콸, 뜨거]
+      neg: [안 나, 찬물, 미지근, 늦게 나, 오래 기다, 끊겼, 끊김]
+    bath.drainage:
+      topic: [배수, 하수구, 물이 넘, 물바다, 막혔, 누수]
+      topic_neg: [막혔, 물이 넘, 물바다, 누수, 역류, 배수가 안, 배수 안]
+    loc.food:
+      topic: [식당, 음식점, 레스토랑, 카페, 상점, 가게, 마트, 슈퍼, 위치, 주변]
+      only_with: [가깝, 근처, 편리, 편해, 많, 좋, 최고, 훌륭, 멀, 없]
+      pos: [가깝, 근처, 편리, 편해, 많, 좋, 최고, 훌륭]
+      neg: [멀, 아무것도 없, 별로 없, 불편]
+    loc.hills:
+      topic: [언덕, 오르막, 경사, 계단, 비탈, 돌길]
+      pos: [평지, 평탄]
+      neg: [언덕, 오르막, 경사, 계단, 비탈, 힘들]
+    staff.friendliness:
+      topic: [직원, 프런트, 프론트, 리셉션, 사장, 주인, 매니저, 서비스, 스태프, 응대]
+      only_with: [친절, 상냥, 따뜻, 도움, 무례, 별로, 최고, 좋, 훌륭, 퉁명, 불쾌]
+      pos: [친절, 상냥, 따뜻, 도움, 최고, 좋, 훌륭]
+      neg: [무례, 별로, 퉁명, 불쾌]
+    staff.problem_solving:
+      topic: [해결, 바꿔, 교체, 업그레이드, 방을 옮, 불만, 항의, 보상, 수리]
+      pos: [해결, 바로, 즉시, 업그레이드, 신속]
+      neg: [해결이 안, 해결 안, 무시, 거절, 보상 없, 아무 조치]
+    amen.breakfast:
+      topic: [조식, 아침 식사, 아침식사, 뷔페]
+      pos: [좋았, 좋아, 좋고, 맛있, 훌륭, 풍성, 다양, 최고, 괜찮, 푸짐, 신선]
+      neg: [부실, 별로, 빈약, 단조, 맛없, 실망, 아쉬, 부족, 붐비]
+    amen.wifi:
+      topic: [와이파이, 인터넷, 와이 파이, wifi]
+      pos: [빠르, 잘 터, 잘 되, 안정, 좋]
+      neg: [느리, 느려, 끊, 안 터, 안 되, 약하, 약해]
+    amen.outlets:
+      topic: [콘센트, 충전, 플러그, usb]
+      pos: [많, 충분, 편리, 침대 옆]
+      neg: [부족, 하나뿐, 없, 멀, 고장]
+  red_flags:
+    bedbugs_insects: [빈대, 바퀴벌레, 벌레에 물, 벼룩, 진드기]
+    heating_failure: [난방이 안, 난방 안 되, 난방이 고장, 히터가 고장, 난방이 없, 너무 추워서 잠]
+    hot_water_failure: [온수가 안, 온수 안 나, 뜨거운 물이 안, 찬물만, 찬물로 샤워]
+    safety: [도난, 도둑, 위험했, 안전하지 않, 강도]
+    forced_cancellation: [예약이 취소, 예약을 취소당, 오버부킹, 다른 호텔로 보냈, 방이 없다고]
+    # '사기'만 쓰면 '간식 사기(사다)'와 헷갈리므로 '사기를 당'처럼 쓴다
+    forced_extra_charge: [추가 요금을 요구, 추가요금을 요구, 돈을 더 내라, 이중 결제, 두 번 결제, 바가지, 사기를 당, 사기 당, 사기꾼]

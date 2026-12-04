@@ -1,0 +1,467 @@
+{
+ "id": "A-akka-suites-taksim-special-class",
+ "segment": "A",
+ "name": "Akka Suites Taksim-Special Class",
+ "area": "Taksim",
+ "type": "hotel",
+ "character": [
+  "Taksim"
+ ],
+ "address": "İstiklal Caddesi, Ayhan Işık Sk. No: 11, Beyoglu, Istanbul, 34433, Türkiye",
+ "coord": [
+  41.033938,
+  28.980494
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-47890433/akka-suites-taksim/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.3,
+   "scale": 10,
+   "count": 293,
+   "categories": {
+    "cleanliness": 9.4,
+    "location": 9.4,
+    "service": 9.2,
+    "facilities": 9.2
+   },
+   "positive_reviews": 283,
+   "negative_reviews": 10,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-47890433/akka-suites-taksim/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Deluxe Double Room French Bed",
+   "bed_text": "1 Queen bed",
+   "area": "25-38m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Family Room, Non Smoking",
+   "bed_text": "2 Sofa bed and 1 Queen bed",
+   "area": "32m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Suite No View French Bed + Sofa",
+   "bed_text": "1 Sofa bed and 1 Queen bed",
+   "area": "30-32m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Junior Suite, Non Smoking",
+   "bed_text": "1 Queen bed and 1 Sofa bed",
+   "area": "30m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard No View Double Room Twin",
+   "bed_text": "2 Single bed",
+   "area": "23m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior Double Room French Bed",
+   "bed_text": "1 Queen bed",
+   "area": "23m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior Double Room Twin",
+   "bed_text": "2 Single bed",
+   "area": "20-23m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Suite No View Twin + Sofa",
+   "bed_text": "2 Single bed and 1 Sofa bed",
+   "area": "24-32m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Room No View French",
+   "bed_text": "1 Queen bed",
+   "area": "23m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Honeymoon Room",
+   "bed_text": "1 Queen bed",
+   "area": "23m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Honey Moon Room",
+   "bed_text": "1 Queen bed",
+   "area": "22m²",
+   "window": "Has window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 76450.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-47890433/akka-suites-taksim/",
+    "note": "From KRW 76,450"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "private_bathroom": true,
+  "transit_walk_min": 10,
+  "parking": {
+   "type": null,
+   "note": "Trip.com 시설 목록에 '주차' 미제공 표시(아이콘 defect) — 주변 공영주차 직접 확인 필요"
+  }
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 3,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-13] the front desk staff were very welcoming, and the overall environment was quite clean",
+    "[2026-07-24] * **room:** modern, clean, and fully equipped (robes, slippers, kettle, drinking water, tea, and coffee are provided)"
+   ]
+  },
+  "clean.odor_mold": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-22] 식사하고 호텔로 돌아와서 문 앞에서 담배를 피우"
+   ]
+  },
+  "clean.pests": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-07] - very comfortable mattress and pillows (we would have slept really well if it weren't for the street noise and mosquitoes in the room)"
+   ]
+  },
+  "noise.road": {
+   "pos": 1,
+   "neg": 4,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-07] - very comfortable mattress and pillows (we would have slept really well if it weren't for the street noise and mosquitoes in the room)",
+    "[2026-10-03] downstairs there are quite a few small pubs and bars, so rooms facing the street can be very noisy",
+    "[2026-07-11] - noisy in the evening due to the bar street below the window",
+    "[2026-07-24] * **atmosphere:** the hotel is tucked away inside a narrow, cozy street, making it quiet"
+   ]
+  },
+  "noise.venues": {
+   "pos": 0,
+   "neg": 3,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-07] knowing that the hotel is located near a noisy bar, i booked a courtyard-facing room well in advance (3 months before the trip)",
+    "[2026-10-03] downstairs there are quite a few small pubs and bars, so rooms facing the street can be very noisy",
+    "[2026-07-11] - noisy in the evening due to the bar street below the window"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 8,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-07] - very comfortable mattress and pillows (we would have slept really well if it weren't for the street noise and mosquitoes in the room)",
+    "[2026-11-11] as for the pros, i can note that the bed was very comfortable"
+   ]
+  },
+  "sleep.pillow_duvet": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-07] - very comfortable mattress and pillows (we would have slept really well if it weren't for the street noise and mosquitoes in the room)"
+   ]
+  },
+  "bath.drainage": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-11] the shower drain in the room was broken"
+   ]
+  },
+  "loc.food": {
+   "pos": 20,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-11] the location is not at all perfect",
+    "[2026-08-11] the location wasn't convenient for catching a taxi",
+    "[2026-10-09] the hotel is in a very convenient location, within walking distance to taksim square",
+    "[2026-10-05] aside from the good location, i personally do not recommend staying here"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 3,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-11] if you get off a bus or a metro, you have to bring your suitcase all the way on the busy istikiyal street to this hotel and the way back is an uphill",
+    "[2026-11-06] the alley has a great atmosphere with cobblestone streets and cafes",
+    "[2026-11-11] 숙소까지 가려면 언덕을 살짝 오르내려야"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 7,
+   "neg": 3,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-13 겨울] 서비스는 그렇게 친절하지 않았습니다",
+    "[2026-03-03 겨울] 게다가 프런트 직원은 매우 오만하고 불친절했습니다",
+    "[2025-12-14 겨울] 프런트 직원 태도도 정말 불친절하고 오만했어요",
+    "[2026-11-11] this was my 21st time in istanbul, and this is the first hotel where the maid was the only friendly staff member",
+    "[2026-11-06] good variety for breakfast, available until 10 am, and the restaurant staff are very friendly"
+   ]
+  },
+  "staff.problem_solving": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-11] out of the two buildings, we were given an \"upgraded\" room with windows facing the noisiest street at night",
+    "[2025-12-14 겨울] 바로 방을 바꿔달라고 했"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 13,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-01-01 겨울] 조식도 맛있었고 부족한 음식은 바로 채워주셨어요",
+    "[2026-11-11] breakfast is good",
+    "[2026-11-07] - good continental breakfast"
+   ]
+  },
+  "amen.wifi": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-07] - wi-fi did not work in the room (it only worked in the main building where the reception is located)"
+   ]
+  }
+ },
+ "red_flags": [
+  {
+   "type": "forced_cancellation",
+   "recent_count": 1,
+   "auto": true,
+   "quotes": [
+    "제가 본 호텔 중에 최악이었어요. 이렇게 나쁜 곳은 처음입니다. 프런트 직원 태도도 정말 불친절하고 오만했어요. 대로변 방을 배정해줬는데, 이 거리가 상업 거리라서 사람들이 계속 지나다니고 가게도 많아서 너무 시끄러웠어요. 심지어 1층 방이었는데, 침대랑 가게랑 10미터도 안 되고 유리창 하나로만 분리되어 있어서 소음이 정말 상상을 초월했습니다. 바로 방을 바꿔달라고 했는데 다른 방이 없다고 하더군요. 정말 말도 안 돼서 결국"
+   ]
+  }
+ ],
+ "review_sample": {
+  "count_read": 22,
+  "winter_count": 4,
+  "skipped_older": 1,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 2,
+   "ru": 5,
+   "zh": 13,
+   "ko": 2
+  },
+  "read_as": {
+   "en": 15,
+   "ko": 7
+  },
+  "tags_used": [
+   "Delicious breakfast(91건→5)→amen.breakfast",
+   "Convenient location(50건→5)→loc.food",
+   "Comfortable bed(17건→5)→sleep.mattress",
+   "Located downtown(15건→5)→loc.food"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "2,350 ft from Taksim Station, approx. 10 mins on foot",
+  "checkin_policy": {
+   "Check-in": "14:00–24:00",
+   "Check-out": "06:00–12:00",
+   "note2": "Front desk hours: 24/7",
+   "note3": "The host or staff will greet you upon arrival"
+  },
+  "special_facility_hint": [
+   "turkish bath (hammam)",
+   "sauna"
+  ],
+  "pois": [
+   {
+    "name": "Istiklal Avenue",
+    "distance": "900 ft",
+    "walk_m": "280"
+   },
+   {
+    "name": "Historic Areas of Istanbul",
+    "distance": "1600 ft",
+    "walk_m": "480"
+   },
+   {
+    "name": "Aga Hamami",
+    "distance": "550 ft",
+    "walk_m": "160"
+   },
+   {
+    "name": "Bosphorus",
+    "distance": "1.2 miles",
+    "walk_m": "1870"
+   },
+   {
+    "name": "Çiçek Pasajı",
+    "distance": "850 ft",
+    "walk_m": "260"
+   },
+   {
+    "name": "Hatay Medeniyetler Sofrasi Taksim",
+    "distance": "1400 ft",
+    "walk_m": "430"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Cleanliness and Hygiene",
+    "positive": true,
+    "based_on": 99,
+    "text": "Numerous guests mentioned the hotel and rooms are clean, with fresh linens, daily towel changes, and well-maintained facilities, though some noted minor issues like worn parquet or stained bathroom marble in older rooms.(based on 99 reviews)"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 10,
+    "text": "Some customers suggest hotel noise, front desk service issues, and room condition problems(based on 10 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Parking",
+    "label": "",
+    "icon": "defect",
+    "info": []
+   }
+  ]
+ },
+ "manual": {
+  "options": [
+   {
+    "name": "Honeymoon Room",
+    "bed_text": "1 queen bed",
+    "price": {
+     "amount": 186804,
+     "currency": "KRW",
+     "per": "stay",
+     "basis": "dated",
+     "taxes_included": true,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US",
+     "note": "Total price: KRW 186,804 1 room × 2 nights incl. taxes & fees"
+    },
+    "cancel_text": "환불 불가(예약 후 30분 이내만 취소 가능 — 30-minute Cancellation Window)",
+    "breakfast_included": null,
+    "list": "전체 목록(표시 객실)"
+   },
+   {
+    "name": "Standard No View Double Room Twin",
+    "bed_text": "2 single beds",
+    "price": {
+     "amount": 190264,
+     "currency": "KRW",
+     "per": "stay",
+     "basis": "dated",
+     "taxes_included": true,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US&listFilters=4~2*4*2",
+     "note": "Total price: KRW 190,264 1 room × 2 nights incl. taxes & fees"
+    },
+    "cancel_text": "환불 불가(예약 후 30분 이내만 취소 가능 — 30-minute Cancellation Window)",
+    "breakfast_included": null,
+    "list": "트윈 필터 목록"
+   },
+   {
+    "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+    "bed_text": null,
+    "price": {
+     "amount": 76450.0,
+     "currency": "KRW",
+     "per": "night",
+     "basis": "reference",
+     "taxes_included": null,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/istanbul-hotel-detail-47890433/akka-suites-taksim/",
+     "note": "From KRW 76,450"
+    }
+   }
+  ],
+  "availability": {
+   "status": "available",
+   "checked_at": "2026-12-04",
+   "note": "Trip.com 날짜 검색 목록(12/26~28, 성인 2, 객실 1)에 판매 중으로 표시",
+   "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US"
+  },
+  "facts": {
+   "airport_min": 65,
+   "airport_mode": "도보 10분 + 지하철 M2→M11(환승 포함) 약 55분 EST",
+   "airport_source": "EST(공개 자료 합산): M2 탁심→가이레테페 3정거장 약 8분 + M2↔M11 환승 12~15분(FlyerTalk 이용기) + M11 가이레테페→이스탄불공항 약 30분(위키백과 M11·ftnnews) + 대기. Havaist 버스는 약 90분(wego·istanbul.com 안내)",
+   "extra_costs_known": true,
+   "extra_cost_krw_total": 0,
+   "extra_costs_note": "목록 총액이 '세금·수수료 포함'이고 현장 추가 결제 표시가 없음(2026-12-04)"
+  },
+  "red_flags": [
+   {
+    "type": "forced_cancellation",
+    "recent_count": 1,
+    "auto": true,
+    "quotes": [
+     "제가 본 호텔 중에 최악이었어요. 이렇게 나쁜 곳은 처음입니다. 프런트 직원 태도도 정말 불친절하고 오만했어요. 대로변 방을 배정해줬는데, 이 거리가 상업 거리라서 사람들이 계속 지나다니고 가게도 많아서 너무 시끄러웠어요. 심지어 1층 방이었는데, 침대랑 가게랑 10미터도 안 되고 유리창 하나로만 분리되어 있어서 소음이 정말 상상을 초월했습니다. 바로 방을 바꿔달라고 했는데 다른 방이 없다고 하더군요. 정말 말도 안 돼서 결국"
+    ],
+    "dismissed": "인용문 확인: 방 교체 요청에 '다른 방이 없다'는 답을 듣고 투숙객이 스스로 떠남 — 숙소의 예약 일방 취소가 아님(소음 문제는 소음 항목에 반영)"
+   }
+  ],
+  "ratings_cross_check": [
+   {
+    "platform": "priceline.com",
+    "score": 8.6,
+    "scale": 10,
+    "count": 227,
+    "url": "https://www.priceline.com/hotel-deals/en-us/P3000040045/H171782003/akka-suites-taksim-special-class.ssp",
+    "note": "검색 결과 요약에 나온 값(2026-12-04, 페이지 직접 열람 아님·미검증)"
+   },
+   {
+    "platform": "expedia.co.in",
+    "score": 8.4,
+    "scale": 10,
+    "count": null,
+    "url": "https://www.expedia.co.in/Istanbul-Hotels-Akka-Suites-Taksim.h39277606.Hotel-Reviews",
+    "note": "검색 결과 요약에 나온 값(2026-12-04, 페이지 직접 열람 아님·미검증)"
+   }
+  ]
+ }
+}

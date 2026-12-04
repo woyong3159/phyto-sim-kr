@@ -1,0 +1,233 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/hacilar-1-hotel-detail-126844896/kaf-mount-erciyes/",
+ "fetched_at": "2026-12-04T08:11:27+00:00",
+ "hotel_id": "126844896",
+ "name": "KAF MOUNT ERCİYES",
+ "star": 2,
+ "address": "Yukari Mah. Tekir Yaylasi Küme Evler, Hacilar, 38210, Türkiye",
+ "zone": "",
+ "lat": 38.592014,
+ "lng": 35.464032,
+ "traffic": "12 miles from Kayseri Erkilet Airport (straight line distance)",
+ "pois": [
+  {
+   "name": "Erciyes Kayak Merkezi",
+   "distance": "700 ft",
+   "walk_m": "210"
+  },
+  {
+   "name": "Hacilar Kapi Teleferik",
+   "distance": "1150 ft",
+   "walk_m": "350"
+  },
+  {
+   "name": "Nur tepesi",
+   "distance": "1.4 miles",
+   "walk_m": "2240"
+  },
+  {
+   "name": "Kaptan Paintball",
+   "distance": "4.7 miles",
+   "walk_m": "7530"
+  },
+  {
+   "name": "Hunat Hatun Complex",
+   "distance": "4.7 miles",
+   "walk_m": "7520"
+  },
+  {
+   "name": "Halis Akvaryum",
+   "distance": "4.5 miles",
+   "walk_m": "7290"
+  },
+  {
+   "name": "Nezih Kültür Merkezi",
+   "distance": "4.7 miles",
+   "walk_m": "7570"
+  },
+  {
+   "name": "Yenimahalle Parkı",
+   "distance": "4.7 miles",
+   "walk_m": "7520"
+  }
+ ],
+ "rating": {
+  "score": 8.0,
+  "count": 1,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 8,
+   "location": 8,
+   "service": 8,
+   "facilities": 8
+  },
+  "positive_reviews": 1,
+  "negative_reviews": null,
+  "level": "Very good"
+ },
+ "tags": [],
+ "negative_tags": [],
+ "ai_summary": [],
+ "checkin_policy": {
+  "Check-in": "After 14:00",
+  "Check-out": "Before 12:00",
+  "note2": "Front desk hours: 24/7"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "Free",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Lockers available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Luggage storage",
+    "label": "",
+    "icon": "baggage",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Polish",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Russian",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "German",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Food & drink": [
+   {
+    "name": "Lobby bar",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "Smoking area",
+    "label": "",
+    "icon": "smoking",
+    "info": []
+   }
+  ],
+  "Health & wellness": [
+   {
+    "name": "Skiing",
+    "label": "",
+    "icon": "skiing",
+    "info": []
+   }
+  ],
+  "Cleaning services": [
+   {
+    "name": "Laundry service (on-site)",
+    "label": "",
+    "icon": "access",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Luggage storage",
+  "Wi-Fi in public areas",
+  "Skiing",
+  "Smoking area"
+ ],
+ "rooms": [
+  {
+   "name": "Suite",
+   "bed": "Bedroom 1:1 Double bed ● Living Room:1 Single bed",
+   "bed_detail": [
+    "Bedroom 1:1 Double bed ● Living Room:1 Single bed"
+   ],
+   "max_person": 2,
+   "area": "16m²",
+   "window": null,
+   "facilities": [
+    "Private bathroom",
+    "TV",
+    "Cable channels",
+    "Telephone",
+    "Shower"
+   ]
+  },
+  {
+   "name": "Standard Double or Twin Room with Mountain View",
+   "bed": "1 Double bed or 2 Single bed",
+   "bed_detail": [
+    "1 Double bed or 2 Single bed"
+   ],
+   "max_person": 2,
+   "area": "16m²",
+   "window": null,
+   "facilities": [
+    "TV",
+    "Cable channels",
+    "Shower",
+    "Mountain view"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2026-02-12",
+   "stay_month": "2026-02",
+   "rating10": 8,
+   "sub": {
+    "ratingAll": 8,
+    "ratingLocation": 8,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 8
+   },
+   "lang": "tr",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Personel nazik fiyatına göre normal. Tek konu otelin yemek kokusu her tarafa yayılıyordu. Havalandırma yetersiz ",
+   "text_en": "",
+   "hotel_reply": false
+  }
+ ],
+ "price_reference": null,
+ "review_pages": [
+  {
+   "url": "https://kr.trip.com/hotels/hacilar-1-hotel-detail-126844896/kaf-mount-erciyes/review.html",
+   "fetched_at": "2026-12-04T08:24:10+00:00",
+   "added": 0
+  },
+  {
+   "url": "https://www.trip.com/hotels/hacilar-1-hotel-detail-126844896/kaf-mount-erciyes/review.html",
+   "fetched_at": "2026-12-04T08:24:05+00:00",
+   "added": 0
+  }
+ ]
+}

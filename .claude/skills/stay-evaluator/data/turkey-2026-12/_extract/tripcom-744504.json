@@ -1,0 +1,1251 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/istanbul-hotel-detail-744504/holiday-inn-istanbul-old-city-by-ihg/",
+ "fetched_at": "2026-12-04T08:09:33+00:00",
+ "hotel_id": "744504",
+ "name": "Holiday Inn ISTANBUL - OLD CITY by IHG",
+ "star": 4,
+ "address": "Gencturk Cad. Sirvanizade Sok, Kemal Paşa, Vezneciler Cd. No: 5, Fatih, Istanbul, 34134, Türkiye",
+ "zone": "Laleli",
+ "lat": 41.012064,
+ "lng": 28.955007,
+ "traffic": "1,400 ft from metro station (Vezneciler), approx. 7 mins on foot",
+ "pois": [
+  {
+   "name": "Historic Areas of Istanbul",
+   "distance": "3950 ft",
+   "walk_m": "1210"
+  },
+  {
+   "name": "Grand Bazaar",
+   "distance": "3950 ft",
+   "walk_m": "1210"
+  },
+  {
+   "name": "Sarachane Park",
+   "distance": "1200 ft",
+   "walk_m": "360"
+  },
+  {
+   "name": "Laleli Mosque",
+   "distance": "1300 ft",
+   "walk_m": "400"
+  },
+  {
+   "name": "Hagia Sophia",
+   "distance": "2.6 miles",
+   "walk_m": "4240"
+  },
+  {
+   "name": "Mehmet Emin Tokadi Tomb",
+   "distance": "1.6 miles",
+   "walk_m": "2530"
+  },
+  {
+   "name": "Bosphorus",
+   "distance": "2.1 miles",
+   "walk_m": "3460"
+  },
+  {
+   "name": "Suleymaniye Mosque",
+   "distance": "4350 ft",
+   "walk_m": "1320"
+  },
+  {
+   "name": "The Blue Mosque",
+   "distance": "4.1 miles",
+   "walk_m": "6640"
+  },
+  {
+   "name": "Fatih Mosque",
+   "distance": "1.0 mile",
+   "walk_m": "1600"
+  }
+ ],
+ "rating": {
+  "score": 8.8,
+  "count": 117,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 9.2,
+   "location": 8.9,
+   "service": 8.6,
+   "facilities": 8.6
+  },
+  "positive_reviews": 110,
+  "negative_reviews": 7,
+  "level": "Very good"
+ },
+ "tags": [
+  {
+   "name": "Clean and tidy",
+   "count": 30,
+   "positive": true
+  },
+  {
+   "name": "Great service",
+   "count": 30,
+   "positive": true
+  },
+  {
+   "name": "Awesome stay",
+   "count": 17,
+   "positive": true
+  },
+  {
+   "name": "Convenient location",
+   "count": 17,
+   "positive": true
+  },
+  {
+   "name": "Delicious breakfast",
+   "count": 14,
+   "positive": true
+  },
+  {
+   "name": "Easy to get around",
+   "count": 13,
+   "positive": true
+  },
+  {
+   "name": "Close to scenic area",
+   "count": 6,
+   "positive": true
+  }
+ ],
+ "negative_tags": [],
+ "ai_summary": [
+  {
+   "title": "Service Quality",
+   "positive": true,
+   "based_on": null,
+   "text": "Staff are generally helpful and friendly, with notable mentions for being eager to assist with travel issues. They provide good service, enhancing the overall guest experience."
+  },
+  {
+   "title": "Cleanliness and Room Comfort",
+   "positive": true,
+   "based_on": null,
+   "text": "Rooms are clean and comfortable, with some being spacious enough for a comfortable stay. The hotel maintains cleanliness standards, contributing to a pleasant experience."
+  },
+  {
+   "title": "Breakfast",
+   "positive": true,
+   "based_on": null,
+   "text": "The breakfast is adequate, offering a good variety of fruits and a bright breakfast room. Guests can enjoy their meal while observing the surroundings, adding to the dining experience."
+  },
+  {
+   "title": "Guest Suggestion",
+   "positive": false,
+   "based_on": 7,
+   "text": "Customers propose enhancing service quality through improved communication and attentive staff, addressing room issues like limited space, outdated facilities, and lack of natural views.(based on 7 reviews)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "After 14:00",
+  "Check-out": "Before 12:00",
+  "note2": "Front desk hours: 24/7"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "Free",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Parking": [
+   {
+    "name": "Public parking",
+    "label": "Additional charge",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: On-site parking",
+     "Charges: Charge, €10.00 (approx. KRW 14,307) Daily",
+     "Reservations: Not required"
+    ]
+   },
+   {
+    "name": "Car charging facilities",
+    "label": "",
+    "icon": "carChargingStation",
+    "info": [
+     "Location: On site",
+     "Charging method: Fast and slow charging",
+     "Type: Standard charging station"
+    ]
+   },
+   {
+    "name": "Valet parking",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Parking (설명)": [
+   {
+    "name": "Public (not only for guests) is available On-site parking, and Charge, €10.00 (approx. KRW 14,307) Daily. Reservation not needed.",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Transportation": [
+   {
+    "name": "Car rentals",
+    "label": "",
+    "icon": "carRental",
+    "info": []
+   },
+   {
+    "name": "Public transport tickets available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Shuttle service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Taxi booking service",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Restaurant": [
+   {
+    "name": "Open Lobby Bar",
+    "label": "",
+    "icon": "restaurantline",
+    "info": [
+     "Style: Buffet",
+     "Cuisine: International, Local",
+     "Open for: Breakfast",
+     "Special dietary options: Gluten-free, Vegetarian",
+     "Business hours: [Mon - Sun] 07:00-07:00 the next day"
+    ]
+   }
+  ],
+  "Business services": [
+   {
+    "name": "Postal service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Multi-function room",
+    "label": "",
+    "icon": "multimedia",
+    "info": []
+   },
+   {
+    "name": "Fax/copying service",
+    "label": "",
+    "icon": "printer",
+    "info": []
+   },
+   {
+    "name": "Conference room",
+    "label": "Additional charge",
+    "icon": "business",
+    "info": []
+   },
+   {
+    "name": "Business center",
+    "label": "",
+    "icon": "businesscenter",
+    "info": []
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Lockers available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Concierge service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Safe at front desk",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Bellhop",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Luggage storage",
+    "label": "Free",
+    "icon": "baggage",
+    "info": []
+   },
+   {
+    "name": "Wake-up call",
+    "label": "",
+    "icon": "wakeUp",
+    "info": []
+   },
+   {
+    "name": "Tour and ticket booking service",
+    "label": "",
+    "icon": "polyglot",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Turkish",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Spanish",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Food & drink": [
+   {
+    "name": "Snack bar",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Convenience store/kiosk",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Halal meals provided",
+    "label": "",
+    "icon": "",
+    "info": [
+     "Location: On site"
+    ]
+   },
+   {
+    "name": "Bar",
+    "label": "",
+    "icon": "bar",
+    "info": []
+   },
+   {
+    "name": "Alcohol-free rooms (on request)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Lobby bar",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Room service",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "No smoking in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Outdoor furniture",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoking area",
+    "label": "",
+    "icon": "smoking",
+    "info": []
+   },
+   {
+    "name": "Water purifier",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Elevator",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Health & wellness": [
+   {
+    "name": "Spa",
+    "label": "",
+    "icon": "spa",
+    "info": []
+   },
+   {
+    "name": "Beauty and makeup",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Hair and beauty salon",
+    "label": "",
+    "icon": "hairdressing",
+    "info": []
+   },
+   {
+    "name": "Gym",
+    "label": "Free",
+    "icon": "gym",
+    "info": [
+     "Business hours: [Mon - Sun] 07:00-21:00"
+    ]
+   },
+   {
+    "name": "Massage room",
+    "label": "",
+    "icon": "massage",
+    "info": []
+   },
+   {
+    "name": "Sauna",
+    "label": "",
+    "icon": "sauna",
+    "info": []
+   },
+   {
+    "name": "Turkish bath (Hammam)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Hair coloring",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Body care",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Cleaning services": [
+   {
+    "name": "Dry cleaning",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ironing service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (off-site)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Clothes dryer",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (on-site)",
+    "label": "Additional charge",
+    "icon": "access",
+    "info": []
+   },
+   {
+    "name": "Clothes steamer",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry detergent",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Facilities for children": [
+   {
+    "name": "Kids' board games/puzzles",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Children's meals available",
+    "label": "",
+    "icon": "children",
+    "info": []
+   }
+  ],
+  "Accessibility": [
+   {
+    "name": "Assistive listening devices",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Handrails in hallways",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Handrails on stairs",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Visual alarm devices in hallways",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Stair-free main entrance",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Wheelchairs available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Accessible rooms available",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Safety & security": [
+   {
+    "name": "Intruder alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoke detector",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "CCTV in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "First aid kit",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire extinguisher",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Security personnel",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Carbon monoxide alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Sauna",
+  "Spa",
+  "Massage room",
+  "Gym",
+  "Public parking",
+  "EV charging station",
+  "Luggage storage",
+  "Bar",
+  "Restaurant",
+  "Taxi booking service",
+  "Car rentals",
+  "Conference room",
+  "Business center",
+  "Multi-function room",
+  "Wake-up call",
+  "Wi-Fi in public areas"
+ ],
+ "rooms": [
+  {
+   "name": "Standard Room",
+   "bed": "1 Queen bed or 2 Single bed",
+   "bed_detail": [
+    "1 Queen bed(1m wide) or 2 Single bed(1m wide)"
+   ],
+   "max_person": 2,
+   "area": "20m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Toothbrushes"
+   ]
+  },
+  {
+   "name": "King Suite With Jaccuzi",
+   "bed": "1 King bed",
+   "bed_detail": [
+    "1 King bed(1m wide)"
+   ],
+   "max_person": 2,
+   "area": "35-65m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "Heating",
+    "Blackout curtains"
+   ]
+  },
+  {
+   "name": "Executive Room With Sofa Bed",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed"
+   ],
+   "max_person": 3,
+   "area": "25-35m²",
+   "window": "Has window",
+   "facilities": [
+    "Toothbrushes",
+    "Heating",
+    "Satellite channels",
+    "Hot water (24 hours)",
+    "Wi-Fi in room"
+   ]
+  },
+  {
+   "name": "Accessible Queen Room",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed(1m wide)"
+   ],
+   "max_person": 2,
+   "area": "18-22m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Heating"
+   ]
+  },
+  {
+   "name": "Standard Queen Room With Balcony",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed(1m wide)"
+   ],
+   "max_person": 2,
+   "area": "45m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Toothbrushes"
+   ]
+  },
+  {
+   "name": "Standard Room with 2 Single Beds",
+   "bed": "2 Single bed",
+   "bed_detail": [
+    "2 Single bed"
+   ],
+   "max_person": 2,
+   "area": "25m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Toothbrushes"
+   ]
+  },
+  {
+   "name": "Standard Queen Room",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed(1m wide)"
+   ],
+   "max_person": 2,
+   "area": "15-25m²",
+   "window": "Window faces hallway",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Toothbrushes"
+   ]
+  },
+  {
+   "name": "Queen Suite",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed(1m wide)"
+   ],
+   "max_person": 2,
+   "area": "45m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Toothbrushes"
+   ]
+  },
+  {
+   "name": "Queen Suite With Balcony",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed(1m wide)"
+   ],
+   "max_person": 2,
+   "area": "45m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Toothbrushes"
+   ]
+  },
+  {
+   "name": "Premium Queen Room",
+   "bed": "1 Sofa bed and 1 King bed",
+   "bed_detail": [
+    "1 Sofa bed and 1 King bed"
+   ],
+   "max_person": 3,
+   "area": "28m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "Toothbrushes",
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "King Suite with Balcony",
+   "bed": "1 King bed",
+   "bed_detail": [
+    "1 King bed"
+   ],
+   "max_person": 2,
+   "area": "73m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "Toothbrushes",
+    "Private toilet"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2026-11-18",
+   "stay_month": "2026-11",
+   "rating10": 9,
+   "sub": {
+    "ratingAll": 9,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Room with 2 Single Beds",
+   "text": "酒店是假日連鎖酒店，位置還可以，在老城區，***都比較方便到藍色清真寺和索菲亞大教堂步行30分鐘左右，就是酒店比較老，設施有點陳舊，服務一般，性價比一般。",
+   "text_en": "This is a Holiday Inn chain hotel with a decent location in the old town, making it convenient to get around. It's about a 30-minute walk to the Blue Mosque and Hagia Sophia. However, the hotel is quite dated with somewhat worn-out facilities. Service and value for money are both just average.",
+   "hotel_reply": false,
+   "id": "2178406977",
+   "text_ko": "홀리데이(Holiday) 체인 호텔인데 위치는 나쁘지 않습니다. 구시가지에 있어서 어디로든 이동하기 비교적 편리해요. 블루 모스크와 하기아 소피아까지 도보로 30분 정도 걸립니다. 다만 호텔이 좀 오래되었고 시설이 다소 낙후되었으며, 서비스와 가성비는 그냥 평범합니다."
+  },
+  {
+   "date": "2026-10-10",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Queen Room With Balcony",
+   "text": "環境衞生都很到位。地理位置非常熱鬧，還提供停車場，方便自駕遊。在老城出行都是步行範圍。",
+   "text_en": "The cleanliness and environment were top-notch. The location is very lively and a parking lot is provided, making it convenient for self-driving trips. Everything in the old town is within walking distance.",
+   "hotel_reply": false,
+   "id": "2135859327",
+   "text_ko": "환경과 청결도가 훌륭합니다. 위치가 매우 활기차고 주차도 가능해서 자가용으로 오시는 분들께 편리합니다. 구시가지의 모든 곳을 걸어서 갈 수 있습니다."
+  },
+  {
+   "date": "2026-06-01",
+   "stay_month": "2026-05",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Couple",
+   "room": "Standard Queen Room",
+   "text": "房間不錯，距離大巴扎走路15 分鐘可以到，距離藍色清真寺走路大概10 分鐘可以到，酒店對面有個小商店，價格公道，環境非常的優美，服務周到，還和酒店預約了郵輪晚餐,價格公道，浪漫晚餐，VIP 享受哈哈哈",
+   "text_en": "The room was nice. It's about a 15-minute walk to the Grand Bazaar and roughly 10 minutes to the Blue Mosque. There's a small shop right across from the hotel with fair prices. The environment is beautiful, and the service was excellent. We also booked a cruise dinner through the hotel, which was reasonably priced, very romantic, and felt like a VIP experience, haha!",
+   "hotel_reply": false,
+   "id": "1968620413"
+  },
+  {
+   "date": "2026-07-03",
+   "stay_month": "2026-04",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Standard Room with 2 Single Beds",
+   "text": "This was my first trip to Istanbul. I was overwhelmed by the beauty of the city. I so enjoyed the Holiday Inn. I found the room was very large and the price was great. Breakfast was delicious",
+   "text_en": "This was my first trip to Istanbul. I was overwhelmed by the beauty of the city. I so enjoyed the Holiday Inn. I found the room was very large and the price was great. Breakfast was delicious",
+   "hotel_reply": false,
+   "id": "2006868870"
+  },
+  {
+   "date": "2026-10-06",
+   "stay_month": "2026-10",
+   "rating10": 2,
+   "sub": {
+    "ratingAll": 2,
+    "ratingLocation": 2,
+    "ratingFacility": 2,
+    "ratingService": 2,
+    "ratingRoom": 2
+   },
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Room with 2 Single Beds",
+   "text": "酒店保潔誤收走我價值323美金的個人用品。酒店處理此事態度極差，經過反覆強硬交涉，才同意將物品歸還，但要求我自行承擔國際快遞費用。\n問題根源是酒店員工操作失誤，責任本應由酒店承擔。我並未向酒店提出任何賠償要求，酒店卻試圖讓我為他們的過失買單，一味推卸責任。服務體驗非常糟糕，不建議大家入住。\nTerrible experience at Old Town Hotel, please think carefully before booking.\nHousekeeping took my personal belongings valued at $323 USD. The hotel demonstrated a very poor attitude throughout the whole incident. Only after firm negotiations did they agree to return the item, yet they insisted that I bear the cost of international shipping.\nThis was entirely caused by their staff’s error. I have not filed any claim for compensation, but the hotel refuses to take accountability for its own mistake and wants me to cover the delivery expense. Highly unsatisfactory service.",
+   "text_en": "Housekeeping at the hotel mistakenly took my personal belongings, valued at $323 USD. The hotel handled the situation with an extremely poor attitude. Only after repeated, firm negotiations did they agree to return the items, but they demanded that I cover the international shipping costs myself. The root of the problem was a mistake made by hotel staff, and the responsibility should have been borne by the hotel. I did not ask the hotel for any compensation, yet they tried to make me pay for their oversight, constantly shirking responsibility. The service experience was very bad, and I do not recommend staying here. Terrible experience at Old Town Hotel, please think carefully before booking. Housekeeping took my personal belongings valued at $323 USD. The hotel demonstrated a very poor attitude throughout the whole incident. Only after firm negotiations did they agree to return the item, yet they insisted that I bear the cost of international shipping. This was entirely caused by their staff’s error. I have not filed any claim for compensation, but the hotel refuses to take accountability for its own mistake and wants me to cover the delivery expense. Highly unsatisfactory service.",
+   "hotel_reply": false,
+   "id": "2130004921",
+   "text_ko": "호텔 객실 청소 직원이 실수로 제 개인 소지품(미화 323달러 상당)을 가져갔습니다. 호텔 측의 처리는 매우 미흡했습니다. 거듭된 강압적인 협상 끝에야 겨우 물품을 돌려주기로 했지만, 국제 배송비는 제가 부담해야 한다고 주장했습니다.\n\n문제의 근본 원인은 호텔 직원의 실수였고, 호텔 측이 책임을 져야 했습니다. 저는 보상을 요구하지 않았는데도, 호텔 측은 책임을 회피하며 제게 비용을 전가하려 했습니다. 서비스 경험이 매우 좋지 않았으며, 올드 타운 호텔에 숙박하는 것을 절대 추천하지 않습니다."
+  },
+  {
+   "date": "2026-09-30",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Family",
+   "room": "Queen Suite",
+   "text": "酒店位置離中心不遠，周圍比較安靜，走路到地面軌道站10分鐘，衞生條件尚可，前台兩位輪班男士很禮貌，到達第一天即可登記退房是否需要幫忙預約車服務，價格合理未增收費用。離店主動幫運行李箱到出租車。",
+   "text_en": "The hotel's location is not far from the city center, and the surroundings are relatively quiet. It's about a 10-minute walk to the metro station. The hygiene conditions are acceptable. The two gentlemen at the front desk who worked different shifts were very polite. On the first day of arrival, they asked if I needed help booking a car service for check-out, and the price was reasonable with no extra charges. When I checked out, they proactively helped carry my luggage to the taxi.",
+   "hotel_reply": false,
+   "id": "2121307449",
+   "text_ko": "호텔 위치는 시내 중심에서 멀지 않고 주변이 비교적 조용하며, 지상철역까지 도보로 10분 거리입니다. 위생 상태는 괜찮았고, 프런트 데스크의 두 교대 남성 직원분들은 매우 정중했습니다. 첫날 체크인 시 체크아웃할 때 차량 예약 서비스가 필요한지 물어봐 주셨고, 합리적인 가격에 추가 요금도 없었습니다. 체크아웃할 때는 직접 택시까지 짐을 옮겨주셨습니다."
+  },
+  {
+   "date": "2026-10-08",
+   "stay_month": "2026-09",
+   "rating10": 5.2,
+   "sub": {
+    "ratingAll": 5.2,
+    "ratingLocation": 6,
+    "ratingFacility": 4,
+    "ratingService": 4,
+    "ratingRoom": 7
+   },
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Queen Room",
+   "text": "比較舊的一個酒店，設施啥的都一般般，唯一好的就是位置不錯，距離老城的景點都比較近。保安會問你收小費，可以討價還價一下，甚至不給也行。",
+   "text_en": "It's a fairly dated hotel with just mediocre facilities. The only saving grace is the great location, as it's quite close to the Old Town attractions. The security guards will ask for tips, but you can haggle a bit, or honestly, just not give them anything.",
+   "hotel_reply": false,
+   "id": "2133433881",
+   "text_ko": "다소 낡은 호텔입니다. 시설 등은 전반적으로 그저 그렇고, 유일한 장점은 위치가 좋다는 점입니다. 올드타운 내 명소들과 꽤 가깝습니다. 경비원이 팁을 요구하기도 하는데, 흥정할 수도 있고 아예 안 줘도 상관없습니다."
+  },
+  {
+   "date": "2026-09-17",
+   "stay_month": "2026-09",
+   "rating10": 8.5,
+   "sub": {
+    "ratingAll": 8.5,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 8
+   },
+   "lang": "en",
+   "travel_type": "Business traveler",
+   "room": "Standard Queen Room",
+   "text": "A hotel in a great location with friendly staff, an adequate breakfast and smaller rooms, some of which, unfortunately, only have a window overlooking a narrow shaft with no natural light...",
+   "text_en": "A hotel in a great location with friendly staff, an adequate breakfast and smaller rooms, some of which, unfortunately, only have a window overlooking a narrow shaft with no natural light...",
+   "hotel_reply": false,
+   "id": "2106717536",
+   "text_ko": "위치는 훌륭하고 직원들은 친절하며 조식도 괜찮지만 객실은 다소 작은 편입니다. 아쉽게도 일부 객실은 자연광이 전혀 들어오지 않는 좁은 통로만 보이는 창문만 있습니다."
+  },
+  {
+   "date": "2026-09-25",
+   "stay_month": "2026-09",
+   "rating10": 9.5,
+   "sub": {
+    "ratingAll": 9.5,
+    "ratingLocation": 8,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Business traveler",
+   "room": "Standard Room with 2 Single Beds",
+   "text": "房間雖小但設施齊全，酒店乾淨整齊，holidayinn的標準讓人安心",
+   "text_en": "The room was small but well-equipped, and the hotel was clean and tidy. The Holiday Inn standard always gives peace of mind.",
+   "hotel_reply": false,
+   "id": "2114526773"
+  },
+  {
+   "date": "2026-09-09",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Room with 2 Single Beds",
+   "text": "位置不錯 可以坐T1到老皇宮博物館藍色清真寺這些景點 步行10分鐘左右有個去伊斯坦堡機場的大巴 早上沒有聽到清真寺禱告聲 睡得挺好",
+   "text_en": "Great location! You can take the T1 tram to attractions like the Old Palace Museum and the Blue Mosque. There's also a bus stop about a 10-minute walk away for the Istanbul Airport shuttle. I slept really well as I didn't hear the mosque's morning prayers.",
+   "hotel_reply": false,
+   "id": "2097462555"
+  },
+  {
+   "id": "1847634302",
+   "date": "2026-02-17",
+   "stay_month": "2026-02",
+   "rating10": 7.5,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Standard Queen Room",
+   "text": "Stay was ok but we didn't get the rooms we wanted. We also had a leaking shower hose that got fixed. The room walls were very thin as we had to endure a noisy neighbour who spoke very loudly up till past 10pm.",
+   "text_en": "Stay was ok but we didn't get the rooms we wanted. We also had a leaking shower hose that got fixed. The room walls were very thin as we had to endure a noisy neighbour who spoke very loudly up till past 10pm.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1845208797",
+   "date": "2026-02-14",
+   "stay_month": "2026-02",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Room with 2 Single Beds",
+   "text": "房間在土耳其來説，算挺大的，出行方便，挺好的",
+   "text_en": "The room was quite spacious for Turkey, and the location was convenient for getting around. Overall, pretty good.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2056828697",
+   "date": "2026-08-09",
+   "stay_month": "2026-08",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Room with 2 Single Beds",
+   "text": "房間兩個人住綽綽有餘，窗外是其他民居，住的高點估計能看到海吧",
+   "text_en": "The room was more than spacious enough for two people. The window offered a view of other residential buildings; I imagine you might be able to see the sea from a higher floor.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2047090963",
+   "date": "2026-08-03",
+   "stay_month": "2026-07",
+   "rating10": 9,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Solo traveler",
+   "room": "Standard Room with 2 Single Beds",
+   "text": "房間乾淨整潔，也很舒適。工作人員很友好，樂意幫助解決旅行當中的問題。位置很不錯，方便步行或乘坐公共交通到達任意地點。很棒的體驗！",
+   "text_en": "The room was clean, tidy, and very comfortable. The staff were friendly and always happy to help with any travel-related issues. The location is excellent, making it easy to get anywhere by foot or public transportation. A great experience!",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2062206567",
+   "date": "2026-08-13",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Family",
+   "room": "Standard Room with 2 Single Beds",
+   "text": "老城裡，離各個景點都近，早餐還算豐富，就是房間太小了，感覺給內漢庭的水平，沒辦法，位置好啊，還有就是每天早上5點多阿訇會教你起床，在伊斯坦堡這幾天好像在哪裡也逃不掉",
+   "text_en": "Located in the old city, it's close to all the attractions. The breakfast was quite good, but the room was tiny, felt like a Chinese budget hotel chain (like Hanting) level. Can't complain though, the location is excellent. Also, every morning around 5 am, the call to prayer (Adhan) will wake you up. It seems like there's no escaping it anywhere in Istanbul during my stay.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2118320611",
+   "date": "2026-09-28",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "가족 단위",
+   "room": "스탠다드룸 (싱글베드 2개)",
+   "text": "房間很大，也很乾凈，洗澡水也很熱，無線網絡很穩定，走路到市中心半個小時左右，周圍飯店也很多，吃飯很方便",
+   "text_en": "",
+   "text_ko": "객실은 넓고 깨끗했으며, 샤워기에서는 따뜻한 물이 잘 나왔고, 와이파이도 안정적이었습니다. 시내 중심가까지는 걸어서 30분 정도 걸리고, 주변에 식당이 많아 식사하기에도 편리했습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2056614855",
+   "date": "2026-08-09",
+   "stay_month": "2026-08",
+   "rating10": 9,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "가족 단위",
+   "room": "스탠다드룸 (싱글베드 2개)",
+   "text": "交通位置很不錯，重要景點步行可達，乘坐公共交通工具也很方便，衞生符合假日連鎖水平，但床不大，房間不大。",
+   "text_en": "",
+   "text_ko": "위치는 주요 관광지까지 걸어서 갈 수 있고 대중교통 이용도 편리해서 아주 좋습니다. 청결도는 홀리데이 인 기준에 부합하지만 침대와 방이 다소 작습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2036645849",
+   "date": "2026-07-26",
+   "stay_month": "2026-07",
+   "rating10": 7.5,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "1인 여행자",
+   "room": "스탠다드 퀸룸",
+   "text": "1）位置可以，儘管到各個景點需要步行一段時間，不過藉此可以逛逛伊斯坦堡。2）服務比較熱情。3）房間設施比較簡單，衞生狀況一般吧，地面衞生不是很好，毛巾也發硬。\n\n100分滿分的話，我打70分吧。",
+   "text_en": "",
+   "text_ko": "1) 위치는 좋지만, 여러 관광지까지 걸어가려면 다소 멀다. 하지만 그 시간을 활용해 이스탄불을 둘러볼 수 있다.\n2) 서비스는 꽤 친절하다.\n\n3) 객실 시설은 기본적인 수준이며, 청결도는 평균 정도다. 바닥이 그다지 깨끗하지 않았고, 수건은 뻣뻣했다.\n\n만약 100점 만점이라면 70점을 주겠다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2121352493",
+   "date": "2026-10-01",
+   "stay_month": "2026-09",
+   "rating10": 9,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "가족 단위",
+   "room": "스탠다드 퀸룸",
+   "text": "打掃衞生的小妹太努力了，房間打掃的賊乾淨。就是酒店房間不隔音。上下左右都不隔音。",
+   "text_en": "",
+   "text_ko": "객실 청소 담당 직원이 정말 부지런했어요. 방을 정말 깨끗하게 청소해줬거든요. 유일한 단점은 호텔 방이 방음이 전혀 안 된다는 거였어요. 위, 아래, 양옆 어디에도 방음 시설이 없었어요.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1824898585",
+   "date": "2026-01-24",
+   "stay_month": "2025-10",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "가족 단위",
+   "room": "스탠다드 퀸룸",
+   "text": "Convenient location: near the tram line, then you can go by tram to many sites and to the ferry terminals. \nAlthough centrally located, it is not on a main road, tucked away in a side street, so it is quiet. \nStaff are super friendly and helpful. \nBreakfast is great with lots of fruits and the breakfast room is very bright. You can sit at a window seat to watch the cats in the little park outside the window while having breakfast.",
+   "text_en": "Convenient location: near the tram line, then you can go by tram to many sites and to the ferry terminals. \nAlthough centrally located, it is not on a main road, tucked away in a side street, so it is quiet. \nStaff are super friendly and helpful. \nBreakfast is great with lots of fruits and the breakfast room is very bright. You can sit at a window seat to watch the cats in the little park outside the window while having breakfast.",
+   "text_ko": "위치가 매우 편리합니다. 트램 노선이 가까워 트램을 이용하면 여러 관광지와 페리 터미널로 쉽게 이동할 수 있습니다.\n중심가에 위치해 있지만 대로변이 아닌 한적한 골목에 있어 조용합니다.\n직원들이 매우 친절하고 도움이 많이 됩니다.\n조식은 과일이 풍성하게 제공되어 훌륭하며, 조식당은 매우 밝습니다. 창가 자리에 앉아 창밖 작은 공원의 고양이들을 구경하며 아침 식사를 즐길 수 있습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1661417703",
+   "date": "2025-09-04",
+   "stay_month": "2025-07",
+   "rating10": 8,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "1인 여행자",
+   "room": "스탠다드 퀸룸",
+   "text": "這次入住體驗超讚，位置出行便利，房間安靜舒適，前台熱情漂亮，讓人賓至如歸強推！！還可以吧",
+   "text_en": "",
+   "text_ko": "이번 숙박은 정말 환상적이었습니다. 위치가 편리하고, 객실은 조용하고 편안하며, 프런트 데스크는 친절하고 아름다웠습니다. 마치 집에 있는 것 같은 편안함을 느낄 수 있었습니다. 강력 추천합니다!! 괜찮습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1396552064",
+   "date": "2025-01-18",
+   "stay_month": "2025-01",
+   "rating10": 2,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "가족 단위",
+   "room": "스탠다드룸 (싱글베드 2개)",
+   "text": "Unable to get refund after all\nValid reason but still cannot go for win win situation.At least return 30% bad HR and profit oriented",
+   "text_en": "Unable to get refund after all\nValid reason but still cannot go for win win situation.At least return 30% bad HR and profit oriented",
+   "text_ko": "결국 환불받지 못했습니다.\n타당한 이유였지만, 그래도 양측 모두에게 이익이 되는 방향으로 해결되지 않았습니다. 최소한 30%라도 돌려줘야 하지 않을까요? 인사 관리도 엉망이고 이익만 추구하는 회사입니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1143187737",
+   "date": "2024-06-12",
+   "stay_month": "2024-06",
+   "rating10": 7,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "출장객",
+   "room": "스탠다드 퀸룸",
+   "text": "Internet in the hotel is bad, so, bad for business people. \nThe lobby and restaurant are nice, well furnished and clean, but room looked little shabby and old.It’s livable, but it is defenetly not worth 150euro per night.\n\n+ location is super touristic, even hard to find Uber.",
+   "text_en": "Internet in the hotel is bad, so, bad for business people. \nThe lobby and restaurant are nice, well furnished and clean, but room looked little shabby and old.It’s livable, but it is defenetly not worth 150euro per night.\n\n+ location is super touristic, even hard to find Uber.",
+   "text_ko": "호텔 인터넷 속도가 느려서 비즈니스 여행객에게는 좋지 않습니다.\n로비와 레스토랑은 멋지고 잘 꾸며져 있으며 깨끗하지만, 객실은 다소 낡고 초라해 보입니다. 지낼 수는 있지만 하룻밤에 150유로라는 가격만큼의 가치는 없다고 생각합니다.\n\n+ 위치가 너무 관광지라서 우버를 찾기도 어렵습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1093963671",
+   "date": "2024-04-21",
+   "stay_month": "2024-04",
+   "rating10": 5.5,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "1인 여행자",
+   "room": "스탠다드 퀸룸",
+   "text": "👍🏻decent breakfast\ntaxi stop right next to the hotel\nearly check-in\n\n👎🏻poor service\npoor communications between hotel staffs\nI stayed in two rooms; one facing parklot, the other facing opposite room's window. poor views in general.",
+   "text_en": "👍🏻decent breakfast\ntaxi stop right next to the hotel\nearly check-in\n\n👎🏻poor service\npoor communications between hotel staffs\nI stayed in two rooms; one facing parklot, the other facing opposite room's window. poor views in general.",
+   "text_ko": "👍🏻괜찮은 아침 식사\n호텔 바로 옆 택시 정류장\n조기 체크인\n\n👎🏻불량한 서비스\n호텔 직원들 간의 커뮤니케이션이 좋지 않음\n나는 방 2개에 머물렀다. 하나는 공원을 향하고, 다른 하나는 객실 반대편 창문을 향하고 있습니다. 전반적으로 나쁜 견해.",
+   "hotel_reply": true,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From KRW 78,634",
+  "currency": "KRW",
+  "amount": 78634.0
+ },
+ "review_pages": [
+  {
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-744504/holiday-inn-istanbul-old-city-by-ihg/review.html",
+   "fetched_at": "2026-12-04T08:20:44+00:00",
+   "added": 5
+  },
+  {
+   "url": "https://kr.trip.com/hotels/istanbul-hotel-detail-744504/holiday-inn-istanbul-old-city-by-ihg/review.html",
+   "fetched_at": "2026-12-04T08:20:50+00:00",
+   "added": 9
+  }
+ ]
+}

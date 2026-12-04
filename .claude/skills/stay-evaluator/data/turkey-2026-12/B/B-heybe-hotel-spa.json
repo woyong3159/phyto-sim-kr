@@ -1,0 +1,341 @@
+{
+ "id": "B-heybe-hotel-spa",
+ "segment": "B",
+ "name": "Heybe Hotel & Spa",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Aydınlı - Orta, Uzundere Cad No: 27, Goreme, 50180, Türkiye",
+ "coord": [
+  38.643122,
+  34.826394
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/goreme-hotel-detail-6164070/heybe-hotel-and-spa/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.0,
+   "scale": 10,
+   "count": 97,
+   "categories": {
+    "cleanliness": 8.6,
+    "location": 9.4,
+    "service": 9,
+    "facilities": 8.9
+   },
+   "positive_reviews": 95,
+   "negative_reviews": 2,
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-6164070/heybe-hotel-and-spa/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Standard Room",
+   "bed_text": "1 Double bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Suite",
+   "bed_text": "1 Queen bed",
+   "area": "30m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Stone Twin Room",
+   "bed_text": "2 Single bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Economy Room",
+   "bed_text": "2 Single bed",
+   "area": "18m²",
+   "window": "Has window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 86180.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/goreme-hotel-detail-6164070/heybe-hotel-and-spa/",
+    "note": "From KRW 86,180"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "private_bathroom": true,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Public (not only for guests) is available On-site parking. Reservation not needed.",
+   "type": "free_onsite",
+   "walk_m": 0,
+   "fee_krw_per_night": 0,
+   "reservation": "not_needed"
+  },
+  "key_spot_m": 227,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 5,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-31] housekeeping was very mediocre as there was a lot of dust under the tables, and it seemed like no one had swept or vacuumed in 3 days",
+    "[2026-10-06] the rooms smell musty, are very dirty, and have old furniture",
+    "[2026-06-22] the room was clean, tidy, and odor-free,",
+    "[2026-11-27] the location is great and the rooms are very clean"
+   ]
+  },
+  "clean.odor_mold": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-06] the rooms smell musty, are very dirty, and have old furniture"
+   ]
+  },
+  "noise.road": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-31] well-located and quiet"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-03-17] 객실 침대는 매우 편안했습니다",
+    "[2026-03-06 겨울] 필요한 모든 것이 갖춰져 있었고 침구도 편안해서 아주 잘 잤습니다"
+   ]
+  },
+  "bath.pressure": {
+   "pos": 0,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-05] the water pressure was a bit low",
+    "[2026-09-04] 객실 수압이 약하고"
+   ]
+  },
+  "loc.food": {
+   "pos": 15,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-02] the location is also excellent: everything in town is within easy walking distance",
+    "[2026-11-27] the location is great and the rooms are very clean"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-03-17] 다른 호텔들은 언덕길을 올라가야 하는 곳도 있"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 10,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-06-22] the hotel staff's uniforms are all custom-made and look great, and the staff themselves are all handsome men and beautiful women, haha, you'll see what i mean w",
+    "[2026-02-22 겨울] the staff were incredibly kind and helpful"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 9,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-20] breakfast is very basic with a limited selection",
+    "[2026-11-28] nice rooftop for the breakfast with balloons 🎈",
+    "[2026-11-02] the breakfast is delicious, and the terrace offers stunning views"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 19,
+  "winter_count": 2,
+  "skipped_older": 1,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 6,
+   "ru": 7,
+   "zh": 4,
+   "fr": 1,
+   "de": 1
+  },
+  "read_as": {
+   "en": 15,
+   "ko": 4
+  },
+  "tags_used": [
+   "Great location(17건→5)→loc.food",
+   "Delicious breakfast(16건→5)→amen.breakfast",
+   "Great service(13건→5)→staff.friendliness",
+   "Convenient location(5건→5)→loc.food"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "18.6 miles from Nevsehir Kapadokya Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "14:00–24:00",
+   "Check-out": "Before 11:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [
+   "turkish bath (hammam)",
+   "sauna"
+  ],
+  "pois": [
+   {
+    "name": "Hot Air Balloon Cappadocia",
+    "distance": "1350 ft",
+    "walk_m": "410"
+   },
+   {
+    "name": "Children park",
+    "distance": "350 ft",
+    "walk_m": "110"
+   },
+   {
+    "name": "Kervan carpet &kilim",
+    "distance": "250 ft",
+    "walk_m": "80"
+   },
+   {
+    "name": "Discovery Balloons",
+    "distance": "550 ft",
+    "walk_m": "160"
+   },
+   {
+    "name": "Cappadocia Cultural Antique Collection",
+    "distance": "850 ft",
+    "walk_m": "260"
+   },
+   {
+    "name": "Cappadocia | UNESCO World Heritage Sites",
+    "distance": "900 ft",
+    "walk_m": "270"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Cleanliness and accommodation experience",
+    "positive": true,
+    "based_on": null,
+    "text": "Most guests reported tidy, comfortable rooms with good bedding, and stable sleep quality. Check-in and check-out procedures are fast and convenient, and the hotel allows extended stays for guests who wish to prolong their visit."
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 2,
+    "text": "Some customers suggest hotel rooms have moldy smell, poor cleaning, outdated furniture, unfulfilled promised manager communication, and false recently renovated advertisement.(based on 2 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Public parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: On-site parking",
+     "Reservations: Not required"
+    ]
+   },
+   {
+    "name": "Valet parking",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "balloon_pickup": true,
+   "balloon_pickup_note": "열기구 업체 상품의 호텔 픽업 구역에 괴레메 포함(Civitatis·Headout 상품 안내). 업체마다 다르고, 차가 못 들어가는 골목은 가까운 지점에서 픽업 — 예약 시 숙소 이름으로 확인",
+   "parking": {
+    "source": "Trip.com 시설 정보",
+    "raw": "Public (not only for guests) is available On-site parking. Reservation not needed.",
+    "type": "free_onsite",
+    "walk_m": 0,
+    "fee_krw_per_night": 0,
+    "reservation": "not_needed",
+    "note": "Trip.com '무료 자체 주차' + Hotels.com '호텔 내 무료 셀프 주차' 일치",
+    "winter_access": "easy",
+    "winter_access_note": "2026-03 후기: 평지에 위치(언덕길 없음)"
+   }
+  },
+  "ratings_cross_check": [
+   {
+    "platform": "hotels.com/expedia",
+    "score": 8.8,
+    "scale": 10,
+    "count": 284,
+    "url": "https://hotels.com/ho429693/heybe-hotel-spa-nevsehir-turkey",
+    "note": "검색 결과 요약에 나온 값(2026-12-04, 페이지 직접 열람 아님·미검증)"
+   }
+  ],
+  "pros": [
+   "무료 자체 주차·예약 불필요(Trip.com·Hotels.com 일치), 2026-03 후기 '다른 호텔과 달리 평지에 있어 좋았다' — 겨울 운전에 유리",
+   "괴레메 중심가 약 230m, 식당 접근 좋음(위치 언급 긍정 15·부정 0), 직원 친절 긍정 10·부정 0",
+   "시설 목록에 하맘·사우나(무료 여부 미확인)"
+  ],
+  "cons": [
+   "진짜 동굴 객실이 아닌 석조(Stone) 객실 — 동굴 선호에는 못 미침",
+   "청결 불만 후기 있음(2026-10 '곰팡이 냄새·더러움·낡은 가구', 2026-07 '테이블 밑 먼지')",
+   "수압 약함 2건, 조식 단출(2026-10)"
+  ],
+  "check_before_booking": [
+   "'Stone Twin Room' 또는 'Economy Room'(2 single bed) 날짜 가격·예약 옵션 침대 문구",
+   "12월 난방 방식(바닥 난방·라디에이터)과 온수",
+   "날짜 넣은 실제 가격(참고가 86,180원 × 보정 1.55 ≈ 13.4만 원 추정)"
+  ],
+  "segment_checks": {
+   "열기구 픽업": "괴레메 시내 — 열기구 업체 픽업 구역(업체별 확인)",
+   "동굴 여부": "석조 호텔(객실 이름 Stone) — 동굴 아님",
+   "주차·언덕": "자체 무료 주차, 평지(2026-03 후기)"
+  },
+  "mentions": {
+   "loc.hills": {
+    "pos": 1,
+    "neg": 0,
+    "method": "manual",
+    "quotes": [
+     "[2026-03-17] 다른 호텔들은 언덕길을 올라가야 하는 곳도 있는데, 저희 호텔은 평지에 있어서 좋았습니다"
+    ],
+    "note": "자동 집계가 '다른 호텔은 언덕'을 부정으로 잘못 셈 → 긍정 1로 수정"
+   }
+  }
+ }
+}

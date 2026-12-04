@@ -1,0 +1,276 @@
+{
+ "id": "C-novotel-kayseri",
+ "segment": "C",
+ "name": "Novotel Kayseri",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Yenipervane Mah, Kocasinan Blv. 161-1, Kocasinan, Kayseri, Kayseri Province, 38110, Türkiye",
+ "coord": [
+  38.735139,
+  35.495457
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/kayseri-hotel-detail-2215549/novotel-kayseri/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 8.7,
+   "scale": 10,
+   "count": 71,
+   "categories": {
+    "cleanliness": 9.1,
+    "location": 8.6,
+    "service": 8.3,
+    "facilities": 8.6
+   },
+   "positive_reviews": 67,
+   "negative_reviews": 4,
+   "url": "https://www.trip.com/hotels/kayseri-hotel-detail-2215549/novotel-kayseri/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Executive Queen Room",
+   "bed_text": "1 Double bed",
+   "area": "24m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior Room with 2 Single Beds",
+   "bed_text": "2 Single bed",
+   "area": "24m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior Queen Room with Sofa",
+   "bed_text": "1 Queen bed",
+   "area": "24m²",
+   "window": null
+  },
+  {
+   "name": "Superior Queen Suite with Sofa",
+   "bed_text": "1 Double bed",
+   "area": "50m²",
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 76.0,
+    "currency": "USD",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/kayseri-hotel-detail-2215549/novotel-kayseri/",
+    "note": "From US$76"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "private_bathroom": true,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Private (exclusively for guests) is available On-site parking. Reservation not needed.",
+   "type": "free_onsite",
+   "walk_m": 0,
+   "fee_krw_per_night": 0,
+   "reservation": "not_needed"
+  },
+  "key_spot_m": 22735,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 11,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-12] clean and comfortable rooms",
+    "[2026-11-12] lovely large clean room with bathroom cosmetics included"
+   ]
+  },
+  "clean.bathroom": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-12] lovely large clean room with bathroom cosmetics included"
+   ]
+  },
+  "noise.road": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-06-02] , the street-facing rooms are really noisy"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-12] the bed was large and very comfortable"
+   ]
+  },
+  "loc.food": {
+   "pos": 7,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-06] the location is super convenient",
+    "[2026-07-28] the service and location are great"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-28] the service and location are great",
+    "[2026-01-25 겨울] the rooms are clean, and the staff are friendly and helpful"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 7,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-12] we had a good breakfast with plenty of choice",
+    "[2026-05-10] there is parking available, and an excellent breakfast for an extra charge"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 13,
+  "winter_count": 3,
+  "skipped_older": 9,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 4,
+   "zh": 5,
+   "tr": 2,
+   "ru": 1,
+   "vi": 1
+  },
+  "read_as": {
+   "en": 13
+  },
+  "tags_used": [
+   "Clean and tidy(23건→5)→clean.room",
+   "Delicious breakfast(10건→5)→amen.breakfast",
+   "Convenient location(10건→5)→loc.food"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "4.3 km from Kayseri Erkilet Airport, approx. 9 mins by car",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "Before 12:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "LiNDA ETKİNLİK VE DAVET SALONU",
+    "distance": "710m",
+    "walk_m": "710"
+   },
+   {
+    "name": "Mevlana Parkı",
+    "distance": "770m",
+    "walk_m": "770"
+   },
+   {
+    "name": "KÖY HİZMETLERİ HALİ SAHA",
+    "distance": "850m",
+    "walk_m": "850"
+   },
+   {
+    "name": "Kocasinan Müftülüğü Müftülük Sitesi Camii",
+    "distance": "920m",
+    "walk_m": "920"
+   },
+   {
+    "name": "Kinder garden",
+    "distance": "1.9 km",
+    "walk_m": "1910"
+   },
+   {
+    "name": "Yakut Semt Kütüphanesi",
+    "distance": "340m",
+    "walk_m": "344"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Cleanliness",
+    "positive": true,
+    "based_on": 22,
+    "text": "Guests consistently praised the hotel's cleanliness, highlighting the spotless rooms and well-maintained facilities. Despite some rooms being a bit dated, the overall standard of cleanliness met or exceeded expectations.(based on 22 reviews)"
+   },
+   {
+    "title": "Customer Service",
+    "positive": true,
+    "based_on": 12,
+    "text": "The staff received mixed reviews, with many guests appreciating their friendliness and helpfulness, particularly at the front desk. However, communication issues were mentioned by some, especially regarding language proficiency.(based on 12 reviews)"
+   },
+   {
+    "title": "Parking",
+    "positive": true,
+    "based_on": null,
+    "text": "Private free parking is available, and while some noted it was shared with another hotel, it generally met guests' needs without any major issues reported."
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 4,
+    "text": "Some customers suggest improving air conditioning functionality during hot weather, enhancing internet connectivity, and reconsidering the hotel's location in relation to nearby services.(based on 4 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Private parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Private (exclusively for guests)",
+     "Location: On-site parking",
+     "Reservations: Not required"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 15,
+   "airport_mode": "렌터카, 시내→카이세리 공항 EST(공항이 시내 북쪽 약 5~10km)",
+   "snow_access": "moderate",
+   "snow_access_note": "숙소 자체는 시내 평지. 대신 스키장까지 산악도로 약 30~40분(문화관광부: 시내→스키장 30분)을 12/30·12/31 두 번 올라가야 함. 도로는 혹한기에도 개방 유지(Hürriyet), 폭설 직후 체인 가능"
+  },
+  "character": [
+   "카이세리 시내(스키장까지 차로 30~40분)"
+  ],
+  "area": "Kayseri 시내"
+ }
+}

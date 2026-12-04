@@ -1,0 +1,936 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/istanbul-hotel-detail-115059721/taksim-bosphorus-hotel/",
+ "fetched_at": "2026-12-04T08:09:48+00:00",
+ "hotel_id": "115059721",
+ "name": "Taksim Bosphorus Hotel",
+ "star": 3,
+ "address": "Kocatepe, Abdülhak Hamit Cd. No: 26, Beyoglu, Istanbul, 34437, Türkiye",
+ "zone": "Taksim",
+ "lat": 41.03912,
+ "lng": 28.983659,
+ "traffic": "1,500 ft from metro station (Taksim), approx. 7 mins on foot",
+ "pois": [
+  {
+   "name": "Istiklal Avenue",
+   "distance": "3500 ft",
+   "walk_m": "1070"
+  },
+  {
+   "name": "Taksim Mosque",
+   "distance": "750 ft",
+   "walk_m": "230"
+  },
+  {
+   "name": "Historic Areas of Istanbul",
+   "distance": "1.3 miles",
+   "walk_m": "2090"
+  },
+  {
+   "name": "Hatay Medeniyetler Sofrasi Taksim",
+   "distance": "1650 ft",
+   "walk_m": "500"
+  },
+  {
+   "name": "Taksim Gezi Park",
+   "distance": "1400 ft",
+   "walk_m": "430"
+  },
+  {
+   "name": "Bosphorus",
+   "distance": "2.2 miles",
+   "walk_m": "3580"
+  },
+  {
+   "name": "Galata Tower",
+   "distance": "1.4 miles",
+   "walk_m": "2220"
+  },
+  {
+   "name": "Aga Hamami",
+   "distance": "3100 ft",
+   "walk_m": "940"
+  },
+  {
+   "name": "Dolmabahce Palace",
+   "distance": "1.3 miles",
+   "walk_m": "2060"
+  },
+  {
+   "name": "Istanbul Congress Center",
+   "distance": "4800 ft",
+   "walk_m": "1470"
+  }
+ ],
+ "rating": {
+  "score": 9.0,
+  "count": 44,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 9,
+   "location": 9.1,
+   "service": 9,
+   "facilities": 8.7
+  },
+  "positive_reviews": 42,
+  "negative_reviews": 2,
+  "level": "Great"
+ },
+ "tags": [
+  {
+   "name": "Great location",
+   "count": 11,
+   "positive": true
+  },
+  {
+   "name": "Clean and tidy",
+   "count": 9,
+   "positive": true
+  }
+ ],
+ "negative_tags": [],
+ "ai_summary": [
+  {
+   "title": "Location",
+   "positive": true,
+   "based_on": null,
+   "text": "Close to Taksim Square and shopping areas with convenient transportation links; many reviews mention being near Taksim Square and having easy access to eateries, cafes, etc."
+  },
+  {
+   "title": "Service",
+   "positive": true,
+   "based_on": null,
+   "text": "Staff are very nice, helpful and friendly; multiple comments praise the hospitality and assistance from the staff"
+  },
+  {
+   "title": "Cleanliness",
+   "positive": true,
+   "based_on": null,
+   "text": "Rooms are clean, some recently renovated, with good housekeeping work; reviews highlight the cleanliness of the hotel and rooms"
+  },
+  {
+   "title": "Guest Suggestion",
+   "positive": false,
+   "based_on": 2,
+   "text": "Some customers suggest breakfast quality issues (stale eggs, unappetizing veggies/fruit) and room pest/hygiene concerns(based on 2 reviews)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "After 14:00",
+  "Check-out": "11:30–12:00",
+  "note2": "Front desk hours: 24/7",
+  "note3": "The host or staff will greet you upon arrival"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "Free",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Parking": [
+   {
+    "name": "Parking",
+    "label": "",
+    "icon": "defect",
+    "info": []
+   }
+  ],
+  "Transportation": [
+   {
+    "name": "Taxi booking service",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Restaurant": [
+   {
+    "name": "Restaurant",
+    "label": "",
+    "icon": "defect",
+    "info": [
+     "None: No additional info available"
+    ]
+   }
+  ],
+  "Business services": [
+   {
+    "name": "Coworking spaces",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Postal service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fax/copying service",
+    "label": "Free",
+    "icon": "printer",
+    "info": []
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Lockers available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Concierge service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Express check-in and check-out",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Safe at front desk",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Bellhop",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Luggage storage",
+    "label": "Free",
+    "icon": "baggage",
+    "info": []
+   },
+   {
+    "name": "Wake-up call",
+    "label": "",
+    "icon": "wakeUp",
+    "info": []
+   },
+   {
+    "name": "Translation tools available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Tour and ticket booking service",
+    "label": "",
+    "icon": "polyglot",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Turkish",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Russian",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Arabic",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Food & drink": [
+   {
+    "name": "Alcohol-free property",
+    "label": "",
+    "icon": "alcoholForbidden",
+    "info": []
+   },
+   {
+    "name": "Convenience store/kiosk",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Cafe",
+    "label": "",
+    "icon": "coffee",
+    "info": []
+   },
+   {
+    "name": "Lobby bar",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "Water purifier",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Elevator",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ventilation system",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "No smoking in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Outdoor furniture",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoking area",
+    "label": "",
+    "icon": "smoking",
+    "info": []
+   },
+   {
+    "name": "ATM",
+    "label": "",
+    "icon": "atm",
+    "info": []
+   },
+   {
+    "name": "PA and sound system",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Executive floor",
+    "label": "",
+    "icon": "floor",
+    "info": []
+   },
+   {
+    "name": "Non-smoking floor",
+    "label": "",
+    "icon": "noSmoking",
+    "info": []
+   }
+  ],
+  "Health & wellness": [
+   {
+    "name": "Bathing facilities",
+    "label": "Free",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Activities": [
+   {
+    "name": "Eco tours",
+    "label": "Off-site",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Tea room",
+    "label": "",
+    "icon": "tea",
+    "info": []
+   }
+  ],
+  "Cleaning services": [
+   {
+    "name": "Clothes dryer",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Clothes steamer",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry detergent",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Dry cleaning",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ironing service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (off-site)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (on-site)",
+    "label": "",
+    "icon": "access",
+    "info": []
+   }
+  ],
+  "Facilities for children": [
+   {
+    "name": "Children's toothbrushes",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Accessibility": [
+   {
+    "name": "Handrails in hallways",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Handrails on stairs",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Visual alarm devices in hallways",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Accessible rooms available",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Safety & security": [
+   {
+    "name": "First aid kit",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Keycard entry system",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire extinguisher",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Security personnel",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Intruder alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoke detector",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "CCTV in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Carbon monoxide alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Luggage storage",
+  "Tea room",
+  "Cafe",
+  "Taxi booking service",
+  "Wake-up call",
+  "Wi-Fi in public areas"
+ ],
+ "rooms": [
+  {
+   "name": "Standard Double & Twin Room with Balcony",
+   "bed": null,
+   "bed_detail": null,
+   "max_person": 2,
+   "area": "23m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping",
+    "Cleaning tools"
+   ]
+  },
+  {
+   "name": "Superior Double or Twin Room with Balcony",
+   "bed": "2 Single bed or 1 Queen bed",
+   "bed_detail": [
+    "2 Single bed or 1 Queen bed"
+   ],
+   "max_person": 2,
+   "area": "21m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping"
+   ]
+  },
+  {
+   "name": "Standard Double Room",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed(1m wide)"
+   ],
+   "max_person": 1,
+   "area": "16m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping"
+   ]
+  },
+  {
+   "name": "Romanantic Suite",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed"
+   ],
+   "max_person": 2,
+   "area": "46m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping"
+   ]
+  },
+  {
+   "name": "Deluxe Suite",
+   "bed": "1 Queen bed and 1 Sofa bed",
+   "bed_detail": [
+    "1 Queen bed and 1 Sofa bed"
+   ],
+   "max_person": 3,
+   "area": "54m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping"
+   ]
+  },
+  {
+   "name": "Deluxe Quadruple Room, Hot Tub, City View",
+   "bed": "1 Double bed and 2 Single bed",
+   "bed_detail": [
+    "1 Double bed and 2 Single bed"
+   ],
+   "max_person": 4,
+   "area": "45m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping",
+    "Cleaning tools"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2026-11-11",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Standard Double Room",
+   "text": "The hotel is located very close to Taksim Square, just only 1 min walk!!! very convenient to explore around.\n5-8 mins walk to the airport bus station. surrounded by the restaurants and shopping places. There is a minimart next to the hotel.\nThe hotel has an elevator. safe if you are a solo traveller. recommended this hotel and it's worth the money.\nThe room looks the same as the pictures.\nThe room is very clean and quiet, and the pillow is very good quality.",
+   "text_en": "The hotel is located very close to Taksim Square, just only 1 min walk!!! very convenient to explore around.\n5-8 mins walk to the airport bus station. surrounded by the restaurants and shopping places. There is a minimart next to the hotel.\nThe hotel has an elevator. safe if you are a solo traveller. recommended this hotel and it's worth the money.\nThe room looks the same as the pictures.\nThe room is very clean and quiet, and the pillow is very good quality.",
+   "hotel_reply": true,
+   "id": "2170684160"
+  },
+  {
+   "date": "2026-11-11",
+   "stay_month": "2026-11",
+   "rating10": 9.5,
+   "sub": {
+    "ratingAll": 9.5,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Family",
+   "room": "Deluxe Suite",
+   "text": "Обслуживание хорошее. Завтраки нормальные, всегда было что поесть. Номер для трех человек в самый раз. Из минусов: шумоизоляция очень плохая. Номер выходил на дорогу, все было слышно, чьо происходит на улице.",
+   "text_en": "Good service. Breakfasts were okay, there was always something to eat. The room for three people was just right. The downside: very poor soundproofing. The room faced the road, so everything happening outside could be heard.",
+   "hotel_reply": true,
+   "id": "2169766176"
+  },
+  {
+   "date": "2026-11-07",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Superior Double or Twin Room with Balcony",
+   "text": "It was a great location and great room as well as the cleanliness what really great one",
+   "text_en": "It was a great location and great room as well as the cleanliness what really great one",
+   "hotel_reply": true,
+   "id": "2165800430"
+  },
+  {
+   "date": "2026-11-10",
+   "stay_month": "2026-11",
+   "rating10": 9.5,
+   "sub": {
+    "ratingAll": 9.5,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 8,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Family",
+   "room": "Standard Double Room",
+   "text": "Неожиданно хороший отель, думала фото не соответствую, однако была приятно удивлена, что все как на фото!\nОчень удобное расположение отеля, метро, фуникулер, автобусы, добраться в любую точку Стамбула нет проблем 👍🏻\nБронировали без завтраков, но два раза за доп плату позавтракали, стандартные турецкие завтраки, дешевле чем на стороне завтракать)",
+   "text_en": "An unexpectedly great hotel! I thought the photos might be misleading, but I was pleasantly surprised to find that everything looks just like the pictures! \n\nThe hotel has a very convenient location—with the metro, funicular, and buses all nearby, getting to anywhere in Istanbul is a breeze 👍🏻\n\nWe booked without breakfast, but ended up paying extra to have breakfast there twice. They serve standard Turkish breakfasts, and it's cheaper than eating outside :)",
+   "hotel_reply": true,
+   "id": "2169063290"
+  },
+  {
+   "date": "2026-09-29",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "de",
+   "travel_type": "Couple",
+   "room": "Standard Double & Twin Room with Balcony",
+   "text": "Väldigt smidigt incheckning och hotellet är väldigt nära till butiker och restauranger \nMittemot hotellet finns butik som har öppet 24/7\nBussar till Istanbul AirPort och Sabiha är runt hörnet promenad ca 500m\n\nRekommenderar starkt",
+   "text_en": "Very smooth check-in and the hotel is very close to shops and restaurants.\nRight opposite the hotel, there's a 24/7 store.\nBuses to Istanbul Airport and Sabiha are around the corner, about a 500m walk.\n\nHighly recommend.",
+   "hotel_reply": true,
+   "id": "2119017201",
+   "text_ko": "체크인이 매우 원활했고, 호텔은 상점과 레스토랑이 아주 가까워요.\n호텔 맞은편에는 24시간 영업하는 상점이 있습니다.\n이스탄불 공항과 사비하 공항행 버스 정류장은 모퉁이를 돌아 약 500m 거리에 있습니다.\n\n강력 추천합니다."
+  },
+  {
+   "date": "2026-08-29",
+   "stay_month": "2026-08",
+   "rating10": 9,
+   "sub": {
+    "ratingAll": 9,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 10,
+    "ratingRoom": 8
+   },
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Standard Double Room",
+   "text": "The location is amazing, and overall, the hotel is very good. However, the towels and bed linen really need to be replaced, as they are quite old, stained, and yellowed. The cleanliness of the toilet also needs more attention, particularly under the rim of the toilet bowl, which was not properly cleaned. \nThe communication is excellent and the staff is very nice and helping.  I would definitely recommend this hotel.",
+   "text_en": "The location is amazing, and overall, the hotel is very good. However, the towels and bed linen really need to be replaced, as they are quite old, stained, and yellowed. The cleanliness of the toilet also needs more attention, particularly under the rim of the toilet bowl, which was not properly cleaned. \nThe communication is excellent and the staff is very nice and helping.  I would definitely recommend this hotel.",
+   "hotel_reply": true,
+   "id": "2083658082",
+   "text_ko": "위치는 정말 훌륭하고 호텔 전체적으로도 매우 좋았습니다. 하지만 수건과 침대 시트는 너무 낡고 얼룩지고 누렇게 변색되어 교체가 시급해 보였습니다. 화장실 청결 상태도 개선이 필요해 보였는데, 특히 변기 테두리 아래쪽이 제대로 청소되지 않은 것 같았습니다.\n직원들과의 소통은 원활했고, 매우 친절하고 도움을 주려고 노력하는 모습에 만족했습니다. 이 호텔을 적극 추천합니다."
+  },
+  {
+   "date": "2026-11-08",
+   "stay_month": "2026-10",
+   "rating10": 6,
+   "sub": {
+    "ratingAll": 6,
+    "ratingLocation": 8,
+    "ratingFacility": 4,
+    "ratingService": 6,
+    "ratingRoom": 6
+   },
+   "lang": "de",
+   "travel_type": "Solo traveler",
+   "room": "Superior Double or Twin Room with Balcony",
+   "text": "personal sehr nett, Hotel allgemein für das Geld nicht wert.",
+   "text_en": "Very friendly staff, but overall the hotel is not worth the money.",
+   "hotel_reply": true,
+   "id": "2166974542",
+   "text_ko": "직원들은 매우 친절했지만, 전체적으로 가격 대비 가치는 별로였습니다."
+  },
+  {
+   "date": "2026-07-10",
+   "stay_month": "2026-06",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Couple",
+   "room": "Superior Double or Twin Room",
+   "text": "酒店乾淨衛生，能步行多獨立大街，而且交通10分便利。 附近有很多餐廳選擇，推介",
+   "text_en": "The hotel is clean and hygienic, within walking distance to Istiklal Street, and transportation is very convenient. There are many restaurant options nearby, highly recommended.",
+   "hotel_reply": true,
+   "id": "2015039111",
+   "text_ko": "호텔은 깨끗하고 위생적이며, 이스티투토 마르디 그라(Istituto Mardi Gras)까지 걸어갈 수 있는 거리에 있고 교통이 매우 편리합니다. 근처에 레스토랑도 많으니 적극 추천합니다."
+  },
+  {
+   "date": "2026-09-28",
+   "stay_month": "2026-09",
+   "rating10": 9.5,
+   "sub": {
+    "ratingAll": 9.5,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ar",
+   "travel_type": "Solo traveler",
+   "room": "Superior Double or Twin Room with Balcony",
+   "text": "تحسين ال wifi \nخفظ ازعاج العاملين في الممرات",
+   "text_en": "Improve the Wi-Fi.\nReduce noise from staff in the hallways.",
+   "hotel_reply": true,
+   "id": "2118047872",
+   "text_ko": "와이파이 속도가 향상되었습니다. 복도에서 직원들이 내는 소음이 줄었습니다."
+  },
+  {
+   "date": "2026-04-23",
+   "stay_month": "2026-04",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "Superior Double or Twin Room",
+   "text": "Hotel inside  looks clean and very accurate, obviously recently renovated. Staff maintains cleanliness, housekeeping does very good work. Room was cleaned every day, towels were fresh, even room was mopped so there was no dust. Water, tea/coffee set were replenished. We really liked the hospitality! Location is just perfect too. What you see on photos is exactly what’s you get in reality in April 2026.",
+   "text_en": "Hotel inside  looks clean and very accurate, obviously recently renovated. Staff maintains cleanliness, housekeeping does very good work. Room was cleaned every day, towels were fresh, even room was mopped so there was no dust. Water, tea/coffee set were replenished. We really liked the hospitality! Location is just perfect too. What you see on photos is exactly what’s you get in reality in April 2026.",
+   "hotel_reply": true,
+   "id": "1921443608",
+   "text_ko": "호텔 내부는 깨끗하고 매우 깔끔했으며, 최근에 리모델링한 것이 분명해 보였습니다. 직원들은 청결 유지에 신경을 많이 썼고, 객실 청소도 아주 꼼꼼하게 했습니다. 매일 객실 청소가 되었고, 수건도 새것으로 교체해 주었으며, 먼지 하나 없이 바닥까지 깨끗하게 닦아주었습니다. 생수와 차/커피 세트도 계속 채워주었습니다. 정말 친절한 서비스에 감동했습니다! 위치도 완벽했습니다. 2026년 4월 당시 사진에서 본 모습 그대로였습니다."
+  },
+  {
+   "id": "2128318665",
+   "date": "2026-10-06",
+   "stay_month": "2026-10",
+   "rating10": 9.5,
+   "sub": {},
+   "lang": "ar",
+   "travel_type": "Solo traveler",
+   "room": "Standard Double Room",
+   "text": "جميل موقع ممتاز وقريب من الميدان",
+   "text_en": "Beautiful. Excellent location, close to the square.",
+   "text_ko": "아름다운 위치에 자리 잡고 있으며, 광장과도 가깝습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2102129772",
+   "date": "2026-09-13",
+   "stay_month": "2026-09",
+   "rating10": 8.5,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Business traveler",
+   "room": "Standard Double Room",
+   "text": "The only thing is that breakfast should be early",
+   "text_en": "The only thing is that breakfast should be early",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2165890520",
+   "date": "2026-11-07",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Business traveler",
+   "room": "Romanantic Suite",
+   "text": "Brilliant stay",
+   "text_en": "Brilliant stay",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2134875421",
+   "date": "2026-10-10",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ru",
+   "travel_type": "Couple",
+   "room": "Standard Double & Twin Room with Balcony",
+   "text": "Тихий и чистый отель! Очень удобное расположение! Рядом все достопримечательности и транспортные развязки! Стандартный номер с балконом, балкон во двор, что очень порадовало, не слышно улицы. Удобные матрац и подушки, вода, чай в номере, меняли каждый день! По сравнению с другими отелями, номер просторный для Стамбула! Рекомендуем!",
+   "text_en": "Quiet and clean hotel! Very convenient location! Close to all the sights and transportation hubs! Standard room with a balcony facing the courtyard, which was great because you couldn't hear the street. Comfortable mattress and pillows, water and tea in the room, changed daily! Compared to other hotels, the room is spacious for Istanbul! Highly recommended!",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2161025511",
+   "date": "2026-11-02",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Business traveler",
+   "room": "Superior Double or Twin Room with Balcony",
+   "text": "房間比較新，環境很安靜",
+   "text_en": "The room is relatively new and the environment is very quiet.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1977876545",
+   "date": "2026-06-09",
+   "stay_month": "2026-06",
+   "rating10": 6,
+   "sub": {},
+   "lang": "ru",
+   "travel_type": "커플",
+   "room": "",
+   "text": "Отель чистый, расположен рядом с площадью Таксим. Вокруг конечно шумно) но отель не плохой. Завтраки не брали.",
+   "text_en": "",
+   "text_ko": "호텔은 깨끗하고 탁심 광장 근처에 있습니다. 조금 시끄럽긴 하지만 나쁜 호텔은 아닙니다. 조식은 포함되어 있지 않았습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1650774339",
+   "date": "2025-08-26",
+   "stay_month": "2025-07",
+   "rating10": 10,
+   "sub": {},
+   "lang": "nl",
+   "travel_type": "가족 단위",
+   "room": "",
+   "text": "Erg hygenisch.\n2 minuten lopen naar taksim. Deze hotel zou ik zeker volgende keer weer komen",
+   "text_en": "",
+   "text_ko": "매우 위생적입니다.\n탁심까지 걸어서 2분 거리입니다. 다음에 꼭 다시 이 호텔에 묵을 거예요.",
+   "hotel_reply": true,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From KRW 66,918",
+  "currency": "KRW",
+  "amount": 66918.0
+ },
+ "review_pages": [
+  {
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-115059721/taksim-bosphorus-hotel/review.html",
+   "fetched_at": "2026-12-04T08:21:37+00:00",
+   "added": 5
+  },
+  {
+   "url": "https://kr.trip.com/hotels/istanbul-hotel-detail-115059721/taksim-bosphorus-hotel/review.html",
+   "fetched_at": "2026-12-04T08:21:41+00:00",
+   "added": 2
+  }
+ ]
+}

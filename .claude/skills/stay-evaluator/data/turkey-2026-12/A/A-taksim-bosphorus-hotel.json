@@ -1,0 +1,281 @@
+{
+ "id": "A-taksim-bosphorus-hotel",
+ "segment": "A",
+ "name": "Taksim Bosphorus Hotel",
+ "area": "Taksim",
+ "type": "hotel",
+ "character": [
+  "Taksim"
+ ],
+ "address": "Kocatepe, Abdülhak Hamit Cd. No: 26, Beyoglu, Istanbul, 34437, Türkiye",
+ "coord": [
+  41.03912,
+  28.983659
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-115059721/taksim-bosphorus-hotel/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.0,
+   "scale": 10,
+   "count": 44,
+   "categories": {
+    "cleanliness": 9,
+    "location": 9.1,
+    "service": 9,
+    "facilities": 8.7
+   },
+   "positive_reviews": 42,
+   "negative_reviews": 2,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-115059721/taksim-bosphorus-hotel/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Standard Double & Twin Room with Balcony",
+   "bed_text": null,
+   "area": "23m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior Double or Twin Room with Balcony",
+   "bed_text": "2 Single bed or 1 Queen bed",
+   "area": "21m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Double Room",
+   "bed_text": "1 Queen bed",
+   "area": "16m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Romanantic Suite",
+   "bed_text": "1 Queen bed",
+   "area": "46m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Suite",
+   "bed_text": "1 Queen bed and 1 Sofa bed",
+   "area": "54m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Quadruple Room, Hot Tub, City View",
+   "bed_text": "1 Double bed and 2 Single bed",
+   "area": "45m²",
+   "window": "Has window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 66918.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-115059721/taksim-bosphorus-hotel/",
+    "note": "From KRW 66,918"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "transit_walk_min": 7,
+  "parking": {
+   "type": null,
+   "note": "Trip.com 시설 목록에 '주차' 미제공 표시(아이콘 defect) — 주변 공영주차 직접 확인 필요"
+  }
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 10,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-11] the room is very clean and quiet, and the pillow is very good quality",
+    "[2026-07-10] the hotel is clean and hygienic, within walking distance to istiklal street, and transportation is very convenient"
+   ]
+  },
+  "clean.bedding": {
+   "pos": 1,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-29] , the towels and bed linen really need to be replaced, as they are quite old, stained, and yellowed",
+    "[2026-04-23] room was cleaned every day, towels were fresh, even room was mopped so there was no dust"
+   ]
+  },
+  "noise.road": {
+   "pos": 3,
+   "neg": 3,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-11] the downside: very poor soundproofing",
+    "[2026-09-28] reduce noise from staff in the hallways",
+    "[2026-06-09] 조금 시끄럽긴",
+    "[2026-11-11] the room is very clean and quiet, and the pillow is very good quality",
+    "[2026-10-10] quiet and clean hotel"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-10] comfortable mattress and pillows, water and tea in the room, changed daily"
+   ]
+  },
+  "sleep.pillow_duvet": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-11] the room is very clean and quiet, and the pillow is very good quality",
+    "[2026-10-10] comfortable mattress and pillows, water and tea in the room, changed daily"
+   ]
+  },
+  "loc.food": {
+   "pos": 12,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-07] it was a great location and great room as well as the cleanliness what really great one",
+    "[2026-11-10] the hotel has a very convenient location—with the metro, funicular, and buses all nearby, getting to anywhere in istanbul is a breeze 👍🏻"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-29] the communication is excellent and the staff is very nice and helping",
+    "[2026-11-08] very friendly staff,"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 16,
+  "winter_count": 0,
+  "skipped_older": 1,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 6,
+   "ru": 4,
+   "de": 2,
+   "zh": 2,
+   "ar": 2
+  },
+  "read_as": {
+   "en": 15,
+   "ko": 1
+  },
+  "tags_used": [
+   "Great location(11건→5)→loc.food",
+   "Clean and tidy(9건→5)→clean.room"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "1,500 ft from metro station (Taksim), approx. 7 mins on foot",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "11:30–12:00",
+   "note2": "Front desk hours: 24/7",
+   "note3": "The host or staff will greet you upon arrival"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Istiklal Avenue",
+    "distance": "3500 ft",
+    "walk_m": "1070"
+   },
+   {
+    "name": "Taksim Mosque",
+    "distance": "750 ft",
+    "walk_m": "230"
+   },
+   {
+    "name": "Historic Areas of Istanbul",
+    "distance": "1.3 miles",
+    "walk_m": "2090"
+   },
+   {
+    "name": "Hatay Medeniyetler Sofrasi Taksim",
+    "distance": "1650 ft",
+    "walk_m": "500"
+   },
+   {
+    "name": "Taksim Gezi Park",
+    "distance": "1400 ft",
+    "walk_m": "430"
+   },
+   {
+    "name": "Bosphorus",
+    "distance": "2.2 miles",
+    "walk_m": "3580"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Location",
+    "positive": true,
+    "based_on": null,
+    "text": "Close to Taksim Square and shopping areas with convenient transportation links; many reviews mention being near Taksim Square and having easy access to eateries, cafes, etc."
+   },
+   {
+    "title": "Service",
+    "positive": true,
+    "based_on": null,
+    "text": "Staff are very nice, helpful and friendly; multiple comments praise the hospitality and assistance from the staff"
+   },
+   {
+    "title": "Cleanliness",
+    "positive": true,
+    "based_on": null,
+    "text": "Rooms are clean, some recently renovated, with good housekeeping work; reviews highlight the cleanliness of the hotel and rooms"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 2,
+    "text": "Some customers suggest breakfast quality issues (stale eggs, unappetizing veggies/fruit) and room pest/hygiene concerns(based on 2 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Parking",
+    "label": "",
+    "icon": "defect",
+    "info": []
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 62,
+   "airport_mode": "도보 7분 + 지하철 M2→M11(환승 포함) 약 55분 EST",
+   "airport_source": "EST(공개 자료 합산): M2 탁심→가이레테페 3정거장 약 8분 + M2↔M11 환승 12~15분(FlyerTalk 이용기) + M11 가이레테페→이스탄불공항 약 30분(위키백과 M11·ftnnews) + 대기. Havaist 버스는 약 90분(wego·istanbul.com 안내)"
+  }
+ }
+}

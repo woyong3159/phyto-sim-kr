@@ -1,0 +1,423 @@
+{
+ "id": "A-akka-hotels-lush",
+ "segment": "A",
+ "name": "Akka Hotels Lush",
+ "area": "Taksim",
+ "type": "hotel",
+ "character": [
+  "Taksim"
+ ],
+ "address": "Sıraselviler Caddesi, Tak-ı Zafer Cd. No: 10, Beyoglu, Istanbul, 34433, Türkiye",
+ "coord": [
+  41.03469,
+  28.984526
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-11133676/akka-hotels-lush/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.0,
+   "scale": 10,
+   "count": 167,
+   "categories": {
+    "cleanliness": 8.9,
+    "location": 9.4,
+    "service": 8.8,
+    "facilities": 8.7
+   },
+   "positive_reviews": 156,
+   "negative_reviews": 11,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-11133676/akka-hotels-lush/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Connected Family Suite",
+   "bed_text": "Bedroom 1:1 Queen bed ● Bedroom 2:1 Sofa bed",
+   "area": "46m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Triple Twin",
+   "bed_text": "2 Single bed and 1 Sofa bed",
+   "area": "25-30m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior Twin",
+   "bed_text": "2 Single bed",
+   "area": "18-23m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Room French",
+   "bed_text": "1 Queen bed",
+   "area": "25m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Room No View French",
+   "bed_text": "1 Queen bed",
+   "area": "20m²",
+   "window": null
+  },
+  {
+   "name": "Deluxe Twin",
+   "bed_text": "2 Single bed",
+   "area": "23m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Triple French",
+   "bed_text": "1 Queen bed and 1 Sofa bed",
+   "area": "20-34m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Twin Room-No View",
+   "bed_text": "2 Single bed",
+   "area": "18-23m²",
+   "window": null
+  },
+  {
+   "name": "Superior French Room",
+   "bed_text": "1 Queen bed",
+   "area": "18-23m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Double Room With Taksim Square",
+   "bed_text": "1 Queen bed",
+   "area": "30m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Twin Room Taksim Square",
+   "bed_text": "2 Single bed",
+   "area": "27-30m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Honeymoon Room",
+   "bed_text": "1 Queen bed",
+   "area": "18-20m²",
+   "window": "Has window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 110008.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-11133676/akka-hotels-lush/",
+    "note": "From KRW 110,008"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "private_bathroom": true,
+  "transit_walk_min": 6,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Public (not only for guests) is available Off-site parking, and Charge, €20.00 (approx. KRW 28,613) Daily. Limited parking spaces Reservation needed.",
+   "type": "far_or_uncertain",
+   "reservation": "guaranteed_with_request"
+  }
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 4,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-11] the staff were great, and it was always clean and tidy",
+    "[2026-11-26] very clean and well maintained"
+   ]
+  },
+  "clean.bedding": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-05-26] i was very pleased that the bed linen and towels were changed every day"
+   ]
+  },
+  "noise.road": {
+   "pos": 0,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-19] the cleaning staff really do shout starting from 8 am, you can even hear people pressing the buttons in the elevator—they are very loud",
+    "[2026-10-09] the only issue we faced was the noise"
+   ]
+  },
+  "noise.neighbors": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-05-11] we could hear the service staff talking in the hallway and our neighbors checking out and closing their doors"
+   ]
+  },
+  "noise.night": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-09] since our room was on the first floor, all the street noise carried right into the room and i had to wear ear plugs throughout the night"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-19] you won't get a good night's sleep"
+   ]
+  },
+  "bath.drainage": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-05-11] and considering the toilet broke on the second day and started leaking water, we slept to the sound of running water"
+   ]
+  },
+  "loc.food": {
+   "pos": 14,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-19] the downside is that the hot food options are a bit limited,",
+    "[2026-09-11] location is amazing very short walk to metro and buses, lots of good restaurants near by, hotel room is nice",
+    "[2026-07-29] i stayed for 9 days and didn't get bored on the food, with good views on the terrace restaurant"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 10,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-04-10 겨울] 응대가 별로였어요",
+    "[2026-10-11] the staff were great, and it was always clean and tidy",
+    "[2026-11-26] staff very nice"
+   ]
+  },
+  "staff.problem_solving": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-19] we booked an upgraded room class,"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 8,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-29] good breakfast",
+    "[2026-05-04] the buffet is varied and plentiful, with delicious food, lots of fruit, and a wide array of dishes to suit all tastes"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 20,
+  "winter_count": 4,
+  "skipped_older": 10,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "ru": 7,
+   "en": 6,
+   "zh": 5,
+   "ko": 2
+  },
+  "read_as": {
+   "en": 15,
+   "ko": 5
+  },
+  "tags_used": [
+   "Delicious breakfast(51건→5)→amen.breakfast",
+   "Great service(45건→5)→staff.friendliness",
+   "Convenient location(24건→5)→loc.food"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "1,250 ft from Taksim Station, approx. 6 mins on foot",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "Before 12:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [
+   "turkish bath (hammam)",
+   "sauna"
+  ],
+  "pois": [
+   {
+    "name": "Hatay Medeniyetler Sofrasi Taksim",
+    "distance": "650 ft",
+    "walk_m": "200"
+   },
+   {
+    "name": "Bosphorus",
+    "distance": "2850 ft",
+    "walk_m": "870"
+   },
+   {
+    "name": "Istiklal Avenue",
+    "distance": "2250 ft",
+    "walk_m": "690"
+   },
+   {
+    "name": "Historic Areas of Istanbul",
+    "distance": "3600 ft",
+    "walk_m": "1090"
+   },
+   {
+    "name": "Aga Hamami",
+    "distance": "1100 ft",
+    "walk_m": "330"
+   },
+   {
+    "name": "Taksim Mosque",
+    "distance": "1400 ft",
+    "walk_m": "430"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Location",
+    "positive": true,
+    "based_on": null,
+    "text": "The hotel is centrally located, being just a few minutes' walk to Taksim Square, Istiklal Street, metro stations, and other public transport options, making it a convenient base for exploring Istanbul."
+   },
+   {
+    "title": "Breakfast",
+    "positive": true,
+    "based_on": null,
+    "text": "Guests consistently praised the breakfast, highlighting its variety and quality. Served on the top floor or terrace, it offers stunning views of the city which enhances the dining experience."
+   },
+   {
+    "title": "Service",
+    "positive": true,
+    "based_on": 6,
+    "text": "Many reviews commend the helpful and polite staff, noting efficient check-in processes and daily housekeeping. Some guests also appreciated the availability of Russian-speaking staff and early check-in arrangements.(based on 6 reviews)"
+   },
+   {
+    "title": "Facilities",
+    "positive": true,
+    "based_on": null,
+    "text": "The hotel is noted for its clean and tidy rooms, featuring modern amenities like spacious balconies, floor-to-ceiling windows, and tasteful decor. The terrace restaurant with panoramic views is a particular highlight."
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 11,
+    "text": "Some customers suggest better staff service, soundproofing, and clearer renovation communication.(based on 11 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Public parking",
+    "label": "Additional charge",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: Off-site parking",
+     "Charges: Charge, €20.00 (approx. KRW 28,613) Daily",
+     "Reservations: Required",
+     "Availability: Limited parking spaces"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "options": [
+   {
+    "name": "Standard Room No View French",
+    "bed_text": "1 queen bed",
+    "price": {
+     "amount": 194105,
+     "currency": "KRW",
+     "per": "stay",
+     "basis": "dated",
+     "taxes_included": true,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US",
+     "note": "Total price: KRW 194,105 1 room × 2 nights incl. taxes & fees"
+    },
+    "cancel_text": "환불 불가(예약 후 30분 이내만 취소 가능 — 30-minute Cancellation Window)",
+    "breakfast_included": null,
+    "list": "전체 목록(표시 객실)"
+   },
+   {
+    "name": "Superior Twin",
+    "bed_text": "2 single beds",
+    "price": {
+     "amount": 225666,
+     "currency": "KRW",
+     "per": "stay",
+     "basis": "dated",
+     "taxes_included": true,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US&listFilters=4~2*4*2",
+     "note": "Total price: KRW 225,666 1 room × 2 nights incl. taxes & fees"
+    },
+    "cancel_text": "환불 불가(예약 후 30분 이내만 취소 가능 — 30-minute Cancellation Window)",
+    "breakfast_included": null,
+    "list": "트윈 필터 목록"
+   },
+   {
+    "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+    "bed_text": null,
+    "price": {
+     "amount": 110008.0,
+     "currency": "KRW",
+     "per": "night",
+     "basis": "reference",
+     "taxes_included": null,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/istanbul-hotel-detail-11133676/akka-hotels-lush/",
+     "note": "From KRW 110,008"
+    }
+   }
+  ],
+  "availability": {
+   "status": "available",
+   "checked_at": "2026-12-04",
+   "note": "Trip.com 날짜 검색 목록(12/26~28, 성인 2, 객실 1)에 판매 중으로 표시",
+   "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US"
+  },
+  "facts": {
+   "airport_min": 61,
+   "airport_mode": "도보 6분 + 지하철 M2→M11(환승 포함) 약 55분 EST",
+   "airport_source": "EST(공개 자료 합산): M2 탁심→가이레테페 3정거장 약 8분 + M2↔M11 환승 12~15분(FlyerTalk 이용기) + M11 가이레테페→이스탄불공항 약 30분(위키백과 M11·ftnnews) + 대기. Havaist 버스는 약 90분(wego·istanbul.com 안내)",
+   "extra_costs_known": true,
+   "extra_cost_krw_total": 0,
+   "extra_costs_note": "목록 총액이 '세금·수수료 포함'이고 현장 추가 결제 표시가 없음(2026-12-04)"
+  }
+ }
+}

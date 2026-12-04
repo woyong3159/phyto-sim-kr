@@ -1,0 +1,837 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-83333300/radisson-blu-hotel-mount-erciyes/",
+ "fetched_at": "2026-12-04T08:11:17+00:00",
+ "hotel_id": "83333300",
+ "name": "Radisson Blu Hotel, Mount Erciyes",
+ "star": 4,
+ "address": "Hisarcik Mh.Tekir Yaylasi, Kume Evler 163, Hisarcik Erciyes Mahallesi, 38220, Türkiye",
+ "zone": "",
+ "lat": 38.532177,
+ "lng": 35.527264,
+ "traffic": "16.3 miles from Kayseri Erkilet Airport (straight line distance)",
+ "pois": [
+  {
+   "name": "Radisson Blu Mount Erciyes",
+   "distance": "50 ft",
+   "walk_m": "10"
+  },
+  {
+   "name": "Erciyes Ski Resort",
+   "distance": "2750 ft",
+   "walk_m": "840"
+  },
+  {
+   "name": "Erciyes Kayak Merkezi - Kayak Kursu - Efsane Veysel Hoca",
+   "distance": "2900 ft",
+   "walk_m": "890"
+  },
+  {
+   "name": "Tekir kapı",
+   "distance": "7.1 miles",
+   "walk_m": "11410"
+  },
+  {
+   "name": "Erciyes Rumeysa Hoca",
+   "distance": "2800 ft",
+   "walk_m": "850"
+  },
+  {
+   "name": "Deep Up Extreme",
+   "distance": "6.9 miles",
+   "walk_m": "11080"
+  },
+  {
+   "name": "Erciyes Zirve Kayak Okulu ve Kafe",
+   "distance": "7.1 miles",
+   "walk_m": "11410"
+  },
+  {
+   "name": "Erciyes VIP",
+   "distance": "3000 ft",
+   "walk_m": "920"
+  },
+  {
+   "name": "Beden Terbiyesi Kayak Evi",
+   "distance": "7.2 miles",
+   "walk_m": "11530"
+  }
+ ],
+ "rating": {
+  "score": 8.5,
+  "count": 64,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 8.5,
+   "location": 8.5,
+   "service": 8.5,
+   "facilities": 8.5
+  },
+  "positive_reviews": 56,
+  "negative_reviews": 8,
+  "level": "Very good"
+ },
+ "tags": [],
+ "negative_tags": [],
+ "ai_summary": [
+  {
+   "title": "Location",
+   "positive": true,
+   "based_on": null,
+   "text": "The hotel offers a perfect ski-in-ski-out location, making it an excellent choice for ski enthusiasts. Its proximity to the slopes allows guests to enjoy skiing without hassle, and the mountain views are breathtaking."
+  },
+  {
+   "title": "Cleanliness and Facilities",
+   "positive": true,
+   "based_on": 1,
+   "text": "Rooms and facilities are consistently praised for their cleanliness and modernity. Guests find the spa well-organized and relaxing, adding to the overall comfortable atmosphere of the hotel.(based on 1 review)"
+  },
+  {
+   "title": "Staff and Service",
+   "positive": true,
+   "based_on": 2,
+   "text": "The staff receives high marks for their friendliness and professionalism. Guests appreciate the attentive service, which enhances the overall experience. Multilingual staff and efficient service are noted benefits.(based on 2 reviews)"
+  },
+  {
+   "title": "Food Quality",
+   "positive": true,
+   "based_on": null,
+   "text": "The hotel offers a variety of fresh and delicious meals, with breakfast and dinner receiving positive feedback. The quality of food is consistently highlighted, although some guests find the presentation could be improved."
+  },
+  {
+   "title": "Guest Suggestion",
+   "positive": false,
+   "based_on": 8,
+   "text": "Some customers suggest improving administrative management, addressing equipment rental issues, and enhancing room quality and amenities, as these areas have been frequently mentioned as problematic.(based on 8 reviews)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "15:00–24:00",
+  "Check-out": "Before 12:00",
+  "note2": "Front desk hours: 24/7"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "Free",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Parking": [
+   {
+    "name": "Parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": []
+   },
+   {
+    "name": "Valet parking",
+    "label": "Free",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Transportation": [
+   {
+    "name": "Taxi booking service",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Restaurant": [
+   {
+    "name": "Restaurant",
+    "label": "",
+    "icon": "restaurantline",
+    "info": [
+     "None: No additional info available"
+    ]
+   }
+  ],
+  "Business services": [
+   {
+    "name": "Postal service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Multi-function room",
+    "label": "",
+    "icon": "multimedia",
+    "info": []
+   },
+   {
+    "name": "Business center",
+    "label": "",
+    "icon": "businesscenter",
+    "info": []
+   },
+   {
+    "name": "Wedding service",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Concierge service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Safe at front desk",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Luggage storage",
+    "label": "",
+    "icon": "baggage",
+    "info": []
+   },
+   {
+    "name": "Wake-up call",
+    "label": "",
+    "icon": "wakeUp",
+    "info": []
+   },
+   {
+    "name": "Currency exchange",
+    "label": "",
+    "icon": "conversionLine",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Turkish",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "French",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ukrainian",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Russian",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Food & drink": [
+   {
+    "name": "Snack bar",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "Garden",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoking area",
+    "label": "",
+    "icon": "smoking",
+    "info": []
+   },
+   {
+    "name": "Elevator",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Health & wellness": [
+   {
+    "name": "Spa",
+    "label": "",
+    "icon": "spa",
+    "info": []
+   },
+   {
+    "name": "Massage room",
+    "label": "",
+    "icon": "massage",
+    "info": []
+   },
+   {
+    "name": "Sauna",
+    "label": "",
+    "icon": "sauna",
+    "info": []
+   },
+   {
+    "name": "Ski gear storage",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ski equipment rental",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ski lessons",
+    "label": "Off-site",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ski passes",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ski lift",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ski shuttle",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Skiing",
+    "label": "Off-site",
+    "icon": "skiing",
+    "info": []
+   },
+   {
+    "name": "Beauty and makeup",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Gym",
+    "label": "",
+    "icon": "gym",
+    "info": []
+   }
+  ],
+  "Cleaning services": [
+   {
+    "name": "Dry cleaning",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (on-site)",
+    "label": "Additional charge",
+    "icon": "access",
+    "info": []
+   },
+   {
+    "name": "Ironing service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Facilities for children": [
+   {
+    "name": "Children's meals available",
+    "label": "",
+    "icon": "children",
+    "info": []
+   },
+   {
+    "name": "Children's pool",
+    "label": "",
+    "icon": "swimming",
+    "info": []
+   }
+  ],
+  "Accessibility": [
+   {
+    "name": "Handrails in hallways",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Braille signs",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Handrails on stairs",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Safety & security": [
+   {
+    "name": "Smoke detector",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "CCTV in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire extinguisher",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Security personnel",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Skiing",
+  "Sauna",
+  "Spa",
+  "Massage room",
+  "Gym",
+  "Parking",
+  "Luggage storage",
+  "Restaurant",
+  "Taxi booking service",
+  "Currency exchange",
+  "Business center",
+  "Multi-function room",
+  "Children's pool",
+  "Wake-up call",
+  "Wi-Fi in public areas"
+ ],
+ "rooms": [
+  {
+   "name": "Suite - Mountain View - Balcony",
+   "bed": "1 King bed and 1 Sofa bed",
+   "bed_detail": [
+    "1 King bed(1m wide) and 1 Sofa bed(0m wide)"
+   ],
+   "max_person": 4,
+   "area": "55m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "TV",
+    "Mountain view"
+   ]
+  },
+  {
+   "name": "Superior Room",
+   "bed": null,
+   "bed_detail": null,
+   "max_person": 3,
+   "area": "30m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "TV",
+    "Towels"
+   ]
+  },
+  {
+   "name": "Junior Suite With Balcony",
+   "bed": null,
+   "bed_detail": null,
+   "max_person": 3,
+   "area": "45m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "TV",
+    "Shower"
+   ]
+  },
+  {
+   "name": "Premium Room With Balcony",
+   "bed": "1 King bed or 2 Single bed",
+   "bed_detail": [
+    "1 King bed or 2 Single bed"
+   ],
+   "max_person": 3,
+   "area": "35m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "TV",
+    "Shower"
+   ]
+  },
+  {
+   "name": "Superior Room With Balcony",
+   "bed": null,
+   "bed_detail": null,
+   "max_person": 3,
+   "area": null,
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "TV",
+    "Towels"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2024-12-25",
+   "stay_month": "2024-12",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Superior Room",
+   "text": "The staff were very friendly and they assisted in every request we made. We reported a fridge wasnt working and received a new fridge almost immediately\n\nSince its a very new hotel/resort, its very quiet and a nice place to stay and spend time with family members\n\nThe children enjoyed playing with the snow and we actually came back 2 nights after we left to spend our last nights in Turkey with the resort\n\nWe will recommend this resort to the our families & friends",
+   "text_en": "The staff were very friendly and they assisted in every request we made. We reported a fridge wasnt working and received a new fridge almost immediately\n\nSince its a very new hotel/resort, its very quiet and a nice place to stay and spend time with family members\n\nThe children enjoyed playing with the snow and we actually came back 2 nights after we left to spend our last nights in Turkey with the resort\n\nWe will recommend this resort to the our families & friends",
+   "hotel_reply": false,
+   "id": "1368462720"
+  },
+  {
+   "date": "2024-12-21",
+   "stay_month": "2024-12",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "Superior Room",
+   "text": "This hotel is really awesome and you have to book full board meal. Good food and value for what you pay.",
+   "text_en": "This hotel is really awesome and you have to book full board meal. Good food and value for what you pay.",
+   "hotel_reply": false,
+   "id": "1364155589"
+  },
+  {
+   "date": "2026-03-11",
+   "stay_month": "2026-02",
+   "rating10": 6,
+   "sub": {
+    "ratingAll": 6,
+    "ratingLocation": 6,
+    "ratingFacility": 6,
+    "ratingService": 6,
+    "ratingRoom": 6
+   },
+   "lang": "ru",
+   "travel_type": "Couple",
+   "room": "Superior Room",
+   "text": "Отель испортился! 5 лет назад была разбита дверь на первом этаже, ее так и не поменяли",
+   "text_en": "The hotel has deteriorated! Five years ago, a door on the first floor was broken and hasn't been replaced.",
+   "hotel_reply": false,
+   "id": "1872888418"
+  },
+  {
+   "date": "2025-12-17",
+   "stay_month": "2025-12",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Couple",
+   "room": "Superior Room With Balcony",
+   "text": "酒店服務很棒。",
+   "text_en": "",
+   "hotel_reply": false,
+   "id": "1785233768"
+  },
+  {
+   "date": "2026-02-08",
+   "stay_month": "2026-02",
+   "rating10": 2,
+   "sub": {
+    "ratingAll": 2,
+    "ratingLocation": 2,
+    "ratingFacility": 2,
+    "ratingService": 2,
+    "ratingRoom": 2
+   },
+   "lang": "en",
+   "travel_type": "Other",
+   "room": "",
+   "text": "I would like to share a personal experience that I consider relevant for future guests.  I regularly visit this hotel during my ski holidays in Erciyes and have stayed here several times in the past. I usually make use of the lounge or restaurant during my afternoon ski break, which is precisely why I regret having to share this experience.  During my most recent holiday, january 2026, I was approached on the slope in front of the hotel by an employee of a ski company operating within the hotel. The manner of communication was, in my experience, threatening and intimidating, solely because I had chosen to purchase my ski equipment elsewhere. This created an unpleasant and unsafe feeling. Unfortunately, this also confirms other reviews mentioning unfriendly staff and communication in a menacing tone.  I understand that the hotel can sometimes be very busy and crowded, but this should never be a justification for unfriendly service or a disrespectful way of communicating with guests.  With regard to food and beverage service: the quality of the food and drinks was excellent, and I would like to explicitly acknowledge that. Unfortunately, the presentation and hygienic practices of the service staff did not match this level. For example, my dessert was left at the cashier in an unhygienic manner for approximately five minutes, after which it took a total of around fifteen minutes before it was finally served at my table.  In summary, the hotel has a great deal of potential and many strong points, particularly in terms of cuisine and location. However, the attitude of (some of) the staff and their manner of communication detract from the overall experience. I hope that management takes these signals seriously and implements improvements.",
+   "text_en": "I would like to share a personal experience that I consider relevant for future guests.  I regularly visit this hotel during my ski holidays in Erciyes and have stayed here several times in the past. I usually make use of the lounge or restaurant during my afternoon ski break, which is precisely why I regret having to share this experience.  During my most recent holiday, january 2026, I was approached on the slope in front of the hotel by an employee of a ski company operating within the hotel. The manner of communication was, in my experience, threatening and intimidating, solely because I had chosen to purchase my ski equipment elsewhere. This created an unpleasant and unsafe feeling. Unfortunately, this also confirms other reviews mentioning unfriendly staff and communication in a menacing tone.  I understand that the hotel can sometimes be very busy and crowded, but this should never be a justification for unfriendly service or a disrespectful way of communicating with guests.  With regard to food and beverage service: the quality of the food and drinks was excellent, and I would like to explicitly acknowledge that. Unfortunately, the presentation and hygienic practices of the service staff did not match this level. For example, my dessert was left at the cashier in an unhygienic manner for approximately five minutes, after which it took a total of around fifteen minutes before it was finally served at my table.  In summary, the hotel has a great deal of potential and many strong points, particularly in terms of cuisine and location. However, the attitude of (some of) the staff and their manner of communication detract from the overall experience. I hope that management takes these signals seriously and implements improvements.",
+   "hotel_reply": false,
+   "id": "1841226193"
+  },
+  {
+   "date": "2026-02-11",
+   "stay_month": "2026-02",
+   "rating10": 8,
+   "sub": {
+    "ratingAll": 8,
+    "ratingLocation": 8,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 8
+   },
+   "lang": "en",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Perfect ski-in-ski-out location.  Room and all other facilities were spotless.  Wonderfully well organized spa.  Staff were friendly and professional.  The only issues:  thermostat in bedroom was fixed at 25 C, to warm to sleep well.  Also, the water in the bathroom was not hot, just warm.  Finally, the dining-included was cafeteria style, which is normal, but not entirely appetizing, or hot and fresh.",
+   "text_en": "Perfect ski-in-ski-out location.  Room and all other facilities were spotless.  Wonderfully well organized spa.  Staff were friendly and professional.  The only issues:  thermostat in bedroom was fixed at 25 C, to warm to sleep well.  Also, the water in the bathroom was not hot, just warm.  Finally, the dining-included was cafeteria style, which is normal, but not entirely appetizing, or hot and fresh.",
+   "hotel_reply": true
+  },
+  {
+   "date": "2026-01-04",
+   "stay_month": "2026-01",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Although the hotel was very crowded, the service quality was great. It's also great that the staff is friendly. The food quality is also indisputably excellent",
+   "text_en": "Although the hotel was very crowded, the service quality was great. It's also great that the staff is friendly. The food quality is also indisputably excellent",
+   "hotel_reply": true
+  },
+  {
+   "date": "2026-01-23",
+   "stay_month": "2026-01",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Other",
+   "room": "",
+   "text": "New and clean rooms, lovely athmosphere, great value for money.",
+   "text_en": "New and clean rooms, lovely athmosphere, great value for money.",
+   "hotel_reply": false,
+   "id": "1825091553"
+  },
+  {
+   "date": "2025-02-08",
+   "stay_month": "2025-02",
+   "rating10": 6,
+   "sub": {
+    "ratingAll": 6,
+    "ratingLocation": 6,
+    "ratingFacility": 6,
+    "ratingService": 6,
+    "ratingRoom": 6
+   },
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "",
+   "text": "Housekeeping.  We took our room on the Monday afternoon with no issues, however the following day, I went skiing and my wife went to the gym, on her return to the room she noticed that some items that we had bought with us to give as presents were gone. My wife instantly went to find the chambermaid and asked where the items were, and she had taken them and put in the cleaners room for herself, after my wife spoke to the chambermaid she gave the items back.   However, this is not the chambermaid fault. It is the management and training of the staff to understand rules and procedures and standards.  Ie with things such as how many times a week the bed needs to be changed,the room cleaned. This should be carried out by the cleaning staff daily, not when asked by my wife.   We only saw the supervisor once, and this was the day before we were leaving.   Restaurant and Bar.  To start with, prior to our holiday, I contacted the hotel about menus and prices of which we were sent these on 20th Dec and was told that these are the menus and prices for the season.  In the ski and lounge bar where we ate every evening and most lunchtimes there was a lunch and evening menu for these occasions. The evening menu and drinks were higher than what we had been sent prior to visiting.  The veal steak on both menus were different prices, but it was exactly the same items served. So be careful with all prices because it was very expensive for the quality and standard served. Food and drinks served here were more expensive than most ski resorts we have been to in Austria, Switzerland, and France.   In this restaurant people at lunchtime were walking in with wearing there ski boots, and many people bringing there skis into the restaurant too, this was dangerous and the kit should be left outside in the appropriate areas. Again, if guests were told the rules, then this would not happen.   In the main restaurant we only had breakfast because we had only booked  B & B.  So, on the breakfast open buffet, 80% of the food served was cold items.   The Chalet bar restaurant, on our first evening, we went into this lovely bar to watch the live music. However, we soon found out that nearly everyone was smoking. I thought smoking was not allowed inside a building.   Recreation, swimming pool, sauna, and steam room.  Although the main indoor swimming pool is advertised as adults, only this is not the case at all. There were many, many children. The small outdoor hot pool was also for adults only, and this was not the case either.   The ski hire facility was very good, the staff were very friendly and helpful in all our needs.   Summary.  With my wife and me working in the hospitality sector for many years, to us, it looked like the management of the hotel did not have any idea of standards and procedures for a 4-star hotel.  However, we must mention some staff who we believe helped and advised and did many things over and above what was required. So we would like to congratulate th",
+   "text_en": "Housekeeping.  We took our room on the Monday afternoon with no issues, however the following day, I went skiing and my wife went to the gym, on her return to the room she noticed that some items that we had bought with us to give as presents were gone. My wife instantly went to find the chambermaid and asked where the items were, and she had taken them and put in the cleaners room for herself, after my wife spoke to the chambermaid she gave the items back.   However, this is not the chambermaid fault. It is the management and training of the staff to understand rules and procedures and standards.  Ie with things such as how many times a week the bed needs to be changed,the room cleaned. This should be carried out by the cleaning staff daily, not when asked by my wife.   We only saw the supervisor once, and this was the day before we were leaving.   Restaurant and Bar.  To start with, prior to our holiday, I contacted the hotel about menus and prices of which we were sent these on 20th Dec and was told that these are the menus and prices for the season.  In the ski and lounge bar where we ate every evening and most lunchtimes there was a lunch and evening menu for these occasions. The evening menu and drinks were higher than what we had been sent prior to visiting.  The veal steak on both menus were different prices, but it was exactly the same items served. So be careful with all prices because it was very expensive for the quality and standard served. Food and drinks served here were more expensive than most ski resorts we have been to in Austria, Switzerland, and France.   In this restaurant people at lunchtime were walking in with wearing there ski boots, and many people bringing there skis into the restaurant too, this was dangerous and the kit should be left outside in the appropriate areas. Again, if guests were told the rules, then this would not happen.   In the main restaurant we only had breakfast because we had only booked  B & B.  So, on the breakfast open buffet, 80% of the food served was cold items.   The Chalet bar restaurant, on our first evening, we went into this lovely bar to watch the live music. However, we soon found out that nearly everyone was smoking. I thought smoking was not allowed inside a building.   Recreation, swimming pool, sauna, and steam room.  Although the main indoor swimming pool is advertised as adults, only this is not the case at all. There were many, many children. The small outdoor hot pool was also for adults only, and this was not the case either.   The ski hire facility was very good, the staff were very friendly and helpful in all our needs.   Summary.  With my wife and me working in the hospitality sector for many years, to us, it looked like the management of the hotel did not have any idea of standards and procedures for a 4-star hotel.  However, we must mention some staff who we believe helped and advised and did many things over and above what was required. So we would like to congratulate th",
+   "hotel_reply": false,
+   "id": "1417563727"
+  },
+  {
+   "date": "2025-01-27",
+   "stay_month": "2025-01",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "",
+   "text": "Our stay at Radisson Blu Mount Erciyes was nothing short of exceptional! The rooms were superb—new, modern, and impeccably clean. The service was top-notch, with staff going above and beyond to make us feel at home.  A special shoutout to the team for helping us when our child fell sick. They arranged transportation to the hospital and even offered to cover the service costs. Their kindness and attentiveness meant so much to us during a stressful moment.  We loved it so much that we returned after two days! Our kids had an amazing time with the private snowboard lessons, and having the slopes practically to themselves made the experience even better.  If you’re looking for a family-friendly, luxurious stay in Erciyes, this is the place to be. Highly recommended!",
+   "text_en": "Our stay at Radisson Blu Mount Erciyes was nothing short of exceptional! The rooms were superb—new, modern, and impeccably clean. The service was top-notch, with staff going above and beyond to make us feel at home.  A special shoutout to the team for helping us when our child fell sick. They arranged transportation to the hospital and even offered to cover the service costs. Their kindness and attentiveness meant so much to us during a stressful moment.  We loved it so much that we returned after two days! Our kids had an amazing time with the private snowboard lessons, and having the slopes practically to themselves made the experience even better.  If you’re looking for a family-friendly, luxurious stay in Erciyes, this is the place to be. Highly recommended!",
+   "hotel_reply": false,
+   "id": "1405375691"
+  },
+  {
+   "id": "1219555537",
+   "date": "2024-03-11",
+   "stay_month": "2024-03",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "",
+   "text": "We truly enjoyed our stay in Radisson blu mount Erciyes. The hotel is brand new, modern and tasteful. The Kartin ski lift is now open which makes the access to the slopes and the neighboring gates (Develi and Tekir and beyond). The staff at the hotel was very friendly and hospitable. We would like to make a special reference to Ms. Nisa Akcali at guest relations, who during our stay was providing us information and assisting on any needs we might have but amazingly also helped us retrieve a lost item from the Kayseri airport after our departure. And for which we will be forever grateful. Thank you Nisa and the rest of the Radisson blu Mount Hotel!  We will definitely see you soon!",
+   "text_en": "We truly enjoyed our stay in Radisson blu mount Erciyes. The hotel is brand new, modern and tasteful. The Kartin ski lift is now open which makes the access to the slopes and the neighboring gates (Develi and Tekir and beyond). The staff at the hotel was very friendly and hospitable. We would like to make a special reference to Ms. Nisa Akcali at guest relations, who during our stay was providing us information and assisting on any needs we might have but amazingly also helped us retrieve a lost item from the Kayseri airport after our departure. And for which we will be forever grateful. Thank you Nisa and the rest of the Radisson blu Mount Hotel!  We will definitely see you soon!",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1219629911",
+   "date": "2023-12-29",
+   "stay_month": "2023-12",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Been to the Loung Restaurant and it was amazing! Appreciate the help of Mr Sefa! Thank you for the wonderful experience",
+   "text_en": "Been to the Loung Restaurant and it was amazing! Appreciate the help of Mr Sefa! Thank you for the wonderful experience",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1219574991",
+   "date": "2023-12-22",
+   "stay_month": "2023-12",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "",
+   "text": "Drove here to explore this hotel as I hear positive things about it. Unfortunately skiing season has not started yet but the hotel was beautiful and the views are awesome. The staff were very friendly and Taner work the receptions was very friendly and nice, providing information on what we could do here. ",
+   "text_en": "Drove here to explore this hotel as I hear positive things about it. Unfortunately skiing season has not started yet but the hotel was beautiful and the views are awesome. The staff were very friendly and Taner work the receptions was very friendly and nice, providing information on what we could do here. ",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2163484913",
+   "date": "2026-11-03",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Sıcak havuzu, kayak pistine olan konumu, lezzetli yemekleri ve özenli kahvaltısıyla her detaydan çok memnun kaldık. Odaların temizliği, personelin ilgisi ve otelin sunduğu konfor gerçekten üst düzeydi. Kendimizi hem çok rahat hem de özel hissettiğimiz, keyifli ve kaliteli bir konaklama oldu. Kesinlikle tekrar geleceğiz. 🤍",
+   "text_en": "We were delighted with every detail, from the heated pool and its location near the ski slopes to the delicious food and thoughtful breakfast. The cleanliness of the rooms, the attentiveness of the staff, and the comfort offered by the hotel were truly top-notch. It was a pleasant and high-quality stay where we felt both very comfortable and special. We will definitely be back. 🤍",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1894642053",
+   "date": "2026-03-30",
+   "stay_month": "2026-03",
+   "rating10": 6,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "Traveling with friends",
+   "room": "",
+   "text": "Mount erciyes oteli imkanları ,konumu ve tesis açısından çok keyifli bir oteldi. Ancak hizmet konusunda tam tersi bir durum gereçli. 28 mart 2026da konaklama imkanımız oldu. Rezervasyon sırasında hizmetlerde herhangi aksaklık olup olmadığını sormama rağmen sezon sonu olduğu için eksik personelden dolayı hizmet sağlanamayabiliyormuş tecrübe etmiş olduk. ",
+   "text_en": "Mount Erciyes Hotel was a very pleasant hotel in terms of its facilities, location, and amenities. However, the service was quite the opposite. We had the opportunity to stay on March 28, 2026. Despite asking during the reservation process if there would be any service disruptions, we learned from experience that due to the end of the season and insufficient staff, services might not be available.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1887719597",
+   "date": "2026-03-24",
+   "stay_month": "2026-03",
+   "rating10": 10,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "Family",
+   "room": "",
+   "text": "Her şey çok mükemmel.  Çok memnun  kaldik. Otelin temizliği süper Yemekler çok kaliteli Personel guleryuzlu ",
+   "text_en": "Everything was perfect. We were very pleased. The hotel was spotlessly clean, the food was high quality, and the staff were friendly.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1881388279",
+   "date": "2026-03-19",
+   "stay_month": "2026-03",
+   "rating10": 6,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "Couple",
+   "room": "",
+   "text": "Genel anlamda memnun kaldık ama daha tecrübeli personel ile hizmet verilmesi gerekir. Temizlik konusunda daha özenli olunmalı.",
+   "text_en": "Overall we were satisfied, but the service should be provided by more experienced staff. More attention should be paid to cleanliness.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From KRW 407,665",
+  "currency": "KRW",
+  "amount": 407665.0
+ },
+ "review_pages": [
+  {
+   "url": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-83333300/radisson-blu-hotel-mount-erciyes/review.html",
+   "fetched_at": "2026-12-04T08:24:24+00:00",
+   "added": 7
+  },
+  {
+   "url": "https://kr.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-83333300/radisson-blu-hotel-mount-erciyes/review.html",
+   "fetched_at": "2026-12-04T08:24:29+00:00",
+   "added": 0
+  }
+ ]
+}

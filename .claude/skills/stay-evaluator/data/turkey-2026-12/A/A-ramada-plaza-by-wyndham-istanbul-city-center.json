@@ -1,0 +1,359 @@
+{
+ "id": "A-ramada-plaza-by-wyndham-istanbul-city-center",
+ "segment": "A",
+ "name": "Ramada Plaza by Wyndham Istanbul City Center",
+ "area": "Nisantasi",
+ "type": "hotel",
+ "character": [
+  "Nisantasi"
+ ],
+ "address": "Ergenekon, Halaskargazi Cd. No: 63, 34373, Sisli, Istanbul, 34373, Türkiye",
+ "coord": [
+  41.05128,
+  28.98732
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-744510/ramada-plaza-by-wyndham-istanbul-city-center/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 8.8,
+   "scale": 10,
+   "count": 274,
+   "categories": {
+    "cleanliness": 8.8,
+    "location": 9.4,
+    "service": 8.6,
+    "facilities": 8.4
+   },
+   "positive_reviews": 260,
+   "negative_reviews": 14,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-744510/ramada-plaza-by-wyndham-istanbul-city-center/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Standard Room",
+   "bed_text": "1 Double bed",
+   "area": "25m²",
+   "window": null
+  },
+  {
+   "name": "King Junior Suite",
+   "bed_text": "1 King bed and 1 Sofa bed",
+   "area": "50m²",
+   "window": "Has window"
+  },
+  {
+   "name": "King Suite",
+   "bed_text": "1 King bed and 1 Sofa bed",
+   "area": "70m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard 2 Twin Room",
+   "bed_text": "2 Single bed",
+   "area": "25m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior King Room",
+   "bed_text": "1 King bed",
+   "area": "35m²",
+   "window": null
+  },
+  {
+   "name": "Superior Twin Room",
+   "bed_text": "2 Single bed",
+   "area": "35m²",
+   "window": "Fixed window"
+  },
+  {
+   "name": "Premium Room",
+   "bed_text": "1 Double bed",
+   "area": "35m²",
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 97101.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-744510/ramada-plaza-by-wyndham-istanbul-city-center/",
+    "note": "From KRW 97,101"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "private_bathroom": true,
+  "transit_walk_min": 6,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Public (not only for guests) is available On-site parking, and Charge, €19.00 (approx. KRW 27,183) Daily. Reservation not needed.",
+   "type": "near_fee_unknown",
+   "walk_m": 0,
+   "reservation": "not_needed"
+  }
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-05 겨울] 청결도 만족",
+    "[2026-10-15] the room is clean and modern"
+   ]
+  },
+  "noise.road": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-04-07] 옆방에서 나오는 에어컨 바람을 통해 음악 소리가 너무 시끄러웠습니다"
+   ]
+  },
+  "noise.neighbors": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-04-07] 옆방에서 나오는 에어컨 바람을 통해 음악 소리가 너무 시끄러웠습니다"
+   ]
+  },
+  "noise.venues": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-04-07] 옆방에서 나오는 에어컨 바람을 통해 음악 소리가 너무 시끄러웠습니다"
+   ]
+  },
+  "loc.food": {
+   "pos": 15,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-09] perfect location",
+    "[2026-11-03] the location of the hotel  is excellent with metro station just outside  the main gate and this connect u to everywhere u need to go in istanbul"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-04-01] 매우 중심가에 위치해 있어서 지하철역 계단을 나오자마자 바로 호텔 입구가 보입니다"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 7,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-20] the reception was not helpful to getting the extended 1 day i have been staying for 5 days in addition he told me to check out whence i went to reception i info",
+    "[2026-10-30] a bad hotel with unfriendly staff who looked miserable",
+    "[2026-09-15] the staff are all very helpful and super generous too",
+    "[2026-04-01] 직원들은 친절하고 도움이 많이 됩니다"
+   ]
+  },
+  "staff.problem_solving": {
+   "pos": 3,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-15] they let me check out late 2 hours and even get me upgraded the room",
+    "[2026-11-03] even upgrade our room"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 7,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-24] the breakfast is sparse with very few fruit options, and the pool looks nothing like the pictures",
+    "[2026-10-09] good breakfast",
+    "[2026-10-13] 조식은 괜찮았습니다"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 23,
+  "winter_count": 2,
+  "skipped_older": 6,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 10,
+   "ru": 3,
+   "fr": 2,
+   "ko": 1,
+   "ar": 2,
+   "tr": 1,
+   "it": 1,
+   "zh": 1,
+   "nl": 2
+  },
+  "read_as": {
+   "en": 16,
+   "ko": 7
+  },
+  "tags_used": [
+   "Great service(49건→5)→staff.friendliness",
+   "Delicious breakfast(18건→5)→amen.breakfast",
+   "Convenient location(18건→5)→loc.food"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "1,000 ft from metro station (Osmanbey), approx. 6 mins on foot",
+  "checkin_policy": {
+   "Check-in": "After 15:00",
+   "Check-out": "Before 11:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [
+   "turkish bath (hammam)",
+   "sauna"
+  ],
+  "pois": [
+   {
+    "name": "Istanbul Congress Center",
+    "distance": "3400 ft",
+    "walk_m": "1040"
+   },
+   {
+    "name": "Bosphorus",
+    "distance": "1.7 miles",
+    "walk_m": "2730"
+   },
+   {
+    "name": "Istanbul Lutfi Kirdar International Convention & Exhibition Center",
+    "distance": "2250 ft",
+    "walk_m": "680"
+   },
+   {
+    "name": "Cemal Reşit Rey Concert Hall",
+    "distance": "2900 ft",
+    "walk_m": "880"
+   },
+   {
+    "name": "Yapı Kredi bomontiada",
+    "distance": "1.6 miles",
+    "walk_m": "2500"
+   },
+   {
+    "name": "İBB Maçka Democracy Park",
+    "distance": "4150 ft",
+    "walk_m": "1260"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Cleanliness",
+    "positive": true,
+    "based_on": 64,
+    "text": "Many guests appreciate the cleanliness of the hotel, noting that rooms and common areas are well-maintained. The housekeeping staff is praised for their friendliness and attentiveness, contributing positively to the overall stay.(based on 64 reviews)"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 14,
+    "text": "Some customers suggest improving room cleanliness, transaction transparency, room readiness, and customer service.(based on 14 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Public parking",
+    "label": "Additional charge",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: On-site parking",
+     "Charges: Charge, €19.00 (approx. KRW 27,183) Daily",
+     "Reservations: Not required"
+    ]
+   },
+   {
+    "name": "Car charging facilities",
+    "label": "",
+    "icon": "carChargingStation",
+    "info": [
+     "Location: On site",
+     "Charging method: Fast",
+     "Type: Standard charging station",
+     "Availability: Limited parking spaces"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "options": [
+   {
+    "name": "Standard 2 Twin Room",
+    "bed_text": "2 single beds",
+    "price": {
+     "amount": 314724,
+     "currency": "KRW",
+     "per": "stay",
+     "basis": "dated",
+     "taxes_included": true,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US",
+     "note": "Total price: KRW 314,724 1 room × 2 nights incl. taxes & fees"
+    },
+    "cancel_text": "Free Cancellation(무료 취소 — 마감일 미확인)",
+    "breakfast_included": null,
+    "list": "전체 목록(표시 객실)"
+   },
+   {
+    "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+    "bed_text": null,
+    "price": {
+     "amount": 97101.0,
+     "currency": "KRW",
+     "per": "night",
+     "basis": "reference",
+     "taxes_included": null,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/istanbul-hotel-detail-744510/ramada-plaza-by-wyndham-istanbul-city-center/",
+     "note": "From KRW 97,101"
+    }
+   }
+  ],
+  "availability": {
+   "status": "available",
+   "checked_at": "2026-12-04",
+   "note": "Trip.com 날짜 검색 목록(12/26~28, 성인 2, 객실 1)에 판매 중으로 표시",
+   "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US"
+  },
+  "facts": {
+   "airport_min": 50,
+   "airport_mode": "M2 오스만베이→가이레테페 + M11(환승 포함) EST",
+   "airport_source": "EST(공개 자료 합산): M2 탁심→가이레테페 3정거장 약 8분 + M2↔M11 환승 12~15분(FlyerTalk 이용기) + M11 가이레테페→이스탄불공항 약 30분(위키백과 M11·ftnnews) + 대기. Havaist 버스는 약 90분(wego·istanbul.com 안내)",
+   "extra_costs_known": true,
+   "extra_cost_krw_total": 0,
+   "extra_costs_note": "목록 총액이 '세금·수수료 포함'이고 현장 추가 결제 표시가 없음(2026-12-04)"
+  }
+ }
+}

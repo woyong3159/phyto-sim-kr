@@ -1,0 +1,405 @@
+{
+ "id": "B-osmanli-cappadocia-hotel",
+ "segment": "B",
+ "name": "Osmanli Cappadocia Hotel",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Avcilar Mh, Musluk Sk. No. 20, Goreme, 50180, Türkiye",
+ "coord": [
+  38.64914,
+  34.832231
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/goreme-hotel-detail-2560355/osmanli-manor-hotel/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.4,
+   "scale": 10,
+   "count": 246,
+   "categories": {
+    "cleanliness": 9.5,
+    "location": 9.3,
+    "service": 9.6,
+    "facilities": 9.2
+   },
+   "positive_reviews": 243,
+   "negative_reviews": 3,
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-2560355/osmanli-manor-hotel/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Classic Double Room, 1 King Bed",
+   "bed_text": "1 King bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe King Suite",
+   "bed_text": "1 King bed",
+   "area": "40m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Family Triple Room",
+   "bed_text": "1 King bed and 1 Single bed",
+   "area": "30m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Junior King Suite With City View-Non-Smoking",
+   "bed_text": "1 King bed",
+   "area": "30m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Family Triple Room, 1 Bedroom, Balcony",
+   "bed_text": "1 King bed and 1 Single bed",
+   "area": "40m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Panoramic Double Room, 1 King Bed",
+   "bed_text": "1 King bed",
+   "area": "25m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Premium Double or Twin Room",
+   "bed_text": "1 Double bed or 2 Single bed",
+   "area": "25m²",
+   "window": null
+  },
+  {
+   "name": "Luxury Double Room",
+   "bed_text": "1 King bed",
+   "area": "39m²",
+   "window": null
+  },
+  {
+   "name": "Elite Double Or Twin Room",
+   "bed_text": "1 King bed",
+   "area": "25m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Premier Double Room",
+   "bed_text": "1 King bed",
+   "area": "24m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Comfort Double Room",
+   "bed_text": "1 King bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Grand Double Room",
+   "bed_text": "1 King bed",
+   "area": "25m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Royal Double Or Twin Room",
+   "bed_text": "1 King bed",
+   "area": "30m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior Double Room",
+   "bed_text": "1 King bed",
+   "area": "35m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Design Double Room",
+   "bed_text": "1 King bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Exclusive Double Room",
+   "bed_text": "1 King bed",
+   "area": "34m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Double Room",
+   "bed_text": "1 King bed",
+   "area": "24m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Gallery Double Or Twin Room",
+   "bed_text": "1 King bed",
+   "area": "30m²",
+   "window": "Has window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 89555.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/goreme-hotel-detail-2560355/osmanli-manor-hotel/",
+    "note": "From KRW 89,555"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Public (not only for guests) is available Off-site parking. Reservation not needed.",
+   "type": "far_or_uncertain",
+   "fee_krw_per_night": 0,
+   "reservation": "not_needed"
+  },
+  "key_spot_m": 707,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 7,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-23] the room was clean and tidy",
+    "[2026-08-24] the hotel was clean and the staff were polite"
+   ]
+  },
+  "clean.bedding": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-25] the mattress was very soft, and the towels looked a bit old and worn out"
+   ]
+  },
+  "clean.odor_mold": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-21] i was assigned a room in the old wing—it was small, and there was a strong, unpleasant odor right when i walked in"
+   ]
+  },
+  "clean.pests": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-03] when we reported it to the front desk, they gave us an insect spray, claiming it was colorless and odorless, and told us to use it"
+   ]
+  },
+  "noise.road": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-05] the location is quiet and the environment is clean",
+    "[2026-11-12] 방음이 잘 안 된다는 점이 아쉽네요"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 2,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-25] the mattress was very soft, and the towels looked a bit old and worn out",
+    "[2026-08-17] the mattress, in particular, deserves a special mention: exceptionally comfortable, it transformed each night into a moment of restorative repose, allowing one ",
+    "[2026-06-07] 침대도 편안하고 방도 둘이 사용하기에 적당하고 다 좋았습니다"
+   ]
+  },
+  "bath.pressure": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-03-01 겨울] 무엇보다 샤워기 수압이 세고 물이 아주 따뜻했어요"
+   ]
+  },
+  "bath.drainage": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-24] the only issue was that the shower door in our room didn't seal properly, so water would leak out after showering, which was a bit inconvenient"
+   ]
+  },
+  "loc.food": {
+   "pos": 2,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-23] great atmosphere and a very convenient location~ the service was attentive, and they even gave us a small gift upon check-out",
+    "[2026-10-24] the only minor inconvenience is that the hotel's location is a bit far from the town center, roughly a 7-10 minute walk",
+    "[2026-11-23] the location is great, just a few hundred meters' walk to the town center",
+    "[2026-08-17] for those who appreciate authentic flavours, thoughtful preparation, and the simple yet profound pleasure of good food, dining here is an experience not to be m"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-04] 호텔 문 앞 바로 주차할 수 있어서 언덕을 오르지 않아도 돼서 편합니다",
+    "[2026-07-03] walking under the strong summer sun with intense uv rays was really tiring, with lots of uphill and downhill sections"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 10,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-23] great atmosphere and a very convenient location~ the service was attentive, and they even gave us a small gift upon check-out",
+    "[2026-06-07] 카운터 직원이 좀 불친절했어요",
+    "[2026-10-24] both the service and facilities at the hotel were excellent",
+    "[2026-09-25] the front desk staff were very welcoming, and you could see the hot air balloons right from the rooftop, which was a nice bonus"
+   ]
+  },
+  "staff.problem_solving": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-03] later, we paid an extra 70 euros to upgrade our room, which was already a 4-digit price per night"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 16,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-06] i came with my girlfriend, they have lovely panoramic terrace and amazing breakfast and the rooms are amazing 👍👍👍",
+    "[2026-11-12] 가장 큰 단점은 조식이 정말 맛없다는 거예요",
+    "[2026-11-23] the breakfast was tasty, and there is a super cute dog too🥰🥰🥰",
+    "[2026-09-25] the breakfast was pretty good too, definitely a plus"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 27,
+  "winter_count": 5,
+  "skipped_older": 3,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "zh": 19,
+   "en": 3,
+   "ko": 5
+  },
+  "read_as": {
+   "en": 15,
+   "ko": 12
+  },
+  "tags_used": [
+   "Delicious breakfast(88건→5)→amen.breakfast"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "18.7 miles from Nevsehir Kapadokya Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "15:00–23:30",
+   "Check-out": "Before 11:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Hot Air Balloon Cappadocia",
+    "distance": "2350 ft",
+    "walk_m": "720"
+   },
+   {
+    "name": "Tantan Cappadocia& Private hammam& spa",
+    "distance": "150 ft",
+    "walk_m": "40"
+   },
+   {
+    "name": "Göreme. The best view point",
+    "distance": "1600 ft",
+    "walk_m": "480"
+   },
+   {
+    "name": "Light Of Cappadocia Workshop",
+    "distance": "1600 ft",
+    "walk_m": "490"
+   },
+   {
+    "name": "Vitamin Extreme",
+    "distance": "1250 ft",
+    "walk_m": "380"
+   },
+   {
+    "name": "Kapadokya ATV ve Vintage Bike Turları",
+    "distance": "1750 ft",
+    "walk_m": "530"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Location and View",
+    "positive": true,
+    "based_on": 46,
+    "text": "The hotel is at a moderate distance from the town center, with some guests noting it takes about 10 minutes to walk. The rooftop offers a beautiful view of hot air balloons, and it's convenient for reaching attractions like Goreme Open Air Museum.(based on 46 reviews)"
+   },
+   {
+    "title": "Facilities and Cleanliness",
+    "positive": true,
+    "based_on": 80,
+    "text": "Rooms are clean and tidy, with comfortable mattresses. The hotel has a new environment, and there's a rooftop area for relaxation.(based on 80 reviews)"
+   },
+   {
+    "title": "Service and Dining",
+    "positive": true,
+    "based_on": 132,
+    "text": "Staff are friendly and provide thoughtful services, assisting with tour arrangements. Breakfast is abundant, delicious, and the restaurant offers a good gastronomic experience(based on 132 reviews)"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 3,
+    "text": "Some customers suggest improving the room’s ventilation and natural light by re-evaluating ground-floor room designs, and addressing the uneven floor near the entrance to enhance safety and comfort.(based on 3 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Public parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: Off-site parking",
+     "Reservations: Not required"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "balloon_pickup": true,
+   "balloon_pickup_note": "열기구 업체 상품의 호텔 픽업 구역에 괴레메 포함(Civitatis·Headout 상품 안내). 업체마다 다르고, 차가 못 들어가는 골목은 가까운 지점에서 픽업 — 예약 시 숙소 이름으로 확인"
+  }
+ }
+}

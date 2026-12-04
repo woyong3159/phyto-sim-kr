@@ -1,0 +1,1105 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/goreme-hotel-detail-123847033/cappadocia-divin-house/",
+ "fetched_at": "2026-12-04T08:10:26+00:00",
+ "hotel_id": "123847033",
+ "name": "Cappadocia Divin House",
+ "star": 2,
+ "address": "İsali - Gaferli - Avcılar, Kantar Sk. No: 4, Goreme, 50180, Türkiye",
+ "zone": "",
+ "lat": 38.647174,
+ "lng": 34.830615,
+ "traffic": "18.6 miles from Nevsehir Kapadokya Airport (straight line distance)",
+ "pois": [
+  {
+   "name": "Hot Air Balloon Cappadocia",
+   "distance": "1550 ft",
+   "walk_m": "470"
+  },
+  {
+   "name": "Light Of Cappadocia Workshop",
+   "distance": "950 ft",
+   "walk_m": "290"
+  },
+  {
+   "name": "cappadocia airport transfer & Shuttle",
+   "distance": "950 ft",
+   "walk_m": "290"
+  },
+  {
+   "name": "Kapadokya ATV ve Vintage Bike Turları",
+   "distance": "1100 ft",
+   "walk_m": "330"
+  },
+  {
+   "name": "Berlin Campingt",
+   "distance": "1650 ft",
+   "walk_m": "510"
+  },
+  {
+   "name": "Atlas Balon",
+   "distance": "1550 ft",
+   "walk_m": "470"
+  },
+  {
+   "name": "Tantan Cappadocia& Private hammam& spa",
+   "distance": "1000 ft",
+   "walk_m": "310"
+  },
+  {
+   "name": "Hattusa Handmade Ceramics",
+   "distance": "1400 ft",
+   "walk_m": "430"
+  },
+  {
+   "name": "Yama-Tur Turizm - Just Cappadocia",
+   "distance": "1500 ft",
+   "walk_m": "450"
+  },
+  {
+   "name": "Vitamin Extreme",
+   "distance": "1350 ft",
+   "walk_m": "410"
+  }
+ ],
+ "rating": {
+  "score": 9.2,
+  "count": 248,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 9.3,
+   "location": 9.1,
+   "service": 9.3,
+   "facilities": 9
+  },
+  "positive_reviews": 241,
+  "negative_reviews": 7,
+  "level": "Great"
+ },
+ "tags": [
+  {
+   "name": "Delicious breakfast",
+   "count": 78,
+   "positive": true
+  },
+  {
+   "name": "Well decorated",
+   "count": 29,
+   "positive": true
+  },
+  {
+   "name": "Offers pick-up/drop-offs",
+   "count": 22,
+   "positive": true
+  },
+  {
+   "name": "Nice bathtub",
+   "count": 15,
+   "positive": true
+  },
+  {
+   "name": "Located downtown",
+   "count": 12,
+   "positive": true
+  },
+  {
+   "name": "Friendly staff",
+   "count": 11,
+   "positive": true
+  },
+  {
+   "name": "Good views",
+   "count": 6,
+   "positive": true
+  },
+  {
+   "name": "Large bathroom",
+   "count": 6,
+   "positive": true
+  }
+ ],
+ "negative_tags": [],
+ "ai_summary": [
+  {
+   "title": "Location",
+   "positive": true,
+   "based_on": null,
+   "text": "Situated in or near Goreme town center, convenient for traveling. Attractions like observation decks and souvenir shops are easily accessible."
+  },
+  {
+   "title": "Room",
+   "positive": true,
+   "based_on": null,
+   "text": "Rooms are spacious, clean and comfortable. Some have unique Cappadocia-style decoration. For instance, rooms are described as large, well-lit and tidy."
+  },
+  {
+   "title": "Breakfast",
+   "positive": true,
+   "based_on": null,
+   "text": "Breakfast is delicious and rich. Many reviews mention the breakfast is tasty and has various options, and some can enjoy it while appreciating the view."
+  },
+  {
+   "title": "Guest Suggestion",
+   "positive": false,
+   "based_on": 7,
+   "text": "Some customers suggest the hotel improve booking and room assignment management, enhance staff communication and problem-solving professionalism, and add more flexible payment options.(based on 7 reviews)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "14:00–24:00",
+  "Check-out": "Before 11:00",
+  "note2": "Front desk hours: [Mon-Sun]08:30–24:00",
+  "note3": "The host or staff will greet you upon arrival",
+  "note4": "Self check-in: Contact the property for instructions on how to obtain the card/keys",
+  "note5": "If you arrive after 00:00 on your check-in day, you'll need to check in at a different address. Details will be provided after booking.",
+  "note6": "The property will provide check-in details after booking",
+  "note7": "If you plan to arrive after 00:00 on your check-in day, contact the property in advance by phone.At the same time, please provide your check-in time, proof of identification"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "Free",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Parking": [
+   {
+    "name": "Parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Street parking",
+     "Location: Off-site parking",
+     "Reservations: Not required"
+    ]
+   }
+  ],
+  "Parking (설명)": [
+   {
+    "name": "Street parking is available Off-site parking. Reservation not needed.",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Transportation": [
+   {
+    "name": "Taxi booking service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Car rentals",
+    "label": "",
+    "icon": "carRental",
+    "info": []
+   },
+   {
+    "name": "Shuttle service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": [
+     "Charges: Fees apply, €15.00 (approx. KRW 21,460) Per person",
+     "Reservations: Required. Contact the hotel at least 3 Day(s) in advance to make a reservation.",
+     "Frequency: every 2 hours 2 times",
+     "Business hours: [Mon - Sun] 00:00-23:59"
+    ]
+   },
+   {
+    "name": "Airport pick-up",
+    "label": "Additional charge",
+    "icon": "pickup",
+    "info": [
+     "Name: Airport shuttle pick-up",
+     "Charges: Fees apply, €15.00 (approx. KRW 21,460) Per person",
+     "Business hours: [Mon - Sun] 00:00-23:59",
+     "Frequency: every 2 hours 2 times",
+     "Reservations: Required. Contact the hotel at least 2 Day(s) in advance to make a reservation."
+    ]
+   },
+   {
+    "name": "Airport drop-off",
+    "label": "Additional charge",
+    "icon": "",
+    "info": [
+     "Name: Airport shuttle drop-off",
+     "Charges: Fees apply, €15.00 (approx. KRW 21,460) Per person",
+     "Business hours: [Mon - Sun] 00:00-23:59",
+     "Frequency: every 2 hours 2 times",
+     "Reservations: Required. Contact the hotel at least 3 Hour(s) in advance to make a reservation."
+    ]
+   }
+  ],
+  "Restaurant": [
+   {
+    "name": "Traditional Complimentary Breakfast",
+    "label": "",
+    "icon": "restaurantline",
+    "info": [
+     "Style: Buffet",
+     "Cuisine: Turkish",
+     "Open for: Breakfast",
+     "Special dietary options: Vegan, Vegetarian",
+     "Ambience: Family-friendly, Modern, Traditional",
+     "Dining options: Property guests only",
+     "Business hours: [Mon - Sun] 08:30-10:30"
+    ]
+   }
+  ],
+  "Business services": [
+   {
+    "name": "Postal service",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Translation tools available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Host welcome service",
+    "label": "",
+    "icon": "",
+    "info": [
+     "Business hours: [Mon - Sun] 08:30-23:59"
+    ]
+   },
+   {
+    "name": "Concierge service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Express check-in and check-out",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Safe at front desk",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Luggage storage",
+    "label": "Free",
+    "icon": "baggage",
+    "info": []
+   },
+   {
+    "name": "Currency exchange",
+    "label": "",
+    "icon": "conversionLine",
+    "info": []
+   },
+   {
+    "name": "Tour and ticket booking service",
+    "label": "",
+    "icon": "polyglot",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Turkish",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "French",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Food & drink": [
+   {
+    "name": "Alcohol-free property",
+    "label": "",
+    "icon": "alcoholForbidden",
+    "info": []
+   },
+   {
+    "name": "Convenience store/kiosk",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Cafe",
+    "label": "",
+    "icon": "coffee",
+    "info": []
+   },
+   {
+    "name": "Halal meals provided",
+    "label": "",
+    "icon": "",
+    "info": [
+     "Location: On site"
+    ]
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "Elevator",
+    "label": "",
+    "icon": "defect",
+    "info": []
+   },
+   {
+    "name": "Ventilation system",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "No smoking in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Garden",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoking area",
+    "label": "",
+    "icon": "smoking",
+    "info": []
+   }
+  ],
+  "Health & wellness": [
+   {
+    "name": "Ski equipment rental",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Horse riding",
+    "label": "Off-site",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ski-in, ski-out resort",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Hiking",
+    "label": "Off-site",
+    "icon": "onfoot",
+    "info": []
+   },
+   {
+    "name": "Skiing",
+    "label": "Off-site",
+    "icon": "skiing",
+    "info": []
+   },
+   {
+    "name": "Yoga session",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Activities": [
+   {
+    "name": "Eco tours",
+    "label": "",
+    "icon": "",
+    "info": [
+     "Location: On site"
+    ]
+   }
+  ],
+  "Cleaning services": [
+   {
+    "name": "Laundry service (off-site)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Clothes dryer",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry detergent",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Dry cleaning",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (on-site)",
+    "label": "Additional charge",
+    "icon": "access",
+    "info": []
+   }
+  ],
+  "Facilities for children": [
+   {
+    "name": "Childcare service",
+    "label": "Additional charge",
+    "icon": "childcaree",
+    "info": [
+     "Charges: Fees apply, €30.00 (approx. KRW 42,920) Per person"
+    ]
+   }
+  ],
+  "Safety & security": [
+   {
+    "name": "CCTV in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "First aid room",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "First aid kit",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Keycard entry system",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire extinguisher",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Security personnel",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Carbon monoxide alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Intruder alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoke detector",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Parking",
+  "Currency exchange",
+  "Luggage storage",
+  "Airport pick-up",
+  "Wi-Fi in public areas",
+  "Skiing",
+  "Horse riding",
+  "Hiking",
+  "Airport drop-off",
+  "Restaurant",
+  "Cafe",
+  "Tour and ticket booking service",
+  "Taxi booking service",
+  "Car rentals",
+  "Smoking area",
+  "Childcare service"
+ ],
+ "rooms": [
+  {
+   "name": "Deluxe Room",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed"
+   ],
+   "max_person": 2,
+   "area": "24m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Minibar",
+    "TV",
+    "Tea bags",
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "Deluxe Queen Room With Jacuzzi",
+   "bed": "1 King bed",
+   "bed_detail": [
+    "1 King bed(2m wide)"
+   ],
+   "max_person": 2,
+   "area": "28m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Bathtub",
+    "Minibar",
+    "TV"
+   ]
+  },
+  {
+   "name": "King Room With Jacuzzi",
+   "bed": "1 King bed",
+   "bed_detail": [
+    "1 King bed(2m wide)"
+   ],
+   "max_person": 2,
+   "area": "34m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Bathtub",
+    "Minibar",
+    "TV"
+   ]
+  },
+  {
+   "name": "Family Room",
+   "bed": "1 King bed and 1 Single bed",
+   "bed_detail": [
+    "1 King bed(2m wide) and 1 Single bed(1m wide)"
+   ],
+   "max_person": 3,
+   "area": "34m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Minibar",
+    "TV",
+    "Tea bags",
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "Deluxe Twin Room",
+   "bed": "2 Single bed",
+   "bed_detail": [
+    "2 Single bed(1m wide)"
+   ],
+   "max_person": 2,
+   "area": "24m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Minibar",
+    "TV",
+    "Tea bags",
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "Queen Room",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed"
+   ],
+   "max_person": 2,
+   "area": "28m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Minibar",
+    "TV",
+    "Tea bags",
+    "Private toilet"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2026-11-08",
+   "stay_month": "2026-11",
+   "rating10": 9.5,
+   "sub": {
+    "ratingAll": 9.5,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Other",
+   "room": "Deluxe Twin Room",
+   "text": "Top notch, to welcoming of guests, the comfortable and large room, breakfast daily  and the friendly staff was a great way to start the day. Cappadocia is a magical place and a shame to miss if visiting Türkiye, Instanbul. Stayed for 4 night.",
+   "text_en": "Top notch, to welcoming of guests, the comfortable and large room, breakfast daily  and the friendly staff was a great way to start the day. Cappadocia is a magical place and a shame to miss if visiting Türkiye, Instanbul. Stayed for 4 night.",
+   "hotel_reply": true,
+   "id": "2166590026"
+  },
+  {
+   "date": "2026-08-22",
+   "stay_month": "2026-08",
+   "rating10": 6,
+   "sub": {
+    "ratingAll": 6,
+    "ratingLocation": 6,
+    "ratingFacility": 6,
+    "ratingService": 6,
+    "ratingRoom": 6
+   },
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Deluxe Queen Room With Jacuzzi",
+   "text": "慎重吧，可以考慮稍微貴一點的酒店。畢竟錢都花了，還是舒服為主，因為格雷梅小鎮也不大，可以走兩步住酒店。這個酒店周圍都是在建的房子。有一説一，這個民宿房間雖然不多，但是一些角落裝飾的挺好看。",
+   "text_en": "Think twice about staying here; it might be worth spending a bit more for a nicer hotel. After all, you're already spending money, so comfort should be a priority. Goreme town isn't that big, so you can easily walk a short distance to another hotel. This hotel is surrounded by construction sites. To be fair, while this guesthouse doesn't have many rooms, some of the corner decorations are quite pretty.",
+   "hotel_reply": true,
+   "id": "2075145209",
+   "text_ko": "신중하게 고려해보세요. 차라리 조금 더 비싼 호텔을 선택하는 게 나을 수도 있습니다. 어차피 돈을 쓰는 건데 편안함이 최고죠. 괴레메 마을이 크지 않아서 조금만 걸으면 호텔에 도착할 수 있어요. 이 호텔 주변은 온통 공사 중인 건물들입니다. 솔직히 말해서 이 민박집은 방은 많지 않지만, 몇몇 구석은 예쁘게 꾸며져 있습니다."
+  },
+  {
+   "date": "2026-08-13",
+   "stay_month": "2026-08",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Deluxe Queen Room With Jacuzzi",
+   "text": "From the moment we walked in we were immediately welcomed. Melissa is especially wonderful, willing to help and gave great recommendations for activities and places to enjoy the view of balloons and more! She also decorated our room for my birthday on short notice which was so thoughtful. The other man who worked at the front desk (I can’t remember his name) was also super kind and helpful-everyone was just so friendly🥰 The hotel is cozy with a very cool, historic decor/vibe. It is next to a mosque so you will hear the call to prayers throughout the day. The breakfast was sufficient and well prepared. The location is great, short enough distance to walk into the center and the hotel is very clean. I would definitely stay here again. You can also see hot air balloons directly from your bedroom window each morning, too! Overall, we really enjoyed our stay here 😊",
+   "text_en": "From the moment we walked in we were immediately welcomed. Melissa is especially wonderful, willing to help and gave great recommendations for activities and places to enjoy the view of balloons and more! She also decorated our room for my birthday on short notice which was so thoughtful. The other man who worked at the front desk (I can’t remember his name) was also super kind and helpful-everyone was just so friendly🥰 The hotel is cozy with a very cool, historic decor/vibe. It is next to a mosque so you will hear the call to prayers throughout the day. The breakfast was sufficient and well prepared. The location is great, short enough distance to walk into the center and the hotel is very clean. I would definitely stay here again. You can also see hot air balloons directly from your bedroom window each morning, too! Overall, we really enjoyed our stay here 😊",
+   "hotel_reply": true,
+   "id": "2061675275"
+  },
+  {
+   "date": "2026-08-08",
+   "stay_month": "2026-08",
+   "rating10": 9,
+   "sub": {
+    "ratingAll": 9,
+    "ratingLocation": 9,
+    "ratingFacility": 9,
+    "ratingService": 9,
+    "ratingRoom": 9
+   },
+   "lang": "zh",
+   "travel_type": "Family",
+   "room": "Family Room",
+   "text": "環境：臨近格雷梅小鎮中心附近，公共交通方便。\n設施：旁邊在蓋房子搞機建，施工聲音影響睡眠。\n服務：服務周到，可以代訂熱氣球和ATM或騎馬，但收費較貴建議貨比三家。",
+   "text_en": "Location: Conveniently located near the center of Goreme town, with easy access to public transport.\nFacilities: There's ongoing construction next door, with building noise affecting sleep.\nService: The service was attentive, and they can book hot air balloons, ATVs, or horseback riding for you, but the prices are a bit high. I'd recommend shopping around for better deals.",
+   "hotel_reply": true,
+   "id": "2055354643",
+   "text_ko": "환경: 괴레메 마을 중심부 근처에 위치하며 대중교통 이용이 편리합니다.\n시설: 옆 건물 공사 소음 때문에 잠을 설쳤습니다.\n서비스: 서비스는 훌륭했고, 열기구 투어, ATV, 승마 등을 예약해 줄 수 있었지만 가격이 비싸니 다른 곳과 비교해 보는 것을 추천합니다."
+  },
+  {
+   "date": "2026-08-04",
+   "stay_month": "2026-08",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Family",
+   "room": "King Room With Jacuzzi",
+   "text": "我們在 Divin House 度過了一段非常愉快的時光！酒店地理位置優越，房間寬敞、乾淨、舒適，裝修也很有卡帕多西亞特色。\n酒店工作人員非常熱情友好，從入住到離店都給予了我們很多幫助。他們還為我們安排了熱氣球、機場接送和其他旅遊活動，整個過程非常專業、方便，讓我們的旅行輕鬆又難忘。\n早餐也非常美味，可以一邊欣賞美景一邊享用。我們真心推薦 Divin House 給所有來卡帕多西亞旅行的朋友，下次一定還會再來！",
+   "text_en": "We had a truly wonderful time at Divin House! The hotel boasts an excellent location, and our room was spacious, clean, and comfortable, with decor that perfectly captured the unique Cappadocian style.\n\nThe staff were incredibly warm and friendly, offering us a great deal of help from check-in to check-out. They also expertly arranged our hot air balloon ride, airport transfers, and other tours, making the entire process professional and convenient. This really made our trip easy and unforgettable.\n\nBreakfast was delicious, and we enjoyed it while admiring the beautiful views. We wholeheartedly recommend Divin House to anyone visiting Cappadocia and we'll definitely be back!",
+   "hotel_reply": true,
+   "id": "2048536759"
+  },
+  {
+   "date": "2026-08-03",
+   "stay_month": "2026-07",
+   "rating10": 9,
+   "sub": {
+    "ratingAll": 9,
+    "ratingLocation": 8,
+    "ratingFacility": 8,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Deluxe Queen Room With Jacuzzi",
+   "text": "The servics was good and helpful as well as friendly. No complaints there. The room was good as well as the breakfast. My only complaint was on the morning of checking out, I had paid for a shuttle to take us to the airport, organised by Divin House. The shuttle was 30 minutes late and barely had space for me and my wife and our luggage. Not a pleasant experience. This is not the fault of Divin House, but perhaps they should rethink the shuttle service they organise for their guests. Besides that, it was a pleasant stay and everyone was friendly.",
+   "text_en": "The servics was good and helpful as well as friendly. No complaints there. The room was good as well as the breakfast. My only complaint was on the morning of checking out, I had paid for a shuttle to take us to the airport, organised by Divin House. The shuttle was 30 minutes late and barely had space for me and my wife and our luggage. Not a pleasant experience. This is not the fault of Divin House, but perhaps they should rethink the shuttle service they organise for their guests. Besides that, it was a pleasant stay and everyone was friendly.",
+   "hotel_reply": true,
+   "id": "2047539546"
+  },
+  {
+   "date": "2026-07-23",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Family",
+   "room": "Deluxe Room",
+   "text": "老闆人很好我記得穩感覺環節很不錯 hot air ballon很好我就很喜歡這個地方和城市早餐還可以嘻嘻嘻嘻的",
+   "text_en": "The owner was really nice, I remember feeling very secure. The hot air balloon experience was great, I really liked this place and the city. Breakfast was okay, hehehe.",
+   "hotel_reply": true,
+   "id": "2032523939",
+   "text_ko": "사장님이 정말 친절하셨고, 기억에 남는 경험을 했습니다. 열기구도 좋았고, 이 장소와 도시가 정말 마음에 들어요. 아침 식사도 괜찮았어요 ㅋㅋㅋ"
+  },
+  {
+   "date": "2026-07-23",
+   "stay_month": "2026-07",
+   "rating10": 5,
+   "sub": {
+    "ratingAll": 5,
+    "ratingLocation": 6,
+    "ratingFacility": 2,
+    "ratingService": 2,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Deluxe Queen Room With Jacuzzi",
+   "text": "The hotel was very clean, and the housekeeping staff did an excellent job. Unfortunately, the rest of my experience was extremely disappointing.\n\nOne of the main reasons I booked this hotel was to relax after long days of touring Cappadocia. The room had Netflix on the television and a jacuzzi directly beside it, which sounded perfect. However, the television volume was permanently limited to level six. If the air conditioner was running, I could not hear the television. If the jacuzzi jets were turned on, I could not hear it then either. When I reported the problem, I was told it was because of “hotel mode” and that nothing could be done that day.\n\nThe biggest issue occurred on the final day of my stay. I was told that I had to leave my original room because another guest was checking in. The hotel blamed its booking system, but this was not my mistake and should not have become my inconvenience.\n\nI was required to pack my entire suitcase, gather all of my toiletries and personal belongings, and move everything down another floor in the middle of the day. I could easily have been away on a tour when they requested this. Expecting a paying guest to interrupt their day, repack everything and relocate because of the hotel’s booking arrangements was incredibly inconsiderate.\n\nThe replacement room was noticeably smaller, had a smaller bed and had a bathroom so cramped that the door could not fully open because it hit the sink. The owner repeatedly argued that the rooms and beds were exactly the same size, but from my experience of staying in both rooms, they clearly were not. The second room did not provide the same space, comfort or room type that I had originally booked and paid for.\n\nWhen I questioned the situation, the owner replied, “I’m the boss” and “I’m coming to the hotel.” Shortly afterward, he came to my room and knocked on the door. As a solo female traveller, having an unfamiliar man announce that he was coming and then request access at my hotel-room door made me feel extremely uncomfortable and intimidated. This was not an appropriate or professional way to handle a guest complaint.\n\nThe hotel also arranges tours, but payment is accepted only in cash. As an American traveller, withdrawing money from an ATM in Turkey cost me approximately $20 each time—around $10 in local ATM charges and another $10 from my American bank. Having no card-payment option for the tours created an additional and unnecessary expense.",
+   "text_en": "The hotel was very clean, and the housekeeping staff did an excellent job. Unfortunately, the rest of my experience was extremely disappointing.\n\nOne of the main reasons I booked this hotel was to relax after long days of touring Cappadocia. The room had Netflix on the television and a jacuzzi directly beside it, which sounded perfect. However, the television volume was permanently limited to level six. If the air conditioner was running, I could not hear the television. If the jacuzzi jets were turned on, I could not hear it then either. When I reported the problem, I was told it was because of “hotel mode” and that nothing could be done that day.\n\nThe biggest issue occurred on the final day of my stay. I was told that I had to leave my original room because another guest was checking in. The hotel blamed its booking system, but this was not my mistake and should not have become my inconvenience.\n\nI was required to pack my entire suitcase, gather all of my toiletries and personal belongings, and move everything down another floor in the middle of the day. I could easily have been away on a tour when they requested this. Expecting a paying guest to interrupt their day, repack everything and relocate because of the hotel’s booking arrangements was incredibly inconsiderate.\n\nThe replacement room was noticeably smaller, had a smaller bed and had a bathroom so cramped that the door could not fully open because it hit the sink. The owner repeatedly argued that the rooms and beds were exactly the same size, but from my experience of staying in both rooms, they clearly were not. The second room did not provide the same space, comfort or room type that I had originally booked and paid for.\n\nWhen I questioned the situation, the owner replied, “I’m the boss” and “I’m coming to the hotel.” Shortly afterward, he came to my room and knocked on the door. As a solo female traveller, having an unfamiliar man announce that he was coming and then request access at my hotel-room door made me feel extremely uncomfortable and intimidated. This was not an appropriate or professional way to handle a guest complaint.\n\nThe hotel also arranges tours, but payment is accepted only in cash. As an American traveller, withdrawing money from an ATM in Turkey cost me approximately $20 each time—around $10 in local ATM charges and another $10 from my American bank. Having no card-payment option for the tours created an additional and unnecessary expense.",
+   "hotel_reply": true,
+   "id": "2033446007"
+  },
+  {
+   "date": "2026-07-13",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Deluxe Room",
+   "text": "3樓的房間很大，但是房間的香薰味道非常奇怪，説不上來的感覺，香薰放在衞生間裏，把衞生間的門關上會好很多，暈香味的人應該會比較介意，酒店地理位置還行，停車就是停在酒店門口的路邊。",
+   "text_en": "The room on the 3rd floor was very spacious, but the air freshener had a really strange, indescribable scent. It was in the bathroom, and closing the bathroom door helped a lot. People sensitive to strong smells might find it quite bothersome. The hotel's location is decent, and parking is just on the street right in front of the hotel.",
+   "hotel_reply": true,
+   "id": "2019658661",
+   "text_ko": "3층 객실은 넓었는데, 방향제 향이 좀 독특했어요. 말로 표현하기 힘든 향이었고, 화장실 안에 방향제가 있었는데 문을 닫으니 좀 나아졌어요. 향에 민감하신 분들은 싫어하실 수도 있을 것 같아요. 호텔 위치는 괜찮았고, 주차는 호텔 문 앞 길가에 하면 됐어요."
+  },
+  {
+   "date": "2026-06-25",
+   "stay_month": "2026-06",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Deluxe Room",
+   "text": "I was very sceptical at first, but oh was I wrong. An absolutely wonderful authentic stay. The decoration has made it feel like I’m somewhere really cultural, enriching the whole Cappadocia experience! Though I would probably appreciate if the doors were more soundproof. I was right next to the reception and could basically hear anything, but it was luckily quiet at night. The breakfast was absolutely delicious and the lady preparing it was very kind. Not to mention how the other staff were very friendly. I will definitely be coming back! Recommend 100%",
+   "text_en": "I was very sceptical at first, but oh was I wrong. An absolutely wonderful authentic stay. The decoration has made it feel like I’m somewhere really cultural, enriching the whole Cappadocia experience! Though I would probably appreciate if the doors were more soundproof. I was right next to the reception and could basically hear anything, but it was luckily quiet at night. The breakfast was absolutely delicious and the lady preparing it was very kind. Not to mention how the other staff were very friendly. I will definitely be coming back! Recommend 100%",
+   "hotel_reply": true,
+   "id": "1998020986"
+  },
+  {
+   "id": "2003614689",
+   "date": "2026-06-30",
+   "stay_month": "2026-06",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Solo traveler",
+   "room": "Deluxe Room",
+   "text": "房間乾淨整潔 位置優越 服務到位 老闆人很好 早餐也nice非常推薦",
+   "text_en": "The room was clean and tidy, the location was excellent, and the service was on point. The owner was very nice and the breakfast was great too. Highly recommend!",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1999261085",
+   "date": "2026-06-26",
+   "stay_month": "2026-06",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Deluxe Room",
+   "text": "Great and very happy I enjoyed staying here; the hotel is excellent, and the service was perfect.",
+   "text_en": "Great and very happy I enjoyed staying here; the hotel is excellent, and the service was perfect.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1987319627",
+   "date": "2026-06-17",
+   "stay_month": "2026-06",
+   "rating10": 9.7,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Deluxe Room",
+   "text": "酒店在格雷梅小鎮，出行很方便\n整店裝修十分有特色！\n早餐味道十分正宗 給人很好的體驗，\n住了兩個晚上 讓人流連忘返",
+   "text_en": "The hotel is located in Göreme, making it very convenient for getting around. The entire hotel has a very unique design! The breakfast was authentic and a great experience. I stayed for two nights and it was truly unforgettable.",
+   "text_ko": "호텔은 괴레메 마을에 있어서 이동하기 매우 편리했어요. 호텔 전체 인테리어가 정말 독특하고 멋졌습니다! 조식도 아주 맛있고 제대로 된 현지 음식이라 정말 좋은 경험이었어요. 이틀 밤을 묵었는데, 너무 좋아서 떠나기 아쉬웠습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1984797139",
+   "date": "2026-06-14",
+   "stay_month": "2026-06",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Deluxe Queen Room With Jacuzzi",
+   "text": "非常好的前台，我們到了很晚還在前台等着，很安靜，當然越高越能看，機場接送大概12歐左右，房子很完美，下次還來住",
+   "text_en": "Excellent front desk service! They waited for us even though we arrived very late. It's a quiet place, and the higher floors offer great views, as expected. The airport transfer was around 12 Euros. The room was perfect, and I'd definitely stay here again.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2184000640",
+   "date": "2026-11-23",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Deluxe Room",
+   "text": "Honestly, it was a perfect stay.\nThe staff was welcoming and helpful, the room and amenities were in top shape, the hotel was beautiful and well located. Wifi worked great.  \nThe staff was not super knowledgeable on hikes and sharing information tailored to \"off-the-beaten track\" kind of tourists (hikes, restaurant)... Maybe because of this 9/10 instead of 10/10, but I would definitely recommend this place.",
+   "text_en": "Honestly, it was a perfect stay.\nThe staff was welcoming and helpful, the room and amenities were in top shape, the hotel was beautiful and well located. Wifi worked great.  \nThe staff was not super knowledgeable on hikes and sharing information tailored to \"off-the-beaten track\" kind of tourists (hikes, restaurant)... Maybe because of this 9/10 instead of 10/10, but I would definitely recommend this place.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2005158801",
+   "date": "2026-07-01",
+   "stay_month": "2026-06",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "1인 여행자",
+   "room": "디럭스 룸",
+   "text": "房間很豪華，設施齊全，老闆熱情友善！\n可以寄存行李，離市區步行幾分鐘就到。",
+   "text_en": "",
+   "text_ko": "방이 정말 럭셔리하고 시설도 완벽하게 갖춰져 있어요. 사장님도 친절하시고요! 짐 보관도 가능하고 시내까지 걸어서 몇 분이면 갈 수 있어서 편리했어요.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1942492661",
+   "date": "2026-05-09",
+   "stay_month": "2026-05",
+   "rating10": 9.2,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "친구와 여행",
+   "room": "디럭스 룸",
+   "text": "卡帕多奇亞真的太美了。這裏的風景集合了西北的草原和戈壁灘和喀斯特地貌，川西的雪山，新疆的湖泊。下次還會帶父母來。\n關於酒店本身，我覺得這個價格和服務衞生匹配的，整體比較乾淨，然後早餐也管飽，每天可以打掃衞生。前台每天都會打招呼問過的如何，習慣嗎，還是比較熱情。還可以前台定接機，15歐元。如果回去送機可以在外面旅遊社預訂，一般衹要10到12歐元，但是15歐元不算很貴。我在**看了送機也要一個車260人民幣，所以2個人以內可以定接機，超過2個直接**接機，200多就是很不錯的價格。\n我們5月份來的，晝夜温差很大，白天很熱穿短袖，但是晚上很冷，所以酒店還有暖氣開着的，上半夜很挺熱的。但是早上出門追熱氣球，真的冷死，毛衣➕羽絨服➕圍巾才可以。\n唯一不足的一點衹有被子確實質地比較粗糙，個人覺得不是很柔軟。",
+   "text_en": "",
+   "text_ko": "카파도키아는 정말 아름다웠어요. 이곳의 풍경은 중국 서북부의 초원과 고비 사막, 카르스트 지형, 쓰촨 서부의 설산, 신장의 호수가 어우러진 곳 같아요. 다음번에는 부모님을 모시고 꼭 다시 올 거예요.\n\n호텔 자체에 대해서는 가격과 서비스, 위생이 잘 맞았다고 생각해요. 전반적으로 깨끗했고, 조식도 든든하게 먹을 수 있었고, 매일 청소도 해주더라고요. 프런트 직원들은 매일 아침 인사를 건네며 불편한 점은 없는지 물어봐 줬는데, 비교적 친절했어요. 프런트에서 픽업 서비스를 15유로에 예약할 수도 있어요. 공항 샌딩 서비스는 외부 여행사에서 예약하면 보통 10~12유로인데, 15유로도 그렇게 비싼 편은 아니에요. 씨트립에서 확인해보니 샌딩 서비스가 차량당 260위안(한화 약 4만 8천 원)이더라고요. 그래서 2명 이하라면 픽업 서비스를 예약하고, 2명 이상이면 씨트립 픽업 서비스를 이용하는 것이 좋은데, 200위안대면 아주 좋은 가격이라고 할 수 있어요.\n\n저희는 5월에 방문했는데, 낮과 밤의 기온차가 정말 컸어요. 낮은 반팔을 입을 정도로 더웠지만, 밤에는 매우 추웠고, 호텔에는 난방이 켜져 있어서 새벽까지는 아주 따뜻했어요. 하지만 아침에 열기구를 타러 나갈 때는 정말 추워 죽는 줄 알았어요. 스웨터에 패딩, 목도리는 필수였답니다.\n\n유일한 단점은 이불의 촉감이 거칠어서 개인적으로는 그다지 부드럽지 않다는 점이었어요.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2115609363",
+   "date": "2026-09-26",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "1인 여행자",
+   "room": "디럭스 트윈룸",
+   "text": "這房子設計很漂亮，非常有美感，且店員很好，能幫訂熱氣球和老爺車，機場接送，算很不錯了！且房間還挺大的，離小鎮中心非常近！很方便，是本次最滿意的酒店了！早餐也好吃！",
+   "text_en": "",
+   "text_ko": "이 숙소는 디자인이 정말 아름답고, 직원분들도 너무 친절해서 열기구와 클래식 카 예약, 공항 픽업까지 다 도와주셨어요. 정말 훌륭합니다! 방도 꽤 넓고 마을 중심가와도 아주 가까워서 편리했어요. 이번 여행에서 가장 만족스러웠던 호텔이에요! 조식도 맛있었습니다!",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1858489831",
+   "date": "2026-02-26",
+   "stay_month": "2026-02",
+   "rating10": 9.7,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "1인 여행자",
+   "room": "디럭스 룸",
+   "text": "位置很方便，去巴士站幾分鐘。酒店很漂亮，早餐也比較豐富，房間很大。缺點是沒有電梯，洗手間地面非常滑，我摔倒了",
+   "text_en": "",
+   "text_ko": "위치가 좋고, 버스 정류장까지 몇 분밖에 안 걸립니다. 호텔은 정말 예쁘고 아침 식사도 꽤 다양하며 방도 넓어요. 단점은 엘리베이터가 없고 화장실 바닥이 너무 미끄러워서 넘어졌다는 점입니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1839027001",
+   "date": "2026-02-08",
+   "stay_month": "2026-02",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "커플",
+   "room": "디럭스 룸",
+   "text": "酒店位於格雷梅小鎮中心位置，出門步行5分鐘可以到達商業街，酒店房間大且安靜，提供冰箱浴巾紅茶咖啡等，性價比很高\n服務：老闆非常熱情，早上由於到店比較早，聯繫老闆開門寄存行李，老闆白天發微信告知有空房間可以立即為我辦理入住\n設施：酒店環境非常好，設施很新，浴室非常大\n服務：早餐種類多樣且都是現做，有多種主食小食飲品選擇",
+   "text_en": "",
+   "text_ko": "호텔은 괴레메 시내 중심에 위치해 있어 도보 5분 거리에 상업 지구가 있습니다. 객실은 넓고 조용하며 냉장고, 수건, 홍차, 커피 등이 제공되어 가성비가 매우 좋습니다.\n\n서비스: 사장님이 매우 친절하십니다. 아침에 일찍 도착해서 사장님께 연락하여 문을 열고 짐을 맡겼는데, 사장님이 낮에 문자로 빈방이 있으니 바로 체크인해 드릴 수 있다고 알려주셨습니다.\n\n시설: 호텔 환경이 매우 좋고 시설도 새것 같으며 욕실이 매우 넓습니다.\n\n서비스: 조식은 종류가 다양하고 모두 즉석에서 만들어지며, 여러 가지 주식, 간식, 음료를 선택할 수 있습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1836923421",
+   "date": "2026-02-05",
+   "stay_month": "2026-02",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "가족 단위",
+   "room": "패밀리룸",
+   "text": "房間挺寬敞的，乾淨衞生。老闆也很熱情，早餐也不錯，種類挺多的。格雷梅小鎮走路過去大概5分鐘。很方便。",
+   "text_en": "",
+   "text_ko": "방이 넓고 깨끗했습니다. 사장님도 친절하시고, 아침 식사도 종류가 많아서 좋았습니다. 괴레메 시내까지는 걸어서 5분 정도 걸려서 편리했습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1989899300",
+   "date": "2026-06-19",
+   "stay_month": "2026-05",
+   "rating10": 9.5,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "커플",
+   "room": "디럭스 룸",
+   "text": "位置不錯，酒店外走幾步就能看到熱氣球，去市中心商業街也衹要步行7分鐘。\n酒店早餐很好吃，也可以看到熱氣球。\n美中不足是廁所規劃有點問題，沖涼區的水濺到幹區後，沒有下水洞流出去，造成積水問題，但不知道是衹有我這間有這個問題，還是每間都有。\n整體還是不錯的。",
+   "text_en": "",
+   "text_ko": "위치가 정말 좋아요. 호텔 바로 밖에서 열기구를 볼 수 있고, 시내 중심가 상업지구까지는 도보로 7분밖에 안 걸려요. 호텔 조식도 맛있었고, 식사하면서도 열기구를 볼 수 있었어요. 아쉬운 점은 화장실 설계가 좀 이상했어요. 샤워 공간에서 물이 튀면 건조한 공간으로 흘러나가고 배수구가 없어서 물이 고이더라고요. 이게 제 방만 그런 건지, 아니면 모든 방이 그런 건지는 모르겠어요. 그래도 전체적으로는 만족스러웠습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1788262193",
+   "date": "2025-12-21",
+   "stay_month": "2025-12",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "친구와 여행",
+   "room": "디럭스 트윈룸",
+   "text": "房間很不錯，有配備空調暖氣！老闆還幫我把行李箱搬上樓，第二天退房的時候還特意上來幫我搬下去！真的非常好的老闆！",
+   "text_en": "",
+   "text_ko": "방이 정말 좋았고, 에어컨이랑 난방도 잘 나왔어요! 사장님께서 제 캐리어도 직접 위층으로 옮겨주셨고, 다음날 체크아웃할 때도 특별히 올라오셔서 다시 내려주셨어요! 정말 친절한 사장님이세요!",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1823161183",
+   "date": "2026-01-23",
+   "stay_month": "2026-01",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "커플",
+   "room": "디럭스 룸",
+   "text": "房間很乾凈\n\n酒店人員很友善\n\n環境：很好\n🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂",
+   "text_en": "",
+   "text_ko": "방이 매우 깨끗합니다.\n직원들이 정말 친절합니다.\n환경도 아주 좋습니다. 🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1718902803",
+   "date": "2025-10-21",
+   "stay_month": "2025-10",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "커플",
+   "room": "디럭스 더블룸",
+   "text": "깨끗하고, 넓습니다. 조식도 훌륭하고, 안내도 친절하며, 공항픽업, 합리적인 투어가격으로 예약까지 완벽합니다. 머무는 동안 행복했어요.",
+   "text_en": "",
+   "text_ko": "깨끗하고, 넓습니다. 조식도 훌륭하고, 안내도 친절하며, 공항픽업, 합리적인 투어가격으로 예약까지 완벽합니다. 머무는 동안 행복했어요.",
+   "hotel_reply": true,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From KRW 57,983",
+  "currency": "KRW",
+  "amount": 57983.0
+ },
+ "review_pages": [
+  {
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-123847033/cappadocia-divin-house/review.html",
+   "fetched_at": "2026-12-04T08:22:24+00:00",
+   "added": 5
+  },
+  {
+   "url": "https://kr.trip.com/hotels/goreme-hotel-detail-123847033/cappadocia-divin-house/review.html",
+   "fetched_at": "2026-12-04T08:22:30+00:00",
+   "added": 10
+  }
+ ]
+}

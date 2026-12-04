@@ -1,0 +1,309 @@
+{
+ "id": "C-holiday-inn-kayseri-duvenonu-by-ihg",
+ "segment": "C",
+ "name": "Holiday Inn KAYSERI - DUVENONU by IHG",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Osman Kavuncu Cad, Gevhernesibe, Kenarcık Sk. No2, Kocasinan, Kayseri, Kayseri Province, 38090, Türkiye",
+ "coord": [
+  38.721579,
+  35.479772
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/kayseri-hotel-detail-8991817/holiday-inn-kayseri-duvenonu-by-ihg/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.3,
+   "scale": 10,
+   "count": 62,
+   "categories": {
+    "cleanliness": 9.4,
+    "location": 9.3,
+    "service": 9.4,
+    "facilities": 9.1
+   },
+   "positive_reviews": 62,
+   "negative_reviews": null,
+   "url": "https://www.trip.com/hotels/kayseri-hotel-detail-8991817/holiday-inn-kayseri-duvenonu-by-ihg/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Standard Room",
+   "bed_text": null,
+   "area": "25m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Queen Room",
+   "bed_text": "1 Queen bed",
+   "area": "25m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Premium King Room",
+   "bed_text": "1 King bed",
+   "area": "27m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Premium King Room with Mountain View",
+   "bed_text": "1 King bed",
+   "area": "27m²",
+   "window": "Has window"
+  },
+  {
+   "name": "King Suite with Mountain View-Non-Smoking",
+   "bed_text": "1 King bed",
+   "area": null,
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Room, 2 Single Beds, Non Smoking",
+   "bed_text": "2 Single bed",
+   "area": "25m²",
+   "window": "Has window"
+  },
+  {
+   "name": "2 Single Bed Standard Room Smoking",
+   "bed_text": "2 Single bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Standard King Room-Smoking",
+   "bed_text": "1 King bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Standard Room with Double Bed-Non-Smoking",
+   "bed_text": "1 Double bed",
+   "area": "23m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Queen Room-Non-Smoking",
+   "bed_text": "1 Queen bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Standard King Room-Non-Smoking",
+   "bed_text": "1 King bed",
+   "area": null,
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 89.0,
+    "currency": "USD",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/kayseri-hotel-detail-8991817/holiday-inn-kayseri-duvenonu-by-ihg/",
+    "note": "From US$89"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "private_bathroom": true,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Private (exclusively for guests) is available On-site parking. Reservation not needed.",
+   "type": "free_onsite",
+   "walk_m": 0,
+   "fee_krw_per_night": 0,
+   "reservation": "not_needed"
+  },
+  "key_spot_m": 21459,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 8,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-04-29] service & facilities: 4/5 – very reliable and clean",
+    "[2026-05-04] very good very good very clean"
+   ]
+  },
+  "loc.food": {
+   "pos": 12,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-04-29] location: 5/5 – absolutely perfect and easy to find",
+    "[2025-12-14] the hotel staff were friendly, and the breakfast restaurant on the rooftop floor was great"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 7,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-14] the hotel staff were friendly, and the breakfast restaurant on the rooftop floor was great",
+    "[2026-05-13] excellent service"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 7,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-06-22] breakfast was also superb, with delicious bread and a great variety of fresh fruit",
+    "[2025-12-14] the hotel staff were friendly, and the breakfast restaurant on the rooftop floor was great"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 9,
+  "winter_count": 1,
+  "skipped_older": 14,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "zh": 1,
+   "en": 5,
+   "ko": 3
+  },
+  "read_as": {
+   "en": 7,
+   "ko": 2
+  },
+  "tags_used": [
+   "Great location(16건→5)→loc.food",
+   "Clean and tidy(13건→5)→clean.room",
+   "Great service(10건→5)→staff.friendliness",
+   "Delicious breakfast(7건→5)→amen.breakfast",
+   "Convenient location(5건→5)→loc.food"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "6.9 km from Kayseri Erkilet Airport, approx. 15 mins by car",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "11:30–12:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [
+   "sauna"
+  ],
+  "pois": [
+   {
+    "name": "Karum Plaza",
+    "distance": "130m",
+    "walk_m": "130"
+   },
+   {
+    "name": "Elit Cicekcilik",
+    "distance": "240m",
+    "walk_m": "240"
+   },
+   {
+    "name": "Akkaş İş Hanı",
+    "distance": "390m",
+    "walk_m": "390"
+   },
+   {
+    "name": "Kayseri meydan",
+    "distance": "330m",
+    "walk_m": "330"
+   },
+   {
+    "name": "Gülük Hamamı",
+    "distance": "410m",
+    "walk_m": "410"
+   },
+   {
+    "name": "Çat Kapı Sahne",
+    "distance": "420m",
+    "walk_m": "420"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Location",
+    "positive": true,
+    "based_on": 17,
+    "text": "The hotel is centrally located, making it easy to access various attractions and the airport. Guests appreciate its proximity to shopping areas and its convenience for short stays or late arrivals.(based on 17 reviews)"
+   },
+   {
+    "title": "Cleanliness",
+    "positive": true,
+    "based_on": 12,
+    "text": "Numerous guests commend the hotel for its cleanliness, with rooms described as very clean and comfortable. The non-smoking rooms have a pleasant scent, contributing to a positive stay experience.(based on 12 reviews)"
+   },
+   {
+    "title": "Breakfast",
+    "positive": true,
+    "based_on": 7,
+    "text": "Guests frequently praise the breakfast offerings, especially the fresh fruit and variety of selections. The rooftop breakfast area provides a scenic view, enhancing the dining experience.(based on 7 reviews)"
+   },
+   {
+    "title": "Service Quality",
+    "positive": true,
+    "based_on": 10,
+    "text": "The hotel's service is highlighted as professional and welcoming, with staff described as polite and attentive. Positive interactions are noted at check-in and throughout the stay.(based on 10 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Private parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Private (exclusively for guests)",
+     "Location: On-site parking",
+     "Reservations: Not required"
+    ]
+   },
+   {
+    "name": "Car charging facilities",
+    "label": "",
+    "icon": "carChargingStation",
+    "info": []
+   },
+   {
+    "name": "Valet parking",
+    "label": "Free",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 15,
+   "airport_mode": "렌터카, 시내→카이세리 공항 EST(공항이 시내 북쪽 약 5~10km)",
+   "snow_access": "moderate",
+   "snow_access_note": "숙소 자체는 시내 평지. 대신 스키장까지 산악도로 약 30~40분(문화관광부: 시내→스키장 30분)을 12/30·12/31 두 번 올라가야 함. 도로는 혹한기에도 개방 유지(Hürriyet), 폭설 직후 체인 가능"
+  },
+  "character": [
+   "카이세리 시내(스키장까지 차로 30~40분)"
+  ],
+  "area": "Kayseri 시내"
+ }
+}

@@ -1,0 +1,523 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/hacilar-1-hotel-detail-21851412/amalia-hotel-all-inclusive/",
+ "fetched_at": "2026-12-04T08:11:44+00:00",
+ "hotel_id": "21851412",
+ "name": "X Mountain Lodge Erciyes",
+ "star": 3,
+ "address": "Erciyes Kis Turizm Merkezi, Erciyes, Hacilar, 38200, Türkiye",
+ "zone": "",
+ "lat": 38.592367,
+ "lng": 35.462099,
+ "traffic": "12 miles from Kayseri Erkilet Airport (straight line distance)",
+ "pois": [],
+ "rating": {
+  "score": 8.4,
+  "count": 12,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 8.4,
+   "location": 8.4,
+   "service": 8.4,
+   "facilities": 8.4
+  },
+  "positive_reviews": 10,
+  "negative_reviews": 2,
+  "level": "Very good"
+ },
+ "tags": [],
+ "negative_tags": [],
+ "ai_summary": [],
+ "checkin_policy": {
+  "Check-in": "After 14:00",
+  "Check-out": "Before 12:00",
+  "note2": "Front desk hours: 24/7"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "Free",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Parking": [
+   {
+    "name": "Private parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Private (exclusively for guests)",
+     "Location: On-site parking",
+     "Reservations: Not required"
+    ]
+   }
+  ],
+  "Parking (설명)": [
+   {
+    "name": "Private (exclusively for guests) is available On-site parking. Reservation not needed.",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Concierge service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Safe at front desk",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Luggage storage",
+    "label": "",
+    "icon": "baggage",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Turkish",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "French",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Russian",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "German",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Food & drink": [
+   {
+    "name": "Alcohol-free rooms (on request)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Lobby bar",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Halal meals provided",
+    "label": "",
+    "icon": "",
+    "info": [
+     "Location: On site"
+    ]
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "Garden",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoking area",
+    "label": "",
+    "icon": "smoking",
+    "info": []
+   },
+   {
+    "name": "Library",
+    "label": "",
+    "icon": "library",
+    "info": []
+   }
+  ],
+  "Health & wellness": [
+   {
+    "name": "Sauna",
+    "label": "",
+    "icon": "sauna",
+    "info": []
+   },
+   {
+    "name": "Turkish bath (Hammam)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ski gear storage",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ski lessons",
+    "label": "Off-site",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Skiing",
+    "label": "Off-site",
+    "icon": "skiing",
+    "info": []
+   }
+  ],
+  "Cleaning services": [
+   {
+    "name": "Clothes dryer",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (on-site)",
+    "label": "",
+    "icon": "access",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Skiing",
+  "Sauna",
+  "Private parking",
+  "Luggage storage",
+  "Library",
+  "Wi-Fi in public areas"
+ ],
+ "rooms": [
+  {
+   "name": "Standard Room",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed"
+   ],
+   "max_person": 2,
+   "area": "20m²",
+   "window": null,
+   "facilities": [
+    "Refrigerator",
+    "Minibar",
+    "TV",
+    "Satellite channels",
+    "Telephone"
+   ]
+  },
+  {
+   "name": "Junior Deluxe Room",
+   "bed": "1 Double bed and 1 Single bed",
+   "bed_detail": [
+    "1 Double bed and 1 Single bed"
+   ],
+   "max_person": 3,
+   "area": "18m²",
+   "window": null,
+   "facilities": [
+    "Refrigerator",
+    "Minibar",
+    "TV",
+    "Satellite channels",
+    "Telephone"
+   ]
+  },
+  {
+   "name": "Family Quadruple Room",
+   "bed": "1 Bunk bed or 1 Double bed",
+   "bed_detail": [
+    "1 Bunk bed or 1 Double bed"
+   ],
+   "max_person": 4,
+   "area": "30m²",
+   "window": null,
+   "facilities": [
+    "Refrigerator",
+    "Minibar",
+    "TV",
+    "Satellite channels",
+    "Telephone"
+   ]
+  },
+  {
+   "name": "Family Triple Room",
+   "bed": "1 Bunk bed or 1 Double bed",
+   "bed_detail": [
+    "1 Bunk bed or 1 Double bed"
+   ],
+   "max_person": 3,
+   "area": "30m²",
+   "window": null,
+   "facilities": [
+    "Refrigerator",
+    "Minibar",
+    "TV",
+    "Satellite channels",
+    "Telephone"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2024-02-29",
+   "stay_month": "2024-02",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "",
+   "text": "My family and I had a wonderful winter experience at this hotel! It was our first visit to Turkey and we loved it in X mountain lodge. The hotel is very cozy, with clean and cute rooms, the staff is professional and we had great communication. If you are looking for a place to rest, relax and enjoy various winter activities, I highly recommend this hotel!🙌🏻",
+   "text_en": "My family and I had a wonderful winter experience at this hotel! It was our first visit to Turkey and we loved it in X mountain lodge. The hotel is very cozy, with clean and cute rooms, the staff is professional and we had great communication. If you are looking for a place to rest, relax and enjoy various winter activities, I highly recommend this hotel!🙌🏻",
+   "hotel_reply": false,
+   "id": "1832989563"
+  },
+  {
+   "date": "2024-02-29",
+   "stay_month": "2024-02",
+   "rating10": 8,
+   "sub": {
+    "ratingAll": 8,
+    "ratingLocation": 8,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 8
+   },
+   "lang": "en",
+   "travel_type": "Other",
+   "room": "",
+   "text": "I was with my wife and child on a winter holiday.  First we were in Cappadocia, and then we continued the trip on Erciyes mountain.  We needed something simple, not far away from the airport and the city. It’s only one and a half hour from Cappadocia (this is important if you plan to visit there).  We liked the thing that in room is bunk bed, and we had beautiful mountain view.  Thanks to the hotel staff, they organised us transfer to the city one day, and to the airport the last day,  and price for that also was good!",
+   "text_en": "I was with my wife and child on a winter holiday.  First we were in Cappadocia, and then we continued the trip on Erciyes mountain.  We needed something simple, not far away from the airport and the city. It’s only one and a half hour from Cappadocia (this is important if you plan to visit there).  We liked the thing that in room is bunk bed, and we had beautiful mountain view.  Thanks to the hotel staff, they organised us transfer to the city one day, and to the airport the last day,  and price for that also was good!",
+   "hotel_reply": false,
+   "id": "1053621009"
+  },
+  {
+   "date": "2024-02-29",
+   "stay_month": "2024-02",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "",
+   "text": "It is very cute, confortable and friendly hotel. You can enjoy in perfect winter view, warm athmosfere and delicios food. They have clean rooms, offer you many activites and high level service. Especially staff with very friendly and  professional approach. If you want to discover Türkiye in wintertime, this is ihe right place for you!",
+   "text_en": "It is very cute, confortable and friendly hotel. You can enjoy in perfect winter view, warm athmosfere and delicios food. They have clean rooms, offer you many activites and high level service. Especially staff with very friendly and  professional approach. If you want to discover Türkiye in wintertime, this is ihe right place for you!",
+   "hotel_reply": false,
+   "id": "1053560737"
+  },
+  {
+   "date": "2024-02-29",
+   "stay_month": "2024-02",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "",
+   "text": "price-quality ratio is more than excellent! You have 3 meals, soft drinks included, only you pay for alcohol. Wifi is free and working good!  We liked the sweets specially and they also makes pancakes or omelette for the breakfast time, so food is fresh and tasty.  We bought skii-pass (it was around 400 lira) for 50 ways.  Also they have the place for keeping the skii equipment.  The people who are working in there they are professional. I’m very satisfied!",
+   "text_en": "price-quality ratio is more than excellent! You have 3 meals, soft drinks included, only you pay for alcohol. Wifi is free and working good!  We liked the sweets specially and they also makes pancakes or omelette for the breakfast time, so food is fresh and tasty.  We bought skii-pass (it was around 400 lira) for 50 ways.  Also they have the place for keeping the skii equipment.  The people who are working in there they are professional. I’m very satisfied!",
+   "hotel_reply": false,
+   "id": "1053548055"
+  },
+  {
+   "date": "2024-02-29",
+   "stay_month": "2024-02",
+   "rating10": 2,
+   "sub": {
+    "ratingAll": 2,
+    "ratingLocation": 2,
+    "ratingFacility": 2,
+    "ratingService": 2,
+    "ratingRoom": 2
+   },
+   "lang": "tr",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Otel ve hizmetleri çok kötü.Odalar küçük ve özellikle yastıklar çok rahatsız.Verilen hizmette çok büyük eksiklikler var.Personel kaba ve bir şey rica edildiğinde size hak ettiğiniz saygıyı, davranışı göstermiyorlar.Yemekler taze değil ve hazır.Özellikle çocuklu aileler yedirecek bir şey bulamıyor veya soğuk yemek yemek zorunda kalıyorlar.Kaldığımız günlerden birinde yemek yapılırken tüm otel duman altında kaldı, rahatsızlığımızı dile getirdiğimizde yapılacak bir şey olmadığını söylediler.Personeller saygısızlık ötesi son akşamımızda beni ve arkadaşlarımı otelin çok ihtiyacı olduğunu söyleyerek zorla bir masaya toplayıp otel adına güzel yorumlar yazmaya zorladılar.Sonra hepimizin yorumunu göndermeden önce kontrol edip,detaylıca ne yazmamız gerektiğini,uzunluğununun ne kadar olması gerektiğini söylediler,beğenmedikleri yorumları tekrar yazdırıp,  fotoğraflarını çektikten sonra yolladığımızdan emin olmak adına hepimizin telefonundaki 24 saat sonra yayınlanacaktır yazısını kontrol ettiler.Çoğumuz ne yapacağımızı bilmediğimiz için söylediklerini yapmak zorunda kaldık ve biz gençler için çok rahatsız edici bir olaydı.Son gün ise resmen otelden kovulduk.Kaymaya gitmemize rağmen sabah çok erken bir saatte bize odalarımızı boşalttırdılar.Kayamayan küçük arkadaşlarımız otelde kalmasına rağmen, yaşlarına bakılmaksızın öğlen yemek yemeye çalıştıklarında onlardan 100 tl yemek ücreti istendi. 1 Hafta boyunca berbat bir muamele gördük ve tatilimiz mahvoldu.Kesinlikle bu oteli tercih etmeyin.",
+   "text_en": "",
+   "hotel_reply": false,
+   "id": "1053576669"
+  },
+  {
+   "date": "2024-02-20",
+   "stay_month": "2024-02",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "tr",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Herşey için teşekkür ederim tam fiyat performans oteli yemekler çok lezzetliydi çalışanlar güler yüzlü nezaket gösterdiler akşamları zenne gösterisi oluyor çok eğlendim kayak için en uygun yerdi eğitmenimiz kardelen hanıma güler yüzünden dolayı çok teşekkür ederiz herkese tavsiye ediyorum.",
+   "text_en": "",
+   "hotel_reply": false,
+   "id": "1047527873"
+  },
+  {
+   "date": "2024-02-19",
+   "stay_month": "2024-02",
+   "rating10": 2,
+   "sub": {
+    "ratingAll": 2,
+    "ratingLocation": 2,
+    "ratingFacility": 2,
+    "ratingService": 2,
+    "ratingRoom": 2
+   },
+   "lang": "tr",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Tesis otelden çok öğrenci yurduna benziyor. Oda kapıları bile normal ev odası kapılarından. Kilitlemezseniz dışarıdan da herkes açabiliyor.   Asansör yok, bellboy yok. Bavullar, kayak malzemeleri vs her şeyi merdiven kullanarak kendi başınıza çıkartıp indirmeniz lazım.   Aslında tesiste genel olarak personel yok. Otelde 3-4 kişi çalışıyor, her işe onlar koşuyor. Bu nedenle de hiç bir hizmeti istediğiniz zamanda ve kalitede alamıyorsunuz.   Odalar çok küçük. Odalarda sadece 1,5 litrelik su var, o da çalışmayan buzdolabı içinde hamam suyu gibi. Dolaplar, duşlar, klozetler her yer kırık dökük. Kırılan yerlere bir macun veya alçı sürüp geçmişler. Odadaki televizyon bilgisayar monitöründen daha küçük. Yatakta sağdan sola dönerken gıcırtıdan uyanıyorsunuz.  Yemekler başarısız. Akşam yemeğindeki mantarı sabah kahvaltısında tekrar görüyorsunuz. Benmariler çalışmıyor o yüzden mutfaktan gelir gelmez almadığınız her şey 10 dakika sonra buz gibi oluyor. Kahvaltıda omlet bile yok.   Akşam canlı müzik diye lokal olduğunu tahmin ettiğim bir grup çıkıyor. Çok kalitesiz ve yüksek seviyede bir ses sistemiyle arabesk ve ağıt tarzı müzikle başlıyor, sonra birden halaya geçiliyor, sonra zenne çıkıyor. Zenne çıktıktan sonrası zaten çocuklar için pek uygun olmuyor.   2500 TL'ye bir şişe cin (Bombay Safir) var ama otelde buz yok. 1 saat kadar bekledik şehirden buz alıp gelsinler diye.   Otelin elle tutulur tek tarafı Hacılar kapının dibinde olması. Ama o kadar çok eksi tarafı varki bu özellik önemsiz oluyor. Çalışanların tüm kişisel ***retlerine rağmen hayatımda kaldığım en kötü otel ve geçirdiğim en kötü tatildi.",
+   "text_en": "",
+   "hotel_reply": false,
+   "id": "1046690539"
+  },
+  {
+   "date": "2024-02-02",
+   "stay_month": "2024-02",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "tr",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Şubat tatilinde geldik. Kesinlikle çocuklarla tercih edilecek en doğru otel. Gondol a kayak ekipmanlarına yakın. Yemekleri güzel ve doyurucu. Şeflere alkış.  Akşam eğlencede Bora ya alkış. Tüm personel elinden gelenin en iyisini yapmak için uğraşıyor.",
+   "text_en": "",
+   "hotel_reply": false,
+   "id": "1036009009"
+  },
+  {
+   "date": "2024-02-02",
+   "stay_month": "2024-02",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "tr",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Ailem ve çocuklarımla beraber sömestr tatili için gelmiş olduğum hotelde yemekler gerçekten hersek mukemmeldihic yabancılık çekmedik personel gerçekten güler yüzlü yardımcı oldular kayak merkezi hotele yakın olmasida bir avantajdır kesinlikle çok memnun kaldık akşamları çocuklar için mini disko ve daha sonra yetişkinlere animasyon showlari var eğlencede sinir yok tek sıkıntı kayak hocaları tecrübesini tek sıkıntı buydu geri kalan hersek ön numaraydı teşekkürler hersek icin",
+   "text_en": "",
+   "hotel_reply": false,
+   "id": "1035966947"
+  },
+  {
+   "date": "2024-02-02",
+   "stay_month": "2024-02",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "tr",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Bu otele 2. Kez gelişimiz ve iyi ki geldik. Piste yürüme mesafesiyle yemeklerin lezzetli oluşu ve en önemlisi misafirperver oluşları ile mutlaka yine geleceğiz.  Akşam eğlencelerimizin kaynağı Bora’ya ayrıca çok ama öok teşekkür ediyoruz. Tek sıkıntı kayak hocası sıkıntıydı",
+   "text_en": "",
+   "hotel_reply": false,
+   "id": "1033828425"
+  },
+  {
+   "id": "1033840953",
+   "date": "2024-02-02",
+   "stay_month": "2024-02",
+   "rating10": 10,
+   "sub": {},
+   "lang": "es",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Daha once de geldik , oteli çok  begendik , erkekten herkes güler yüzlü aile ortamı yemekler gayet iyi personel çok sıcak kanlı odalar temiz ayrıca kayak yapmak için pist çok yakın akşamları dj performans animasyonlar çocuklara özel mini disco herseyiyle gerçekten tatil yapılacak bir yer kesinlikle tavsiye ederim",
+   "text_en": "",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1033818307",
+   "date": "2024-02-02",
+   "stay_month": "2024-02",
+   "rating10": 10,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "Other",
+   "room": "",
+   "text": "Buraya ilk gelişimizdi ama herşeyiyle güzel bir deneyim geçirdik. Otel yemek animasyon yiyecek personelin ilgisi konusunda ***et iyi. Tavsiye ederim. Çocuklu aileler için zaman geçirmede sıkıntı çekilmez. Her hangi bir eşyanızı bir yerde unutsanız aynen yerinde bulursunuz.",
+   "text_en": "",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From KRW 154,091",
+  "currency": "KRW",
+  "amount": 154091.0
+ },
+ "review_pages": [
+  {
+   "url": "https://www.trip.com/hotels/hacilar-1-hotel-detail-21851412/amalia-hotel-all-inclusive/review.html",
+   "fetched_at": "2026-12-04T08:24:34+00:00",
+   "added": 2
+  },
+  {
+   "url": "https://kr.trip.com/hotels/hacilar-1-hotel-detail-21851412/amalia-hotel-all-inclusive/review.html",
+   "fetched_at": "2026-12-04T08:24:40+00:00",
+   "added": 0
+  }
+ ]
+}

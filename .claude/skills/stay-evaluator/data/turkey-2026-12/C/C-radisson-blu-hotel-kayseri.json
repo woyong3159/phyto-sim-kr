@@ -1,0 +1,295 @@
+{
+ "id": "C-radisson-blu-hotel-kayseri",
+ "segment": "C",
+ "name": "Radisson Blu Hotel, Kayseri",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Hunat, Sivas Caddesi 24/1, Melikgazi, Kayseri, Kayseri Province, 38030, Türkiye",
+ "coord": [
+  38.723393,
+  35.494833
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/kayseri-hotel-detail-3457147/radisson-blu-hotel-kayseri/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.7,
+   "scale": 10,
+   "count": 82,
+   "categories": {
+    "cleanliness": 9.6,
+    "location": 9.8,
+    "service": 9.8,
+    "facilities": 9.7
+   },
+   "positive_reviews": 81,
+   "negative_reviews": 1,
+   "url": "https://www.trip.com/hotels/kayseri-hotel-detail-3457147/radisson-blu-hotel-kayseri/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Standard Room",
+   "bed_text": null,
+   "area": "35m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Executive Room",
+   "bed_text": null,
+   "area": "35m²",
+   "window": "Has window"
+  },
+  {
+   "name": "One-Bedroom Suite",
+   "bed_text": null,
+   "area": "75m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Presidential Suite",
+   "bed_text": null,
+   "area": "175m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Junior Suite With Mt Erciyes View",
+   "bed_text": null,
+   "area": "55m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Family Room",
+   "bed_text": null,
+   "area": "70m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Corner Suite",
+   "bed_text": null,
+   "area": "50m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Family Room with Mt Erciyes View",
+   "bed_text": null,
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Premium Room with Mt Erciyes View",
+   "bed_text": null,
+   "area": null,
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 93.0,
+    "currency": "USD",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/kayseri-hotel-detail-3457147/radisson-blu-hotel-kayseri/",
+    "note": "From US$93"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Public (not only for guests) is available On-site parking. Reservation not needed.",
+   "type": "free_onsite",
+   "walk_m": 0,
+   "fee_krw_per_night": 0,
+   "reservation": "not_needed"
+  },
+  "key_spot_m": 21446,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 4,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-29] we used the pool and sauna and rooms were very clean",
+    "[2026-07-30] really clean with super facilities"
+   ]
+  },
+  "loc.food": {
+   "pos": 8,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-30] great location, only 7 minutes walk to the centre where the castle is",
+    "[2026-05-05] location is the best , very close to the city maydan"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 8,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-29] great facilities and staff were very helpful",
+    "[2026-07-30] staff were so helpful"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 6,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-14] 조식식당도 크고 음식도 다양했음"
+   ]
+  },
+  "amen.wifi": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-14] 인터넷속도가 정말 빨라서 업무하기에 좋았음"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 10,
+  "winter_count": 0,
+  "skipped_older": 9,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 9,
+   "ko": 1
+  },
+  "read_as": {
+   "en": 9,
+   "ko": 1
+  },
+  "tags_used": [
+   "Great location(21건→5)→loc.food",
+   "Great service(20건→5)→staff.friendliness",
+   "Delicious breakfast(15건→5)→amen.breakfast"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "6.1 km from Kayseri Erkilet Airport, approx. 11 mins by car",
+  "checkin_policy": {
+   "Check-in": "After 15:00",
+   "Check-out": "Before 12:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [
+   "turkish bath (hammam)",
+   "sauna"
+  ],
+  "pois": [
+   {
+    "name": "Kayseri Mufti",
+    "distance": "160m",
+    "walk_m": "160"
+   },
+   {
+    "name": "Necmettin Feyzioğlu Halk Kütüphanesi",
+    "distance": "200m",
+    "walk_m": "200"
+   },
+   {
+    "name": "Büyüksimitci Et",
+    "distance": "200m",
+    "walk_m": "200"
+   },
+   {
+    "name": "Forum Kayseri Shopping Center",
+    "distance": "140m",
+    "walk_m": "140"
+   },
+   {
+    "name": "Havuzlu Park",
+    "distance": "400m",
+    "walk_m": "400"
+   },
+   {
+    "name": "Bıçakçı taner",
+    "distance": "310m",
+    "walk_m": "310"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Service Quality",
+    "positive": true,
+    "based_on": 22,
+    "text": "Guests frequently highlight the outstanding service quality, mentioning helpful and friendly staff who ensure a pleasant stay. The hotel provides a warm reception, efficient service, and is particularly noted for its child-friendly environment.(based on 22 reviews)"
+   },
+   {
+    "title": "Cleanliness and Comfort",
+    "positive": true,
+    "based_on": 26,
+    "text": "Guests consistently commend the hotel's cleanliness and comfort. Rooms are described as clean, well-equipped, and quiet, providing a restful environment. The hotel maintains high hygiene standards, contributing to a comfortable stay.(based on 26 reviews)"
+   },
+   {
+    "title": "Breakfast",
+    "positive": true,
+    "based_on": 15,
+    "text": "The breakfast offerings receive positive feedback for their variety and quality. Guests mention the abundance of options, including both local and Western dishes, and appreciate the fresh ingredients and ample choices available.(based on 15 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Public parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: On-site parking",
+     "Reservations: Not required"
+    ]
+   },
+   {
+    "name": "Car charging facilities",
+    "label": "",
+    "icon": "carChargingStation",
+    "info": []
+   },
+   {
+    "name": "Valet parking",
+    "label": "Free",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 15,
+   "airport_mode": "렌터카, 시내→카이세리 공항 EST(공항이 시내 북쪽 약 5~10km)",
+   "snow_access": "moderate",
+   "snow_access_note": "숙소 자체는 시내 평지. 대신 스키장까지 산악도로 약 30~40분(문화관광부: 시내→스키장 30분)을 12/30·12/31 두 번 올라가야 함. 도로는 혹한기에도 개방 유지(Hürriyet), 폭설 직후 체인 가능"
+  },
+  "character": [
+   "카이세리 시내(스키장까지 차로 30~40분)"
+  ],
+  "area": "Kayseri 시내"
+ }
+}

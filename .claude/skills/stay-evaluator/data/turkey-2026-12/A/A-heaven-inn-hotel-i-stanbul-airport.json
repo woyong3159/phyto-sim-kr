@@ -1,0 +1,441 @@
+{
+ "id": "A-heaven-inn-hotel-i-stanbul-airport",
+ "segment": "A",
+ "name": "Heaven Inn Hotel-İstanbul Airport",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Yavuz Selim, Sevban Mehmet Cd. NO: 9/1, Arnavutkoy, Istanbul, 34275, Türkiye",
+ "coord": [
+  41.20567,
+  28.728819
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-105444959/heaven-inn-hotel-istanbul-airport/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 8.3,
+   "scale": 10,
+   "count": 161,
+   "categories": {
+    "cleanliness": 8.2,
+    "location": 8.6,
+    "service": 8.7,
+    "facilities": 7.6
+   },
+   "positive_reviews": 144,
+   "negative_reviews": 17,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-105444959/heaven-inn-hotel-istanbul-airport/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Deluxe Single Room",
+   "bed_text": "1 Single bed",
+   "area": "15m²",
+   "window": null
+  },
+  {
+   "name": "Deluxe Double Room",
+   "bed_text": "1 Double bed",
+   "area": "20m²",
+   "window": null
+  },
+  {
+   "name": "Deluxe Twin Room",
+   "bed_text": "2 Single bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Family Room",
+   "bed_text": "2 Single bed and 1 Double bed",
+   "area": null,
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Triple Room",
+   "bed_text": "3 Single bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Quadruple Room",
+   "bed_text": "1 Single bed and 1 Double bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Economy Triple Room",
+   "bed_text": "3 Single bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Deluxe Single Room",
+   "bed_text": "1 Single bed",
+   "area": "15m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Double Room",
+   "bed_text": "1 Double bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Twin Room",
+   "bed_text": "2 Single bed",
+   "area": "20m²",
+   "window": "Has window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 27800.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-105444959/heaven-inn-hotel-istanbul-airport/",
+    "note": "From KRW 27,800"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "elevator": true,
+  "transit_walk_min": 24,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Parking is available Off-site parking.",
+   "type": "far_or_uncertain",
+   "fee_krw_per_night": 0
+  }
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 7,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-27] dirty room",
+    "[2026-08-16] 바닥 곳곳에 머리카락과 먼지가 있었습니다",
+    "[2026-12-03] a clean, pest-free, and properly certified environment is the bare minimum any guest expects, and this hotel completely failed to meet even the most fundamental",
+    "[2026-09-29] the room was clean and spacious"
+   ]
+  },
+  "clean.bedding": {
+   "pos": 0,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-16] 수건과 침대 시트는 조금 낡아서 교체가 필요해 보였습니다",
+    "[2026-04-11] towels were dirty, shower cabin was missing a door"
+   ]
+  },
+  "clean.bathroom": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-04-11] towels were dirty, shower cabin was missing a door"
+   ]
+  },
+  "clean.pests": {
+   "pos": 0,
+   "neg": 4,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-12-03] severe hygiene failures, pest infestation (cockroaches & bedbugs), and expired certification",
+    "[2026-10-27] bedbugs and how can you sell something like that and not return the money",
+    "[2026-10-22] i also saw some insects"
+   ]
+  },
+  "noise.road": {
+   "pos": 0,
+   "neg": 3,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-05-22] convenient location even tho a bit noisy due to being close to the airport,",
+    "[2026-02-25 겨울] 방 방음이 너무 안 돼서 복도와 옆방 대화 소리가 훤히 들렸고",
+    "[2026-10-31] cons: it is extremely, extremely noisy"
+   ]
+  },
+  "noise.neighbors": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-25 겨울] 방 방음이 너무 안 돼서 복도와 옆방 대화 소리가 훤히 들렸고"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-22] the bed is very comfy tho"
+   ]
+  },
+  "sleep.darkness": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-31] also, the towels are really dingy/dark ~ the hotel should consider replacing them with new ones"
+   ]
+  },
+  "bath.hot_water": {
+   "pos": 1,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-16] 온수는 체크아웃할 때까지 미지근한 물만 나왔습니다",
+    "[2026-10-31] pros: affordable price, excellent front desk service with good english for easy communication, a supermarket nearby, and plenty of hot water in the shower"
+   ]
+  },
+  "bath.drainage": {
+   "pos": 0,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-06-12] the bathroom tap was leaking, and overall the room and facilities felt poorly maintained",
+    "[2026-04-11] towels were dirty, shower cabin was missing a door"
+   ]
+  },
+  "loc.food": {
+   "pos": 10,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-05-22] convenient location even tho a bit noisy due to being close to the airport,",
+    "[2026-08-25] convenient location, very comfortable room, friendly staff",
+    "[2026-08-16] 새 공항에서 환승하는 동안 하룻밤 묵기에 편리한 위치입니다(h-6 버스로 30분 거리)"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-29] book early, follow the instructions steps share a selfie, got into car in 10 mins 👍👍👍"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 5,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-06-12] the hotel service was extremely poor",
+    "[2026-08-25] convenient location, very comfortable room, friendly staff",
+    "[2026-08-16] 직원들은 매우 친절했고"
+   ]
+  },
+  "staff.problem_solving": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-16] 3시간 안에 문제는 해결되었"
+   ]
+  },
+  "amen.outlets": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-16] 체크아웃 후 로비에 앉아서 몇 시간 동안 작업을 하려면 콘센트가 없어 불편할 수 있습니다"
+   ]
+  }
+ },
+ "red_flags": [
+  {
+   "type": "bedbugs_insects",
+   "recent_count": 3,
+   "auto": true,
+   "quotes": [
+    "Severe Hygiene Failures, Pest Infestation (Cockroaches & Bedbugs), and Expired Certification\n\nI strongly advise against staying at this property. During my reservation, I encountered severe health, hygiene, and compliance failures:\n\n- Room ",
+    "Dirty room! Bedbugs and how can you sell something like that and not return the money? We flew from Miami and yours are in shock!!",
+    "바퀴벌레나옴;;"
+   ]
+  }
+ ],
+ "review_sample": {
+  "count_read": 26,
+  "winter_count": 2,
+  "skipped_older": 2,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 16,
+   "zh": 6,
+   "ko": 1,
+   "ru": 2,
+   "ja": 1
+  },
+  "read_as": {
+   "en": 18,
+   "ko": 8
+  },
+  "tags_used": [
+   "Clean and tidy(28건→5)→clean.room",
+   "Convenient location(22건→5)→loc.food",
+   "부정 태그: Shower difficult to use(5)"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "1 mile from metro station (Taşoluk), approx. 24 mins on foot",
+  "checkin_policy": {
+   "Check-in": "After 12:00",
+   "Check-out": "Before 12:30",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "İlyas Bozkir Parki",
+    "distance": "550 ft",
+    "walk_m": "160"
+   },
+   {
+    "name": "Çardaktepe Merkez Cami",
+    "distance": "1150 ft",
+    "walk_m": "350"
+   },
+   {
+    "name": "Ahmet Yesevi Ilkogretim Okulu",
+    "distance": "2150 ft",
+    "walk_m": "660"
+   },
+   {
+    "name": "Taşoluk",
+    "distance": "1.0 mile",
+    "walk_m": "1730"
+   },
+   {
+    "name": "Doğuş mangal Kömürü",
+    "distance": "3850 ft",
+    "walk_m": "1180"
+   },
+   {
+    "name": "Taşoluk Akşemsettin Cami",
+    "distance": "3100 ft",
+    "walk_m": "950"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Staff Service",
+    "positive": true,
+    "based_on": null,
+    "text": "Multiple users speak highly of the helpful and friendly front desk staff, who can assist with booking taxis, ordering food and responding to requests in a timely manner. The overall service level is considered good for a budget transit hotel."
+   },
+   {
+    "title": "Room & Facilities",
+    "positive": true,
+    "based_on": 3,
+    "text": "Many users note the rooms are spacious enough for a short stay, with basic amenities like kettles, cups and sugar provided. The rooms are generally clean, and the cost-performance ratio is favorable, matching the low price point.(based on 3 reviews)"
+   },
+   {
+    "title": "Free & Convenient Services",
+    "positive": true,
+    "based_on": null,
+    "text": "The hotel offers transfer services at reasonable prices, and some users mentioned the front desk provides thoughtful help for travel needs like arranging rides to the airport."
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 17,
+    "text": "Some customers suggest hotel room mismatch, overcharging, poor room maintenance, misleading photos and unsatisfactory front desk service.(based on 17 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Location: Off-site parking"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "options": [
+   {
+    "name": "Deluxe Twin Room",
+    "bed_text": "2 single beds",
+    "price": {
+     "amount": 73336,
+     "currency": "KRW",
+     "per": "stay",
+     "basis": "dated",
+     "taxes_included": true,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US&listFilters=4~2*4*2",
+     "note": "Total price: KRW 73,336 1 room × 2 nights incl. taxes & fees"
+    },
+    "cancel_text": null,
+    "breakfast_included": null,
+    "list": "트윈 필터 목록"
+   },
+   {
+    "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+    "bed_text": null,
+    "price": {
+     "amount": 27800.0,
+     "currency": "KRW",
+     "per": "night",
+     "basis": "reference",
+     "taxes_included": null,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/istanbul-hotel-detail-105444959/heaven-inn-hotel-istanbul-airport/",
+     "note": "From KRW 27,800"
+    }
+   }
+  ],
+  "availability": {
+   "status": "available",
+   "checked_at": "2026-12-04",
+   "note": "Trip.com 날짜 검색 목록(12/26~28, 성인 2, 객실 1)에 판매 중으로 표시",
+   "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US"
+  },
+  "facts": {
+   "airport_min": 20,
+   "airport_mode": "공항 인근(셔틀·택시) EST",
+   "airport_source": "EST(공개 자료 합산): M2 탁심→가이레테페 3정거장 약 8분 + M2↔M11 환승 12~15분(FlyerTalk 이용기) + M11 가이레테페→이스탄불공항 약 30분(위키백과 M11·ftnnews) + 대기. Havaist 버스는 약 90분(wego·istanbul.com 안내)",
+   "extra_costs_known": true,
+   "extra_cost_krw_total": 0,
+   "extra_costs_note": "목록 총액이 '세금·수수료 포함'이고 현장 추가 결제 표시가 없음(2026-12-04)"
+  },
+  "red_flags": [
+   {
+    "type": "bedbugs_insects",
+    "recent_count": 3,
+    "auto": true,
+    "quotes": [
+     "Severe Hygiene Failures, Pest Infestation (Cockroaches & Bedbugs), and Expired Certification\n\nI strongly advise against staying at this property. During my reservation, I encountered severe health, hygiene, and compliance failures:\n\n- Room ",
+     "Dirty room! Bedbugs and how can you sell something like that and not return the money? We flew from Miami and yours are in shock!!",
+     "바퀴벌레나옴;;"
+    ],
+    "verified": "인용문 확인: 2026-12-03·2026-10-27 빈대, 2026-08-14 바퀴벌레 — 반복 문제로 유지(탈락)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,343 @@
+{
+ "id": "B-anatolian-houses-cave-hotel-spa",
+ "segment": "B",
+ "name": "Anatolian Houses Cave Hotel & Spa",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "İsali - Gaferli - Avcılar, Cevizler Sk, Goreme, 50180, Türkiye",
+ "coord": [
+  38.642107,
+  34.832422
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/goreme-hotel-detail-3176718/anatolian-houses-hotel/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.5,
+   "scale": 10,
+   "count": 40,
+   "categories": {
+    "cleanliness": 9.4,
+    "location": 9.8,
+    "service": 9.6,
+    "facilities": 9.2
+   },
+   "positive_reviews": 39,
+   "negative_reviews": 1,
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-3176718/anatolian-houses-hotel/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Deluxe Cave Suite",
+   "bed_text": "1 Queen bed",
+   "area": "40m²",
+   "window": "May not have a window"
+  },
+  {
+   "name": "Cave Suite",
+   "bed_text": "1 King bed",
+   "area": "25-45m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Presidential Cave Suite",
+   "bed_text": "1 King bed",
+   "area": "75m²",
+   "window": "Has window"
+  },
+  {
+   "name": "King Cave Suite",
+   "bed_text": "1 King bed",
+   "area": "45m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Family Suite",
+   "bed_text": "Bedroom 1:1 King bed ● Bedroom 2:2 Single bed",
+   "area": "50m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Twin Room, Multiple Beds",
+   "bed_text": "1 Single bed and 1 Single bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Standard Cave Room",
+   "bed_text": "1 Queen bed",
+   "area": "25m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Cave Room with Jacuzzi",
+   "bed_text": "1 Queen bed",
+   "area": "30m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Twin Cave Room",
+   "bed_text": "2 Single bed",
+   "area": null,
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 123709.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/goreme-hotel-detail-3176718/anatolian-houses-hotel/",
+    "note": "From KRW 123,709"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Public (not only for guests) is available On-site parking. Reservation not needed.",
+   "type": "free_onsite",
+   "walk_m": 0,
+   "fee_krw_per_night": 0,
+   "reservation": "not_needed"
+  },
+  "key_spot_m": 325,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 11,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-11] a bit of dust is to be expected in a cave hotel",
+    "[2026-09-11] the room was cleaned daily and very tidy,",
+    "[2026-01-23 겨울] very clean excellent location"
+   ]
+  },
+  "noise.road": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-09] 한 가지 아쉬운 점은 옆건물 공사 중이라 소음은 없"
+   ]
+  },
+  "sleep.room_temp": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-15] surprisingly, even with outdoor temperatures at zero degrees, the room stayed very warm and i didn't even see an ac unit—how do they do that"
+   ]
+  },
+  "sleep.darkness": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-14] great hotel  with excellent customer service rooms are very dark inside"
+   ]
+  },
+  "bath.heating": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-15] the hotel itself is an attraction too, with great facilities including an indoor heated pool"
+   ]
+  },
+  "loc.food": {
+   "pos": 10,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-28] location great with stunning views - there is scaffolding directly in front of the hotel on one of the rocks,",
+    "[2026-09-30] the only good thing about the hotel is its location"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-20] if you go up via the outside stairs, the scenery is breathtaking"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 15,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-05-18] very nice hotel with nice staff, very big hotel, near the sunset point",
+    "[2026-09-14] great hotel  with excellent customer service rooms are very dark inside"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-28] breakfast was tasty and healthy",
+    "[2026-11-09] 어메니티 패키지 등이 잘 갖춰져 있었습니다… 조식도 푸짐했고"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 23,
+  "winter_count": 3,
+  "skipped_older": 1,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "ja": 5,
+   "zh": 4,
+   "en": 9,
+   "ru": 3,
+   "tr": 1,
+   "th": 1
+  },
+  "read_as": {
+   "en": 14,
+   "ko": 9
+  },
+  "tags_used": [
+   "Great service(21건→5)→staff.friendliness",
+   "Clean and tidy(12건→5)→clean.room",
+   "Great location(9건→5)→loc.food"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "18.9 miles from Nevsehir Kapadokya Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "Before 11:00",
+   "note2": "Front desk hours: 24/7",
+   "note3": "If you will arrive outside of check-in hours, contact the property in advance"
+  },
+  "special_facility_hint": [
+   "turkish bath (hammam)",
+   "sauna"
+  ],
+  "pois": [
+   {
+    "name": "Hot Air Balloon Cappadocia",
+    "distance": "1200 ft",
+    "walk_m": "360"
+   },
+   {
+    "name": "Cappadocia Workshops: Highlights in Türkiye Workshops",
+    "distance": "650 ft",
+    "walk_m": "200"
+   },
+   {
+    "name": "Gourd Lamps by Melih",
+    "distance": "600 ft",
+    "walk_m": "190"
+   },
+   {
+    "name": "Tokalı Church",
+    "distance": "750 ft",
+    "walk_m": "230"
+   },
+   {
+    "name": "Boutique Carpets",
+    "distance": "700 ft",
+    "walk_m": "210"
+   },
+   {
+    "name": "Gallery Anatolian Art Museum",
+    "distance": "350 ft",
+    "walk_m": "110"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Staff and Service",
+    "positive": true,
+    "based_on": 20,
+    "text": "Customer service is highly rated, with staff described as friendly, helpful, and accommodating. They provide excellent communication, assist with early check-ins, and are attentive to guests' needs, contributing significantly to a positive stay.(based on 20 reviews)"
+   },
+   {
+    "title": "Facilities and Amenities",
+    "positive": true,
+    "based_on": 5,
+    "text": "The hotel boasts a range of facilities, including a spa, sauna, indoor/outdoor pool, and rooftop terraces for balloon watching. These amenities, along with clean and well-maintained rooms, enhance guests' comfort and overall experience.(based on 5 reviews)"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 1,
+    "text": "Some customers suggest improving parking facilities due to nearby construction and enhancing room maintenance to address issues like bathroom leaks and faulty TVs.(based on 1 review)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Public parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: On-site parking",
+     "Reservations: Not required"
+    ]
+   },
+   {
+    "name": "Valet parking",
+    "label": "Free",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "balloon_pickup": true,
+   "balloon_pickup_note": "열기구 업체 상품의 호텔 픽업 구역에 괴레메 포함(Civitatis·Headout 상품 안내). 업체마다 다르고, 차가 못 들어가는 골목은 가까운 지점에서 픽업 — 예약 시 숙소 이름으로 확인"
+  },
+  "ratings_cross_check": [
+   {
+    "platform": "booking.com",
+    "score": 9.2,
+    "scale": 10,
+    "count": null,
+    "url": "https://www.booking.com/hotel/tr/anatolian-houses.html",
+    "note": "검색 결과 요약에 나온 값(2026-12-04, 페이지 직접 열람 아님·미검증)"
+   }
+  ],
+  "mentions": {
+   "bath.heating": {
+    "pos": 2,
+    "neg": 0,
+    "method": "auto+manual",
+    "quotes": [
+     "[2026-11-15] the hotel itself is an attraction too, with great facilities including an indoor heated pool",
+     "[다른 플랫폼, 겨울 투숙] rooms were very warm with heated floors ... had to call and lower the room temperature (wanderlog/Expedia 후기 요약)"
+    ],
+    "note": "자동 집계 + 다른 플랫폼 겨울 후기 1건(바닥 난방으로 매우 따뜻)"
+   }
+  }
+ }
+}

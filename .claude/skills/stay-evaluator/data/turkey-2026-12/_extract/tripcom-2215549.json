@@ -1,0 +1,982 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/kayseri-hotel-detail-2215549/novotel-kayseri/",
+ "fetched_at": "2026-12-04T08:33:37+00:00",
+ "hotel_id": "2215549",
+ "name": "Novotel Kayseri",
+ "star": 4,
+ "address": "Yenipervane Mah, Kocasinan Blv. 161-1, Kocasinan, Kayseri, Kayseri Province, 38110, Türkiye",
+ "zone": "",
+ "lat": 38.735139,
+ "lng": 35.495457,
+ "traffic": "4.3 km from Kayseri Erkilet Airport, approx. 9 mins by car",
+ "pois": [
+  {
+   "name": "LiNDA ETKİNLİK VE DAVET SALONU",
+   "distance": "710m",
+   "walk_m": "710"
+  },
+  {
+   "name": "Mevlana Parkı",
+   "distance": "770m",
+   "walk_m": "770"
+  },
+  {
+   "name": "KÖY HİZMETLERİ HALİ SAHA",
+   "distance": "850m",
+   "walk_m": "850"
+  },
+  {
+   "name": "Kocasinan Müftülüğü Müftülük Sitesi Camii",
+   "distance": "920m",
+   "walk_m": "920"
+  },
+  {
+   "name": "Kinder garden",
+   "distance": "1.9 km",
+   "walk_m": "1910"
+  },
+  {
+   "name": "Yakut Semt Kütüphanesi",
+   "distance": "340m",
+   "walk_m": "344"
+  },
+  {
+   "name": "Ayşe Ahmet İnci CAMİ",
+   "distance": "1.7 km",
+   "walk_m": "1660"
+  },
+  {
+   "name": "ASEL MARKET",
+   "distance": "1.8 km",
+   "walk_m": "1810"
+  },
+  {
+   "name": "Gulec Tavuk &Balik Evi",
+   "distance": "2.6 km",
+   "walk_m": "2640"
+  },
+  {
+   "name": "Orta Park",
+   "distance": "1.2 km",
+   "walk_m": "1210"
+  }
+ ],
+ "rating": {
+  "score": 8.7,
+  "count": 71,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 9.1,
+   "location": 8.6,
+   "service": 8.3,
+   "facilities": 8.6
+  },
+  "positive_reviews": 67,
+  "negative_reviews": 4,
+  "level": "Very good"
+ },
+ "tags": [
+  {
+   "name": "Clean and tidy",
+   "count": 23,
+   "positive": true
+  },
+  {
+   "name": "Awesome rooms",
+   "count": 17,
+   "positive": true
+  },
+  {
+   "name": "Easy to get around",
+   "count": 15,
+   "positive": true
+  },
+  {
+   "name": "Close to airport",
+   "count": 13,
+   "positive": true
+  },
+  {
+   "name": "Friendly host",
+   "count": 11,
+   "positive": true
+  },
+  {
+   "name": "Delicious breakfast",
+   "count": 10,
+   "positive": true
+  },
+  {
+   "name": "Convenient location",
+   "count": 10,
+   "positive": true
+  },
+  {
+   "name": "Awesome amenities",
+   "count": 3,
+   "positive": true
+  }
+ ],
+ "negative_tags": [],
+ "ai_summary": [
+  {
+   "title": "Cleanliness",
+   "positive": true,
+   "based_on": 22,
+   "text": "Guests consistently praised the hotel's cleanliness, highlighting the spotless rooms and well-maintained facilities. Despite some rooms being a bit dated, the overall standard of cleanliness met or exceeded expectations.(based on 22 reviews)"
+  },
+  {
+   "title": "Customer Service",
+   "positive": true,
+   "based_on": 12,
+   "text": "The staff received mixed reviews, with many guests appreciating their friendliness and helpfulness, particularly at the front desk. However, communication issues were mentioned by some, especially regarding language proficiency.(based on 12 reviews)"
+  },
+  {
+   "title": "Parking",
+   "positive": true,
+   "based_on": null,
+   "text": "Private free parking is available, and while some noted it was shared with another hotel, it generally met guests' needs without any major issues reported."
+  },
+  {
+   "title": "Guest Suggestion",
+   "positive": false,
+   "based_on": 4,
+   "text": "Some customers suggest improving air conditioning functionality during hot weather, enhancing internet connectivity, and reconsidering the hotel's location in relation to nearby services.(based on 4 reviews)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "After 14:00",
+  "Check-out": "Before 12:00",
+  "note2": "Front desk hours: 24/7"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Parking": [
+   {
+    "name": "Private parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Private (exclusively for guests)",
+     "Location: On-site parking",
+     "Reservations: Not required"
+    ]
+   }
+  ],
+  "Parking (설명)": [
+   {
+    "name": "Private (exclusively for guests) is available On-site parking. Reservation not needed.",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Transportation": [
+   {
+    "name": "Car rentals",
+    "label": "",
+    "icon": "carRental",
+    "info": []
+   },
+   {
+    "name": "Shuttle service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Restaurant": [
+   {
+    "name": "Restaurant",
+    "label": "",
+    "icon": "restaurantline",
+    "info": [
+     "None: No additional info available"
+    ]
+   }
+  ],
+  "Business services": [
+   {
+    "name": "Multi-function room",
+    "label": "",
+    "icon": "multimedia",
+    "info": []
+   },
+   {
+    "name": "Fax/copying service",
+    "label": "Free",
+    "icon": "printer",
+    "info": []
+   },
+   {
+    "name": "Conference room",
+    "label": "Additional charge",
+    "icon": "business",
+    "info": []
+   },
+   {
+    "name": "Business center",
+    "label": "",
+    "icon": "businesscenter",
+    "info": []
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Concierge service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Express check-in and check-out",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Safe at front desk",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Luggage storage",
+    "label": "",
+    "icon": "baggage",
+    "info": []
+   },
+   {
+    "name": "Wake-up call",
+    "label": "",
+    "icon": "wakeUp",
+    "info": []
+   },
+   {
+    "name": "Currency exchange",
+    "label": "",
+    "icon": "conversionLine",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Chinese (Mandarin)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Turkish",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Food & drink": [
+   {
+    "name": "Snack bar",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Halal meals provided",
+    "label": "",
+    "icon": "",
+    "info": [
+     "Location: On site"
+    ]
+   },
+   {
+    "name": "Bar",
+    "label": "",
+    "icon": "bar",
+    "info": []
+   },
+   {
+    "name": "Alcohol-free rooms (on request)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Lobby bar",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Room service",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "Smoking area",
+    "label": "",
+    "icon": "smoking",
+    "info": []
+   },
+   {
+    "name": "Garden",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Elevator",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Health & wellness": [
+   {
+    "name": "Beauty and makeup",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Gym",
+    "label": "",
+    "icon": "gym",
+    "info": []
+   },
+   {
+    "name": "Ski gear storage",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ski equipment rental",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Skiing",
+    "label": "Off-site",
+    "icon": "skiing",
+    "info": []
+   }
+  ],
+  "Cleaning services": [
+   {
+    "name": "Dry cleaning",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ironing service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Clothes dryer",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (on-site)",
+    "label": "Additional charge",
+    "icon": "access",
+    "info": []
+   },
+   {
+    "name": "Clothes steamer",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Facilities for children": [
+   {
+    "name": "Playground",
+    "label": "Free",
+    "icon": "playground",
+    "info": []
+   },
+   {
+    "name": "Children's meals available",
+    "label": "",
+    "icon": "children",
+    "info": []
+   }
+  ],
+  "Accessibility": [
+   {
+    "name": "Braille signs",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Handrails on stairs",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Stair-free main entrance",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Wheelchairs available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Accessible rooms available",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Safety & security": [
+   {
+    "name": "Smoke detector",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "CCTV in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire extinguisher",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Security personnel",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Skiing",
+  "Gym",
+  "Private parking",
+  "Luggage storage",
+  "Bar",
+  "Restaurant",
+  "Car rentals",
+  "Currency exchange",
+  "Conference room",
+  "Business center",
+  "Multi-function room",
+  "Playground",
+  "Wake-up call",
+  "Wi-Fi in public areas"
+ ],
+ "rooms": [
+  {
+   "name": "Executive Queen Room",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed"
+   ],
+   "max_person": 2,
+   "area": "24m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "Toothbrushes",
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "Superior Room with 2 Single Beds",
+   "bed": "2 Single bed",
+   "bed_detail": [
+    "2 Single bed"
+   ],
+   "max_person": 2,
+   "area": "24m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "Toothbrushes",
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "Superior Queen Room with Sofa",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed"
+   ],
+   "max_person": 2,
+   "area": "24m²",
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "TV",
+    "Toothbrushes"
+   ]
+  },
+  {
+   "name": "Superior Queen Suite with Sofa",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed"
+   ],
+   "max_person": 2,
+   "area": "50m²",
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "TV",
+    "Toothbrushes",
+    "Private toilet"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "id": "2018017429",
+   "date": "2026-07-12",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Other",
+   "room": "Superior Queen Room with Sofa",
+   "text": "High level hotel.\nPrivate free parking.\nClean and comfortable rooms. \nThere is gym.",
+   "text_en": "High level hotel.\nPrivate free parking.\nClean and comfortable rooms. \nThere is gym.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "2026628559",
+   "date": "2026-07-18",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Solo traveler",
+   "room": "Superior Queen Room with Sofa",
+   "text": "夯爆了，價格也不貴，離機場也很近，舒服",
+   "text_en": "Absolute fire! Great price, super close to the airport, and very comfortable.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "2171690353",
+   "date": "2026-11-12",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Superior Queen Room with Sofa",
+   "text": "Lovely large clean room with bathroom cosmetics included. The bed was large and very comfortable. We had a good breakfast with plenty of choice. Would have booked again but there was no availability so had to stay next door in Ibis.",
+   "text_en": "Lovely large clean room with bathroom cosmetics included. The bed was large and very comfortable. We had a good breakfast with plenty of choice. Would have booked again but there was no availability so had to stay next door in Ibis.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "2130038727",
+   "date": "2026-10-06",
+   "stay_month": "2026-10",
+   "rating10": 9,
+   "sub": {
+    "ratingAll": 9,
+    "ratingLocation": 9,
+    "ratingFacility": 9,
+    "ratingService": 9,
+    "ratingRoom": 9
+   },
+   "lang": "zh",
+   "travel_type": "Couple",
+   "room": "Superior Queen Room with Sofa",
+   "text": "由於第二天一早要趕飛機回伊斯坦堡，所以定了這個離機場比較近的酒店打車衹要不到10分鐘。位置特別方便，周邊配套少一點，最近的超市要走至少10分鐘。但總體的衞生設施還是非常標準的。",
+   "text_en": "Since I had an early morning flight back to Istanbul the next day, I booked this hotel close to the airport—it took less than 10 minutes by taxi. The location is super convenient. There aren't many amenities in the immediate surroundings, and the nearest supermarket is at least a 10-minute walk away. However, overall, the cleanliness and facilities were still up to a very standard level.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "2107059446",
+   "date": "2026-09-18",
+   "stay_month": "2026-09",
+   "rating10": 4.5,
+   "sub": {
+    "ratingAll": 4.5,
+    "ratingLocation": 4,
+    "ratingFacility": 6,
+    "ratingService": 2,
+    "ratingRoom": 6
+   },
+   "lang": "en",
+   "travel_type": "Business traveler",
+   "room": "Superior Queen Room with Sofa",
+   "text": "One of the worse hotels ibis too, car park shared with different hotel and people dont service right got attitude problems if your outside they want to rob you clearly",
+   "text_en": "One of the worse hotels ibis too, car park shared with different hotel and people dont service right got attitude problems if your outside they want to rob you clearly",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "2018921385",
+   "date": "2026-07-13",
+   "stay_month": "2026-07",
+   "rating10": 5,
+   "sub": {
+    "ratingAll": 5,
+    "ratingLocation": 8,
+    "ratingFacility": 4,
+    "ratingService": 4,
+    "ratingRoom": 4
+   },
+   "lang": "tr",
+   "travel_type": "Family",
+   "room": "Superior Queen Room with Sofa",
+   "text": "Otelin kurumsal kimliğine yakışmayan bir durumla karşılaştık. Hem temizlik hem yatak kalitesi hem kahvaltı beklentimizin çok altındaydı.",
+   "text_en": "We encountered a situation that fell short of the hotel's corporate identity. The cleanliness, bed quality, and breakfast were all well below our expectations.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "1942903025",
+   "date": "2026-05-10",
+   "stay_month": "2026-05",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Traveling with friends",
+   "room": "Superior Room with 2 Single Beds",
+   "text": "очень хорошо за эти деньги, номера не новые, но очень чисто, есть парковка, отличный завтрак за доплату",
+   "text_en": "Very good for the price. The rooms are not new, but very clean. There is parking available, and an excellent breakfast for an extra charge.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "1969812707",
+   "date": "2026-06-02",
+   "stay_month": "2026-04",
+   "rating10": 8.2,
+   "sub": {
+    "ratingAll": 8.2,
+    "ratingLocation": 8,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 9
+   },
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Superior Room with 2 Single Beds",
+   "text": "離開機場不遠，開車十分鐘左右。但是臨街房間真的很吵。房間雖然不大，但也算乾淨。",
+   "text_en": "Not far from the airport, about a ten-minute drive. However, the street-facing rooms are really noisy. The rooms are a bit small, but clean enough.",
+   "text_ko": "공항에서 멀지 않고 차로 10분 정도 걸립니다. 하지만 길가 방은 정말 시끄럽네요. 방은 작지만 깨끗했습니다.",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "1856716363",
+   "date": "2026-02-24",
+   "stay_month": "2026-02",
+   "rating10": 8,
+   "sub": {
+    "ratingAll": 8,
+    "ratingLocation": 8,
+    "ratingFacility": 6,
+    "ratingService": 8,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "Superior Queen Room with Sofa",
+   "text": "Novotel was good to stay for little vacations. Location is easy reachable. Clean, fast and reliable. You can charge your EV also.Recommended.",
+   "text_en": "Novotel was good to stay for little vacations. Location is easy reachable. Clean, fast and reliable. You can charge your EV also.Recommended.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "2040121369",
+   "date": "2026-07-28",
+   "stay_month": "2026-06",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Family",
+   "room": "Superior Queen Room with Sofa",
+   "text": "房間不新，但服務和位置很好！",
+   "text_en": "The rooms are a bit dated, but the service and location are great!",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "1272484823",
+   "date": "2024-09-27",
+   "stay_month": "2024-09",
+   "rating10": 10,
+   "sub": {},
+   "lang": "de",
+   "travel_type": "1인 여행자",
+   "room": "슈페리어룸 퀸 침대 1개 (소파)",
+   "text": "Wie immer habe ich mich sehr wohl gefühlt. Die Zimmer sind sehr sauber Personal sehr freundlich. \nIch muss sagen, ich finde auch die Preise vom Restaurant nicht überteuert . Komme jederzeit gerne wieder ￼",
+   "text_en": "",
+   "text_ko": "언제나 그렇듯 마음이 매우 편해졌습니다. 객실은 매우 깨끗하고 직원들은 매우 친절합니다. \n나는 레스토랑의 가격도 비싸다고 생각하지 않습니다. 언제든지 돌아와서 기뻐요 😋",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1258273431",
+   "date": "2024-09-13",
+   "stay_month": "2024-09",
+   "rating10": 6.5,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "커플",
+   "room": "슈페리어룸 (싱글베드 2개)",
+   "text": "Hotel is in good location to airport which was purpose of our stay. Customer service needs improvement, no one said hello or helped with bags when checking in. Only during checkout the reception was nice when we requested taxi service.\nInterior is a bit dated but everything is clean and was good enough for the stay. Even though on main street, rooms are quiet.",
+   "text_en": "Hotel is in good location to airport which was purpose of our stay. Customer service needs improvement, no one said hello or helped with bags when checking in. Only during checkout the reception was nice when we requested taxi service.\nInterior is a bit dated but everything is clean and was good enough for the stay. Even though on main street, rooms are quiet.",
+   "text_ko": "호텔은 공항에 좋은 위치에 있어서 우리가 머물렀던 목적이었습니다. 고객 서비스는 개선이 필요하고, 체크인할 때 아무도 인사하거나 가방을 도와주지 않았습니다. 체크아웃할 때만 택시 서비스를 요청했을 때 리셉션이 친절했습니다.\n내부는 약간 오래되었지만 모든 것이 깨끗하고 머물기에 충분했습니다. 메인 스트리트에 있지만 객실은 조용합니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1143566449",
+   "date": "2024-06-13",
+   "stay_month": "2024-06",
+   "rating10": 2,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "출장객",
+   "room": "슈페리어룸 퀸 침대 1개 (소파)",
+   "text": "The worst experience I have ever had. The air conditioning does not work in this heat. I asked the reception and he told me to open the window. The hotel is far from services and in the corner of Kayseri. Very poor Internet,  The service is very bad. I wanted to stay for 3 nights, so I canceled the idea and took a second hotel. I do not recommend it at all..",
+   "text_en": "The worst experience I have ever had. The air conditioning does not work in this heat. I asked the reception and he told me to open the window. The hotel is far from services and in the corner of Kayseri. Very poor Internet,  The service is very bad. I wanted to stay for 3 nights, so I canceled the idea and took a second hotel. I do not recommend it at all..",
+   "text_ko": "제가 경험한 최악의 경험이었습니다. 이 더위에 에어컨이 작동하지 않았습니다. 리셉션에 물었더니 창문을 열라고 했습니다. 호텔은 서비스에서 멀리 떨어져 있고 카이세리 구석에 있습니다. 인터넷은 매우 형편없고 서비스는 매우 나쁩니다. 3박을 하려고 했기 때문에 아이디어를 취소하고 두 번째 호텔을 잡았습니다. 전혀 추천하지 않습니다..",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1287266045",
+   "date": "2024-10-09",
+   "stay_month": "2024-10",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "커플",
+   "room": "슈페리어룸 (싱글베드 2개)",
+   "text": "Hotel is clean and close to the airport which was important for us because we arrived late.",
+   "text_en": "Hotel is clean and close to the airport which was important for us because we arrived late.",
+   "text_ko": "호텔은 깨끗하고 공항과 ​​가까워서 좋았습니다. 우리가 늦게 도착했기 때문에 이 점이 중요했습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1233423477",
+   "date": "2024-08-24",
+   "stay_month": "2024-08",
+   "rating10": 7.5,
+   "sub": {},
+   "lang": "it",
+   "travel_type": "가족 단위",
+   "room": "슈페리어룸 퀸 침대 1개 (소파)",
+   "text": "Camere belle, arredamento nuovo, pulitissimo, \na pochi minuti dall'aeroporto. Perfetto per una notte di passaggio per andare o tornare dalla Cappadocia",
+   "text_en": "",
+   "text_ko": "좋은 객실, 새 가구, 매우 깨끗함, \n공항에서 몇 분. 카파도키아를 오가는 이동 중에 하룻밤을 보내기에 완벽합니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1703544951",
+   "date": "2025-10-09",
+   "stay_month": "2025-10",
+   "rating10": 3,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "1인 여행자",
+   "room": "슈페리어룸 퀸 침대 1개 (소파)",
+   "text": "Not the best Novotel l’ve stayed at. The breakfast was very very basic. The staff were not really friendly or helpful. Definitely not a 4 star hotel at all.",
+   "text_en": "Not the best Novotel l’ve stayed at. The breakfast was very very basic. The staff were not really friendly or helpful. Definitely not a 4 star hotel at all.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1341778395",
+   "date": "2024-12-02",
+   "stay_month": "2024-10",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "커플",
+   "room": "슈페리어룸 (싱글베드 2개)",
+   "text": "Amazing front desk trying to help us set up food delivery app although communication was hard and not successful due to mobile number required. We end up go to nearer mall getting our dinner. Super comfy bed and super near to airport.",
+   "text_en": "Amazing front desk trying to help us set up food delivery app although communication was hard and not successful due to mobile number required. We end up go to nearer mall getting our dinner. Super comfy bed and super near to airport.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1347449925",
+   "date": "2024-12-06",
+   "stay_month": "2024-12",
+   "rating10": 9.5,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "가족 단위",
+   "room": "슈페리어룸 퀸 침대 1개 (소파)",
+   "text": "I had lovely experience,  they are very helpful and kind.",
+   "text_en": "I had lovely experience,  they are very helpful and kind.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1321491257",
+   "date": "2024-11-12",
+   "stay_month": "2024-11",
+   "rating10": 7.5,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "1인 여행자",
+   "room": "슈페리어룸 퀸 침대 1개 (소파)",
+   "text": "There was no swimming pool and the gym was a bit badic",
+   "text_en": "There was no swimming pool and the gym was a bit badic",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2174075341",
+   "date": "2026-11-15",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "친구와 여행",
+   "room": "슈페리어룸 퀸 침대 1개 (소파)",
+   "text": "房間很大，離市中心和機場都很近，很方便；服務員什麼的都很熱情，不過Wi-Fi需要註冊會員之類的有點麻煩。",
+   "text_en": "",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1825053209",
+   "date": "2026-01-25",
+   "stay_month": "2026-01",
+   "rating10": 10,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "Family",
+   "room": "Superior Queen Room with Sofa",
+   "text": "Otel şehir merkezinde, kayak merkezine yarım saat uzaklıkta bulunuyor. Odaları temiz, çalışanları güleryüzlü ve yardımsever. İhtiyaçlarımıza karşılık verdi. Kahvaltısı da ***et yeterli.",
+   "text_en": "The hotel is located in the city center, half an hour away from the ski resort. The rooms are clean, and the staff are friendly and helpful. It met all our needs. The breakfast was also quite sufficient.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1781840981",
+   "date": "2025-12-14",
+   "stay_month": "2025-12",
+   "rating10": 10,
+   "sub": {},
+   "lang": "vi",
+   "travel_type": "Family",
+   "room": "Superior Queen Suite with Sofa",
+   "text": "khách sạn gần sân bay, trung tâm, thuận tiện đi lại",
+   "text_en": "Hotel near the airport and city center, convenient for travel.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From US$76",
+  "currency": "USD",
+  "amount": 76.0
+ },
+ "review_pages": [
+  {
+   "url": "https://kr.trip.com/hotels/kayseri-hotel-detail-2215549/novotel-kayseri/review.html",
+   "fetched_at": "2026-12-04T08:34:26+00:00",
+   "added": 10
+  },
+  {
+   "url": "https://www.trip.com/hotels/kayseri-hotel-detail-2215549/novotel-kayseri/review.html",
+   "fetched_at": "2026-12-04T08:34:21+00:00",
+   "added": 2
+  }
+ ]
+}

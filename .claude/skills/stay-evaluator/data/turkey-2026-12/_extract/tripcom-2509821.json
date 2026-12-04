@@ -1,0 +1,994 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/istanbul-hotel-detail-2509821/taxim-lounge-hotel-special-category/",
+ "fetched_at": "2026-12-04T08:09:38+00:00",
+ "hotel_id": "2509821",
+ "name": "Taxim Lounge Hotel Special Category",
+ "star": 4,
+ "address": "Mahallesi, Katip Mustafa Çelebi, Hasnun Galip Sk. No: 9, Beyoglu, Istanbul, 34433, Türkiye",
+ "zone": "Taksim",
+ "lat": 41.034596,
+ "lng": 28.981609,
+ "traffic": "2,150 ft from Taksim Station, approx. 9 mins on foot",
+ "pois": [
+  {
+   "name": "Istiklal Avenue",
+   "distance": "1300 ft",
+   "walk_m": "390"
+  },
+  {
+   "name": "Historic Areas of Istanbul",
+   "distance": "1950 ft",
+   "walk_m": "600"
+  },
+  {
+   "name": "Bosphorus",
+   "distance": "4350 ft",
+   "walk_m": "1320"
+  },
+  {
+   "name": "Aga Hamami",
+   "distance": "700 ft",
+   "walk_m": "210"
+  },
+  {
+   "name": "Hatay Medeniyetler Sofrasi Taksim",
+   "distance": "1200 ft",
+   "walk_m": "370"
+  },
+  {
+   "name": "Çiçek Pasajı",
+   "distance": "1250 ft",
+   "walk_m": "380"
+  },
+  {
+   "name": "Galata Tower",
+   "distance": "1.7 miles",
+   "walk_m": "2790"
+  },
+  {
+   "name": "The Museum of Innocence",
+   "distance": "1750 ft",
+   "walk_m": "540"
+  },
+  {
+   "name": "Church of Saint Anthony of Padua",
+   "distance": "1950 ft",
+   "walk_m": "600"
+  },
+  {
+   "name": "Taksim Gezi Park",
+   "distance": "2250 ft",
+   "walk_m": "690"
+  }
+ ],
+ "rating": {
+  "score": 9.2,
+  "count": 151,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 9.3,
+   "location": 9.3,
+   "service": 9.5,
+   "facilities": 8.9
+  },
+  "positive_reviews": 145,
+  "negative_reviews": 6,
+  "level": "Great"
+ },
+ "tags": [
+  {
+   "name": "Delicious breakfast",
+   "count": 46,
+   "positive": true
+  },
+  {
+   "name": "Average sound insulation",
+   "count": 20,
+   "positive": false
+  },
+  {
+   "name": "Easy to get around",
+   "count": 16,
+   "positive": true
+  },
+  {
+   "name": "Convenient location",
+   "count": 14,
+   "positive": true
+  },
+  {
+   "name": "Large rooms",
+   "count": 11,
+   "positive": true
+  },
+  {
+   "name": "Close to metro",
+   "count": 9,
+   "positive": true
+  },
+  {
+   "name": "Comfortable bed",
+   "count": 8,
+   "positive": true
+  },
+  {
+   "name": "Friendly front desk staff",
+   "count": 7,
+   "positive": true
+  }
+ ],
+ "negative_tags": [],
+ "ai_summary": [
+  {
+   "title": "Location",
+   "positive": true,
+   "based_on": 1,
+   "text": "The hotel is conveniently located near Istiklal Street, offering easy access to Taksim Square and major landmarks. It's ideal for exploring the city and is close to public transportation, making it a strategic choice for visitors.(based on 1 review)"
+  },
+  {
+   "title": "Service Quality",
+   "positive": true,
+   "based_on": null,
+   "text": "The staff is consistently praised for their friendliness and helpfulness. Guests appreciate their attentiveness and willingness to assist with any needs, often going above and beyond to ensure a pleasant stay."
+  },
+  {
+   "title": "Guest Suggestion",
+   "positive": false,
+   "based_on": 6,
+   "text": "Some customers suggest improving the responsiveness and attentiveness of the service team, as well as ensuring fair treatment of all guests regardless of nationality, particularly in room allocations.(based on 6 reviews)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "After 14:00",
+  "Check-out": "Before 12:00",
+  "note2": "Front desk hours: 24/7"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "Free",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Parking": [
+   {
+    "name": "Public parking",
+    "label": "Additional charge",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: Off-site parking",
+     "Charges: Charge, €10.00 (approx. KRW 14,307) Daily",
+     "Reservations: Not required"
+    ]
+   }
+  ],
+  "Parking (설명)": [
+   {
+    "name": "Public (not only for guests) is available Off-site parking, and Charge, €10.00 (approx. KRW 14,307) Daily. Reservation not needed.",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Transportation": [
+   {
+    "name": "Taxi booking service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Shuttle service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Airport pick-up",
+    "label": "Additional charge",
+    "icon": "pickup",
+    "info": [
+     "Name: Airport pick-up"
+    ]
+   },
+   {
+    "name": "Airport drop-off",
+    "label": "Additional charge",
+    "icon": "",
+    "info": [
+     "Name: Airport drop-off"
+    ]
+   }
+  ],
+  "Restaurant": [
+   {
+    "name": "Breakfast Room",
+    "label": "",
+    "icon": "restaurantline",
+    "info": [
+     "Style: A la carte, Buffet",
+     "Cuisine: International, Turkish",
+     "Open for: Breakfast",
+     "Special dietary options: Dairy-free, Gluten-free, Halal, Vegan, Vegetarian",
+     "Ambience: Modern",
+     "Business hours: [Mon - Sun] 07:30-10:30"
+    ]
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Concierge service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Express check-in and check-out",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Safe at front desk",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Bellhop",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Luggage storage",
+    "label": "Free",
+    "icon": "baggage",
+    "info": []
+   },
+   {
+    "name": "Wake-up call",
+    "label": "",
+    "icon": "wakeUp",
+    "info": []
+   },
+   {
+    "name": "Tour and ticket booking service",
+    "label": "",
+    "icon": "polyglot",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Turkish",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Food & drink": [
+   {
+    "name": "Alcohol-free rooms (on request)",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "Water purifier",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Elevator",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ventilation system",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "No smoking in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Outdoor furniture",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoking area",
+    "label": "",
+    "icon": "smoking",
+    "info": []
+   },
+   {
+    "name": "Garden",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Cleaning services": [
+   {
+    "name": "Laundry service (off-site)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Dry cleaning",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ironing service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Accessibility": [
+   {
+    "name": "Handrails on stairs",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Visual alarm devices in hallways",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Safety & security": [
+   {
+    "name": "CCTV in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "First aid kit",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire extinguisher",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Security personnel",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Intruder alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoke detector",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Public parking",
+  "Airport pick-up",
+  "Luggage storage",
+  "Restaurant",
+  "Airport drop-off",
+  "Taxi booking service",
+  "Wake-up call",
+  "Wi-Fi in public areas"
+ ],
+ "rooms": [
+  {
+   "name": "Standard Double Room",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed"
+   ],
+   "max_person": 2,
+   "area": "20m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping",
+    "Bath towels"
+   ]
+  },
+  {
+   "name": "Comfort Triple Room",
+   "bed": "3 Single bed",
+   "bed_detail": [
+    "3 Single bed"
+   ],
+   "max_person": 3,
+   "area": "35m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping",
+    "Bath towels"
+   ]
+  },
+  {
+   "name": "Economy Double Room",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed"
+   ],
+   "max_person": 2,
+   "area": "14m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping"
+   ]
+  },
+  {
+   "name": "Standard Twin Room",
+   "bed": "2 Single bed",
+   "bed_detail": [
+    "2 Single bed"
+   ],
+   "max_person": 2,
+   "area": "20m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping"
+   ]
+  },
+  {
+   "name": "Comfort Quarduple Room",
+   "bed": "1 Queen bed and 2 Single bed",
+   "bed_detail": [
+    "1 Queen bed and 2 Single bed"
+   ],
+   "max_person": 4,
+   "area": "35m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping"
+   ]
+  },
+  {
+   "name": "Superior Double Room",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed"
+   ],
+   "max_person": 2,
+   "area": "25m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping"
+   ]
+  },
+  {
+   "name": "Family Quadruple Room, 1 Bedroom",
+   "bed": "1 Queen bed and 2 Single bed",
+   "bed_detail": [
+    "1 Queen bed and 2 Single bed"
+   ],
+   "max_person": 4,
+   "area": "41m²",
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "Daily housekeeping",
+    "Bath towels"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2026-11-01",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Solo traveler",
+   "room": "Economy Double Room",
+   "text": "麻雀雖小，五臟俱全，房間裏東西很全，甚至還有針線包\n工作人員特別熱情，服務好，還幫忙辦理了延遲退房，位置也很好，下次還會來的",
+   "text_en": "Though small, it has everything you need. The room is fully equipped and even includes a sewing kit. The staff are exceptionally warm and provide great service, and they even helped me arrange a late check-out. The location is also fantastic. I will definitely stay here again next time!",
+   "hotel_reply": true,
+   "id": "2160057274",
+   "text_ko": "방은 비록 작지만 알차게 모든 게 다 갖춰져 있고, 심지어 반창고와 바늘쌈지(반짇고리)까지 준비되어 있었어요.\n직원분들이 정말 친절하시고 서비스도 좋았으며, 레이트 체크아웃(늦은 퇴실)도 도와주셨어요. 위치도 아주 좋아서 다음에 또 방문할 의향이 있습니다."
+  },
+  {
+   "date": "2026-08-21",
+   "stay_month": "2026-08",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Family",
+   "room": "Standard Double Room",
+   "text": "Хороший отель, дружелюбный ресепшн, рядом Истикляль, завтраки однообразные, турецкие.",
+   "text_en": "Good hotel, friendly reception. Close to Istiklal. Breakfasts were a bit repetitive, typical Turkish fare.",
+   "hotel_reply": false,
+   "id": "2073955572"
+  },
+  {
+   "date": "2026-07-28",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Twin Room",
+   "text": "The hotel is located in the Taksim area, near a pedestrian shopping street, offering convenient access and walking distance to major landmarks.\n\nThe hotel is very clean, with beautiful, luxurious vintage-style décor.\n\nThe reception staff provided excellent service; they were attentive to customers, cheerful, helped with luggage, and offered good recommendations.\n\nIt’s reasonably priced at €65 per night, depending on the day, but I think it’s great value.\n\nIf I have the chance to visit Istanbul again, I would stay here once more, and I would like to recommend this hotel to anyone planning a trip to Istanbul.",
+   "text_en": "The hotel is located in the Taksim area, near a pedestrian shopping street, offering convenient access and walking distance to major landmarks.\n\nThe hotel is very clean, with beautiful, luxurious vintage-style décor.\n\nThe reception staff provided excellent service; they were attentive to customers, cheerful, helped with luggage, and offered good recommendations.\n\nIt’s reasonably priced at €65 per night, depending on the day, but I think it’s great value.\n\nIf I have the chance to visit Istanbul again, I would stay here once more, and I would like to recommend this hotel to anyone planning a trip to Istanbul.",
+   "hotel_reply": false,
+   "id": "2040353367",
+   "text_ko": "이 호텔은 탁심 지역의 보행자 전용 쇼핑 거리 근처에 위치해 있어 주요 랜드마크까지 걸어서 갈 수 있는 편리한 입지를 자랑합니다.\n\n호텔은 매우 깨끗하고 아름답고 고급스러운 빈티지 스타일의 인테리어로 꾸며져 있습니다.\n\n프런트 직원들은 훌륭한 서비스를 제공했습니다. 친절하고 밝은 미소로 고객을 응대하고, 짐 운반을 도와주었으며, 좋은 추천도 해주었습니다.\n\n숙박비는 요일에 따라 다르지만 1박에 65유로로 합리적인 편이며, 가격 대비 만족도가 매우 높습니다.\n\n만약 이스탄불에 다시 방문할 기회가 생긴다면 이 호텔에 다시 묵을 것이며, 이스탄불 여행을 계획하는 모든 분께 이 호텔을 추천하고 싶습니다."
+  },
+  {
+   "date": "2026-10-25",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Couple",
+   "room": "Superior Double Room",
+   "text": "Отличное место. Всё очень чистенько, очень удобное местоположение откуда можно и до метро дойти и до некоторых достопримечательностей.\nПерсонал очень вежливый и дружелюбный.\nОчень рекомендую",
+   "text_en": "Great location. Everything is very clean, and it's in a very convenient spot within walking distance to both the subway and several attractions. The staff are very polite and friendly. Highly recommended!",
+   "hotel_reply": true,
+   "id": "2152375357"
+  },
+  {
+   "date": "2026-10-19",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "nl",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Twin Room",
+   "text": "Prima prijs- kwaliteit. Geweldige locatie. Alleen hinderlijk dat muziek tot diep in de nacht door wordt gespeeld. Ontbijt erg uitgebreid.",
+   "text_en": "Great value for money. Fantastic location. The only downside was the loud music playing late into the night. The breakfast offered a very wide selection.",
+   "hotel_reply": true,
+   "id": "2144759357"
+  },
+  {
+   "date": "2026-10-24",
+   "stay_month": "2026-10",
+   "rating10": 6.5,
+   "sub": {
+    "ratingAll": 6.5,
+    "ratingLocation": 4,
+    "ratingFacility": 6,
+    "ratingService": 8,
+    "ratingRoom": 8
+   },
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Twin Room",
+   "text": "地理位置好，就是旁邊歌廳一直到晚上3點才消停，休息不好。",
+   "text_en": "Great location, but the karaoke bar next door kept making noise until 3 AM, so I didn't get a good rest.",
+   "hotel_reply": true,
+   "id": "2150606815",
+   "text_ko": "위치는 좋지만, 바로 옆 노래방(단란주점) 소음이 새벽 3시까지 계속돼서 제대로 쉬지 못했습니다."
+  },
+  {
+   "date": "2026-10-19",
+   "stay_month": "2026-10",
+   "rating10": 8.5,
+   "sub": {
+    "ratingAll": 8.5,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 8
+   },
+   "lang": "ru",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Double Room",
+   "text": "Отель с хорошим местоположением \nВ 2х минутах от главной улицы Истикляль \nБлизко автобусная остановка и метро на Таксим \nНомера не новые , но довольно чистые \nУборка каждый день , завтраки стандартные для таких отелей , выбор не супер большой , но нам хватало до обеда ) \nПерсонал вежливый ! В основном все понравилось",
+   "text_en": "Hotel with a great location! Just a 2-minute walk from the main Istiklal Avenue, and close to the bus stop and Taksim metro station. The rooms are not brand new, but quite clean. Housekeeping is daily. Breakfast is standard for this type of hotel—the selection isn't huge, but it held us over until lunch. The staff is polite! Overall, we really enjoyed our stay.",
+   "hotel_reply": true,
+   "id": "2145896066"
+  },
+  {
+   "date": "2026-10-18",
+   "stay_month": "2026-10",
+   "rating10": 9,
+   "sub": {
+    "ratingAll": 9,
+    "ratingLocation": 6,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Couple",
+   "room": "Economy Double Room",
+   "text": "Сам отель супер! \nУборка каждое утро, свежие полотенца, постель, моют полы. Брали номер с включенным завтраком, да, завтрак каждый день один и тот же,но поверьте это лучше чем идти и завтракать где то в кофейне) каждый день собираешь себе разное блюдо и вуаля. Персонал очень вежливый и приятный \nНО \nОДНО БОЛЬШОЕ И ЖИРНОЕ НО \nНаш но но окном выходил на сторону баров и первые три дня еще было терпимо( беруши, уставшие) засыпали быстро.\nНо бары шумят в 21:00 и до 04:00 !!! \nПричем там не красивое пение, а вой местных артистов, на просьбу сменить нам номер, нам отказали и принесли беруши) \nПоэтому если вам хочется после прогулок тишины и умиротворения, то точно не этот отель, хотя его расположение очень удобное и до трамваев и до ближайших достопримечательностей, в округе так же много вкусных и не дорогих кафе.\nТак же у них есть трансфер из аэропорта IST,1700лир, что дешевле, чем вышло по таксометру.",
+   "text_en": "The hotel itself is super! Housekeeping every morning, fresh towels, clean bed linen, and the floors are mopped. We booked a room with breakfast included. Yes, the breakfast is the same every day, but trust me, it’s better than going out to a café. You can put together a different plate every day and voila! The staff are very polite and pleasant.\n\nBUT\nONE BIG AND MAJOR BUT\nOur window faced the bar street. The first three days were tolerable (we had earplugs and were tired), so we fell asleep quickly.\nBUT the bars make noise from 9:00 PM to 4:00 AM!!! \nAnd it’s not nice singing, but the howling of local performers. When we asked to change our room, we were refused and given earplugs instead :)\n\nTherefore, if you want peace and quiet after a day of walking, this is definitely not the hotel for you, although its location is very convenient—close to the trams and major attractions, and there are plenty of delicious and affordable cafés in the neighborhood.\n\nThey also offer an airport transfer from IST for 1,700 lira, which is cheaper than what a taxi meter would cost.",
+   "hotel_reply": true,
+   "id": "2143522378"
+  },
+  {
+   "date": "2026-10-03",
+   "stay_month": "2026-09",
+   "rating10": 5.5,
+   "sub": {
+    "ratingAll": 5.5,
+    "ratingLocation": 10,
+    "ratingFacility": 2,
+    "ratingService": 6,
+    "ratingRoom": 4
+   },
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Standard Twin Room",
+   "text": "Although the location is very convenient,  I had a hard time in sleeping. Close to the center of the downtown area, with bars and nightclubs next door, and particularly because the adjacent building was a nightclub, from 9 PM to 2 AM with the heavy bass and drums echoing,. If you're choosing this place to party at the nightclub, it's a good choice, but if your goal is to get some rest, you should avoid it. \n\nThe hotel is old. Unpleasant smell from the drain. I think the water drainage and toilet drainage probably go through the same route. The hair dryer went broke during drying hair, and the fluorescent light at the vanity started flickering. \n\nThe staff working at the hotel were friendly and listened our complaints from heart. \n\nThe unfortunate thing is that these were not fixed during our stay. This can only be corrected by regular maintenance.",
+   "text_en": "Although the location is very convenient,  I had a hard time in sleeping. Close to the center of the downtown area, with bars and nightclubs next door, and particularly because the adjacent building was a nightclub, from 9 PM to 2 AM with the heavy bass and drums echoing,. If you're choosing this place to party at the nightclub, it's a good choice, but if your goal is to get some rest, you should avoid it. \n\nThe hotel is old. Unpleasant smell from the drain. I think the water drainage and toilet drainage probably go through the same route. The hair dryer went broke during drying hair, and the fluorescent light at the vanity started flickering. \n\nThe staff working at the hotel were friendly and listened our complaints from heart. \n\nThe unfortunate thing is that these were not fixed during our stay. This can only be corrected by regular maintenance.",
+   "hotel_reply": false,
+   "id": "2124962376"
+  },
+  {
+   "date": "2026-10-13",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Solo traveler",
+   "room": "Economy Double Room",
+   "text": "Расположение очень удобное, метро в 5-7 минутах, трамвай. Чистота в номере, вкусные и разнообразные завтраки, приветливый персонал, готовый помочь. Единственный минус- это шум с улицы с позднего вечера и до 2 часов ночи из кафе поблизости , а днем тихо.",
+   "text_en": "The location is very convenient, with the subway and tram just a 5-7 minute walk away. The room was clean, breakfasts were delicious and varied, and the staff were friendly and ready to help. The only downside is the street noise from a nearby café, which lasts from late evening until 2 AM, though it's quiet during the day.",
+   "hotel_reply": true,
+   "id": "2138234906"
+  },
+  {
+   "id": "2110081331",
+   "date": "2026-09-20",
+   "stay_month": "2026-09",
+   "rating10": 8.5,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Economy Double Room",
+   "text": "Location is about 15min walk from HavaIst bus stop at Point Hotel Taksim. Booked a standard room, a bit small but ok. The only issue is the room facing the street and has Bar with loud music very night till 2am.",
+   "text_en": "Location is about 15min walk from HavaIst bus stop at Point Hotel Taksim. Booked a standard room, a bit small but ok. The only issue is the room facing the street and has Bar with loud music very night till 2am.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2106272649",
+   "date": "2026-09-17",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Comfort Triple Room",
+   "text": "還算不錯，就是週六晚上週邊酒吧比較吵。早餐比較美味可口，服務員態度也不錯，交通各方面還不錯。比較值得推薦",
+   "text_en": "It was pretty good overall, though the surrounding bars were a bit noisy on Saturday night. The breakfast was delicious, and the staff were friendly. The transportation was also quite convenient. I'd definitely recommend it.",
+   "text_ko": "나쁘지 않았어요. 다만 토요일 밤에 주변 바들이 좀 시끄러웠네요. 아침 식사는 맛있고 괜찮았고, 직원들도 친절했어요. 교통편도 전반적으로 좋았습니다. 추천할 만해요.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1869856070",
+   "date": "2026-03-09",
+   "stay_month": "2026-03",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Standard Double Room",
+   "text": "My favorite hotel in Istanbul, I stay there more than 10 times and every time I will visit Istanbul I will book the same hotel.\nVery nice stuff, location amazing in the middle of taxim street. Clean breakfast is nice\nAll is ok",
+   "text_en": "My favorite hotel in Istanbul, I stay there more than 10 times and every time I will visit Istanbul I will book the same hotel.\nVery nice stuff, location amazing in the middle of taxim street. Clean breakfast is nice\nAll is ok",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2080759034",
+   "date": "2026-08-26",
+   "stay_month": "2026-08",
+   "rating10": 5.5,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Superior Double Room",
+   "text": "We booked two rooms. in one of the room the AC was not working at all and the hotel didn't do anything to fix it despite asking two times at the reception. We couldn't sleep comfortably due to the hot environment. in the same room, the room lightning was not good at all. Their breakfast was good though.",
+   "text_en": "We booked two rooms. in one of the room the AC was not working at all and the hotel didn't do anything to fix it despite asking two times at the reception. We couldn't sleep comfortably due to the hot environment. in the same room, the room lightning was not good at all. Their breakfast was good though.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2071172449",
+   "date": "2026-08-19",
+   "stay_month": "2026-08",
+   "rating10": 7,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Comfort Triple Room",
+   "text": "這家酒店地理位置在獨立大街旁邊的巷子裏，類似住在上海南京路步行街旁邊。挨着酒吧街，周邊餐飲門店很多，晚上人流量大、環境比較嘈雜，對睡眠淺的人來説休息會受一定影響。衞生方面整體表現一般，床單枕套上能看到洗不掉的黃色污漬，細節打理還有提升空間。不過值得肯定的是前台和客房服務人員態度都很友善，每天每人可以領一瓶礦泉水，退房後可以寄存行李，服務響應比較貼心，這一點體驗感不錯。",
+   "text_en": "This hotel is located in an alley right off Istiklal Avenue, similar to staying near Nanjing Road Pedestrian Street in Shanghai. It's next to a bar street with many dining options nearby, so it gets crowded and noisy at night. This might affect light sleepers. Overall, the cleanliness was just okay; I noticed some unremovable yellow stains on the bedsheets and pillowcases, suggesting room for improvement in detailed cleaning. However, the front desk and housekeeping staff were very friendly. Each guest can get a complimentary bottle of mineral water daily, and you can store your luggage after check-out, which is a thoughtful and appreciated service.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1797151890",
+   "date": "2025-12-29",
+   "stay_month": "2025-11",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "가족 단위",
+   "room": "컴포트 3인룸",
+   "text": "탁심광장 도보 10분 이내 거리로 접근성이 매우 좋지만 골목에 위치하여 조금 불편할 수 있음. 뷰는 기대하지 말 것. 조식은 간단히 먹기 좋은 정도로 적당하며 오래된 건물을 리모델링 하여 분위기가 좋은 편. 직원분들이 매우매우매우매우매우 친절함. 공항 택시를 부탁했는데 32유로에 갔음. 호텔에서 불러준 택시 타고 공항을 두 번 갔는데 두번 다 추가요금이나 팁 요구 없었고 bitaksi 어플보다 훨씬 저렴함. 직원분들의 친절 하나가 이 호텔의 모든 단점을 커버하는 곳임. (물론 단점도 위 내용 빼면 딱히 없음)\n카이막 종류별로 다 살수 있는 마트가 도보 10분~15분 내 있어서 현지 스멜 풍기면서 장보는 재미도 좋았음.",
+   "text_en": "",
+   "text_ko": "탁심광장 도보 10분 이내 거리로 접근성이 매우 좋지만 골목에 위치하여 조금 불편할 수 있음. 뷰는 기대하지 말 것. 조식은 간단히 먹기 좋은 정도로 적당하며 오래된 건물을 리모델링 하여 분위기가 좋은 편. 직원분들이 매우매우매우매우매우 친절함. 공항 택시를 부탁했는데 32유로에 갔음. 호텔에서 불러준 택시 타고 공항을 두 번 갔는데 두번 다 추가요금이나 팁 요구 없었고 bitaksi 어플보다 훨씬 저렴함. 직원분들의 친절 하나가 이 호텔의 모든 단점을 커버하는 곳임. (물론 단점도 위 내용 빼면 딱히 없음)\n카이막 종류별로 다 살수 있는 마트가 도보 10분~15분 내 있어서 현지 스멜 풍기면서 장보는 재미도 좋았음.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2144741149",
+   "date": "2026-10-19",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "1인 여행자",
+   "room": "이코노미 더블룸",
+   "text": "地理位置十分優越 購物吃飯超方便",
+   "text_en": "",
+   "text_ko": "위치가 정말 좋고 쇼핑하며 밥 먹기 너무 편리해요.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1681354836",
+   "date": "2025-09-22",
+   "stay_month": "2025-09",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "가족 단위",
+   "room": "스탠다드 트윈룸",
+   "text": "탁심광장에서 도보로 약 5분거리에 있어서 주요 관광명소를 \n방문하기 편리하였습니다. 트램을 타려면 약 15분정도 걸어야 했지만 크게 불편한 정도는 아니었습니다. 룸이 1층이어서 로비에서의 상담내용이 좀 크게 들리는 부분도 있었지만 전체적으로 깨끗하고 친절하다는 느낌을 받았습니다. 특히 조식이 생각보다 잘나와서 너무 만족 스러웠습니다",
+   "text_en": "",
+   "text_ko": "탁심광장에서 도보로 약 5분거리에 있어서 주요 관광명소를 \n방문하기 편리하였습니다. 트램을 타려면 약 15분정도 걸어야 했지만 크게 불편한 정도는 아니었습니다. 룸이 1층이어서 로비에서의 상담내용이 좀 크게 들리는 부분도 있었지만 전체적으로 깨끗하고 친절하다는 느낌을 받았습니다. 특히 조식이 생각보다 잘나와서 너무 만족 스러웠습니다",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1636804880",
+   "date": "2025-08-17",
+   "stay_month": "2025-08",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "커플",
+   "room": "스탠다드 트윈룸",
+   "text": "조식이 매우 좋았으며 탁심 광장 근처라 여행하기 편리했습니다! 호텔 직원 모두 친절했습니다! 다음에 놀러가도 꼭 거기서 머물렀으면 좋겠습니다🤭",
+   "text_en": "",
+   "text_ko": "조식이 매우 좋았으며 탁심 광장 근처라 여행하기 편리했습니다! 호텔 직원 모두 친절했습니다! 다음에 놀러가도 꼭 거기서 머물렀으면 좋겠습니다🤭",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1617301797",
+   "date": "2025-08-03",
+   "stay_month": "2025-07",
+   "rating10": 6.5,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "가족 단위",
+   "room": "스탠다드 트윈룸",
+   "text": "1층 길가쪽 방을 줬다. 췌약. 너뮤 어둡거 시꺼러우. 조식은 소쏘. 근데 3일 내나 똑같은 메누... 시리얼만 먹어는 아이",
+   "text_en": "",
+   "text_ko": "1층 길가쪽 방을 줬다. 췌약. 너뮤 어둡거 시꺼러우. 조식은 소쏘. 근데 3일 내나 똑같은 메누... 시리얼만 먹어는 아이",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1368556522",
+   "date": "2024-12-26",
+   "stay_month": "2024-12",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "가족 단위",
+   "room": "코지 4인룸",
+   "text": "경유하면서 잠깐이라도 튀르키예를 느끼기에 좋은 숙소입니다. 이스티칼 거리에 있어 밤늦게까지 도보로 누릴 수 있고, 침구와 숙소 모두 매우 깨끗하고 넓직했어요..(참고로 4인룸) 아침 조식도 맛있고 꼭 필요한 것만 있어요. 직원들도 매우 친절해요.",
+   "text_en": "",
+   "text_ko": "경유하면서 잠깐이라도 튀르키예를 느끼기에 좋은 숙소입니다. 이스티칼 거리에 있어 밤늦게까지 도보로 누릴 수 있고, 침구와 숙소 모두 매우 깨끗하고 넓직했어요..(참고로 4인룸) 아침 조식도 맛있고 꼭 필요한 것만 있어요. 직원들도 매우 친절해요.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1589711322",
+   "date": "2025-07-13",
+   "stay_month": "2025-07",
+   "rating10": 9.5,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "출장객",
+   "room": "이코노미 더블룸",
+   "text": "위치가 너무 훌륭하였습니다. 호텔도 깨끛하고 조식도 훌륭합니다.",
+   "text_en": "",
+   "text_ko": "위치가 너무 훌륭하였습니다. 호텔도 깨끛하고 조식도 훌륭합니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1654534408",
+   "date": "2025-08-30",
+   "stay_month": "2025-08",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "친구와 여행",
+   "room": "컴포트 3인룸",
+   "text": "넓고 깔금했어요 ㅋㅋ 또 갈수있음",
+   "text_en": "",
+   "text_ko": "넓고 깔금했어요 ㅋㅋ 또 갈수있음",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2110051545",
+   "date": "2026-09-20",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ru",
+   "travel_type": "친구와 여행",
+   "room": "컴포트 3인룸",
+   "text": "Красивый и чистый отель с удобным расположением. Завтраки небольшие, но все равно удачные. Персонал невероятно приятный и отзывчивый!",
+   "text_en": "",
+   "text_ko": "아름답고 깨끗하며 위치도 편리한 호텔입니다. 조식은 종류는 적지만 만족스럽습니다. 직원분들이 정말 친절하고 도움을 아끼지 않으셨어요!",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2012728157",
+   "date": "2026-07-08",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ru",
+   "travel_type": "가족 단위",
+   "room": "스탠다드 트윈룸",
+   "text": "Отель однозначно рекомендую - обстановка, атмосфера, расположение, сервис - все на хорошем уровне. Номер был с эркером на 1 этаже, не большая, но уютная комната, три окна и шторы блэк-аут. Со двора при закрытых окнах не было слышно шума, кондиционер работал хорошо. Нам все понравилось, будем останавливаться еще. Отдельное спасибо сотрудникам на ресепшен, самые приветливые, отзывчивые  и доброжелательные люди.",
+   "text_en": "",
+   "text_ko": "이 호텔을 강력 추천합니다. 인테리어, 분위기, 위치, 서비스 모두 최고였습니다. 1층에 있는 저희 방은 작지만 아늑했고, 창문이 세 개나 있었으며 암막 커튼이 설치되어 있었습니다. 창문을 닫으면 안뜰 소음이 전혀 들리지 않았고, 에어컨도 잘 작동했습니다. 모든 것이 마음에 들어서 다음에 꼭 다시 방문할 예정입니다. 특히 프런트 직원분들께 감사드립니다. 정말 친절하고 도움을 많이 주셨습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2004380742",
+   "date": "2026-07-01",
+   "stay_month": "2026-06",
+   "rating10": 9,
+   "sub": {},
+   "lang": "ru",
+   "travel_type": "커플",
+   "room": "스탠다드 더블룸",
+   "text": "В целом очень хороший отель. Расположен в самом центре, это и плюс, и при этом  минус: такси до самого отеля не идет, рядом много баров, музыка в которых громкая до 2х ночи. Если закрыть окно, в номере тихо, но кондей работает слабо. Поэтому выбор либо свежий воздух и громкая музыка, либо духота и тишина. Но это не было проблемой для меня. А вот то, что в номере нельзя весь свет выключить - проблема. Кнопка выключения не работала. Звать мастеров в 1 час ночи не стали, номер 402. Очень хочу отметить работу персонала: очень приветливые, отзывчивые, помогли вызвать такси, сопроводили до машины. Завтраки вкусные.",
+   "text_en": "",
+   "text_ko": "전반적으로 아주 좋은 호텔이었습니다. 시내 중심에 위치해 있다는 점은 장점이자 단점이기도 합니다. 호텔까지 택시가 오지 않고, 근처에 새벽 2시까지 시끄러운 음악을 틀어놓는 술집들이 많습니다. 창문을 닫으면 방은 조용하지만 에어컨이 약합니다. 그래서 신선한 공기와 시끄러운 음악을 즐기거나 답답한 정적을 견뎌야 합니다. 하지만 저는 크게 문제되지 않았습니다. 유일한 단점은 방의 모든 조명을 끌 수 없다는 것입니다. 전원 버튼이 작동하지 않았습니다. 새벽 1시에 402호에 묵었기 때문에 유지보수팀에 연락할 시간은 없었습니다. 직원분들께 정말 감사드립니다. 매우 친절하고 도움이 많이 되었으며, 택시를 불러주시고 차까지 바래다주셨습니다. 조식도 맛있었습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From KRW 53,217",
+  "currency": "KRW",
+  "amount": 53217.0
+ },
+ "review_pages": [
+  {
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-2509821/taxim-lounge-hotel-special-category/review.html",
+   "fetched_at": "2026-12-04T08:21:46+00:00",
+   "added": 5
+  },
+  {
+   "url": "https://kr.trip.com/hotels/istanbul-hotel-detail-2509821/taxim-lounge-hotel-special-category/review.html",
+   "fetched_at": "2026-12-04T08:21:52+00:00",
+   "added": 11
+  }
+ ]
+}

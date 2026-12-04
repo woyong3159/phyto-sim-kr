@@ -1,0 +1,280 @@
+{
+ "id": "B-emre-s-stone-house",
+ "segment": "B",
+ "name": "Emre's Stone House",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Sağlık, 1 Sk No.1, Goreme, 50180, Türkiye",
+ "coord": [
+  38.644199,
+  34.830802
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/goreme-hotel-detail-6069509/emre-s-stone-house/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.3,
+   "scale": 10,
+   "count": 77,
+   "categories": {
+    "cleanliness": 9.4,
+    "location": 9.5,
+    "service": 9.5,
+    "facilities": 9
+   },
+   "positive_reviews": 75,
+   "negative_reviews": 2,
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-6069509/emre-s-stone-house/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Triple Room",
+   "bed_text": "1 Double bed and 1 Single bed",
+   "area": "20m²",
+   "window": null
+  },
+  {
+   "name": "Single Room",
+   "bed_text": "1 Single bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Economy Double Room",
+   "bed_text": "1 Double bed",
+   "area": "20m²",
+   "window": null
+  },
+  {
+   "name": "Twin Room",
+   "bed_text": "2 Single bed",
+   "area": "20m²",
+   "window": null
+  },
+  {
+   "name": "Quadruple Room",
+   "bed_text": "2 Single bed and 1 Double bed",
+   "area": "30m²",
+   "window": null
+  },
+  {
+   "name": "Deluxe Double Room, 1 Bedroom, Hill View",
+   "bed_text": "1 Double bed",
+   "area": "25m²",
+   "window": null
+  },
+  {
+   "name": "Deluxe Triple Room, 1 Bedroom, Hill View",
+   "bed_text": "1 Double bed and 1 Single bed",
+   "area": "25m²",
+   "window": null
+  },
+  {
+   "name": "Economy Triple Room",
+   "bed_text": "1 Single bed and 1 Double bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Basic Suite",
+   "bed_text": "1 Single bed and 1 Double bed",
+   "area": "30m²",
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 48054.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/goreme-hotel-detail-6069509/emre-s-stone-house/",
+    "note": "From KRW 48,054"
+   }
+  }
+ ],
+ "facts": {
+  "luggage_storage": true,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Public (not only for guests) is available On-site parking. Reservation not needed.",
+   "type": "free_onsite",
+   "walk_m": 0,
+   "fee_krw_per_night": 0,
+   "reservation": "not_needed"
+  },
+  "key_spot_m": 186,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 9,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-06-08] very homy feeling/vibez the room was very neat/clean",
+    "[2026-04-06] the room was clean and spacious"
+   ]
+  },
+  "noise.road": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-02] it's quite noisy during the day, only getting quiet after 10:00 pm"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-02] the room is very small, the bed is soft, and the bathroom lacks counter space for toiletries"
+   ]
+  },
+  "bath.hot_water": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-02] later that afternoon, around 4 pm, we came back to the hotel wanting to make instant noodles, and the owner even boiled hot water for us"
+   ]
+  },
+  "loc.food": {
+   "pos": 17,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-06-08] the location is perfect too very close to everything",
+    "[2026-05-22] very good location"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 13,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-02] the owner is super nice too",
+    "[2026-06-08] the staff/owners were very nice and accomodating"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 3,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-06-08] and they serve delicious breakfast as well at the rooftop serving you with a beautiful view, i miss the place already",
+    "[2026-09-01] the breakfast was also delicious"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 14,
+  "winter_count": 0,
+  "skipped_older": 11,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "zh": 6,
+   "en": 6,
+   "ru": 1,
+   "ja": 1
+  },
+  "read_as": {
+   "en": 9,
+   "ko": 5
+  },
+  "tags_used": [
+   "Great location(38건→5)→loc.food",
+   "Great service(26건→5)→staff.friendliness",
+   "Clean and tidy(22건→5)→clean.room",
+   "Convenient location(9건→5)→loc.food"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "18.7 miles from Nevsehir Kapadokya Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "After 13:00",
+   "Check-out": "03:00–11:00",
+   "note2": "Front desk hours: [Mon-Sun]06:00–24:00",
+   "note3": "If you plan to arrive after 00:00 in the morning on the day following your check-in date, contact the property in advance.At the same time, please provide your check-in time"
+  },
+  "special_facility_hint": [],
+  "pois": [],
+  "ai_summary": [
+   {
+    "title": "Budget-friendly and Cozy Experience",
+    "positive": true,
+    "based_on": 22,
+    "text": "It is a budget-friendly homestay-style accommodation with a cozy and warm atmosphere, which makes guests feel relaxed and comfortable during their stay.(based on 22 reviews)"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 2,
+    "text": "Some customers suggest that the hotel could improve its room facilities, noise management, and service/amenity standards. These issues were consistently highlighted in the feedback provided.(based on 2 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Public parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: On-site parking",
+     "Reservations: Not required"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "balloon_pickup": true,
+   "balloon_pickup_note": "열기구 업체 상품의 호텔 픽업 구역에 괴레메 포함(Civitatis·Headout 상품 안내). 업체마다 다르고, 차가 못 들어가는 골목은 가까운 지점에서 픽업 — 예약 시 숙소 이름으로 확인"
+  },
+  "ratings_cross_check": [
+   {
+    "platform": "booking.com",
+    "score": 8.1,
+    "scale": 10,
+    "count": null,
+    "url": "https://www.booking.com/hotel/tr/emre-39-s-stone-house.html",
+    "note": "검색 결과 요약에 나온 값(2026-12-04, 페이지 직접 열람 아님·미검증)"
+   },
+   {
+    "platform": "hotelscombined.com",
+    "score": 8.5,
+    "scale": 10,
+    "count": 503,
+    "url": "https://hotelscombined.com/Hotel/Emres_Stone_House.htm",
+    "note": "검색 결과 요약에 나온 값(2026-12-04, 페이지 직접 열람 아님·미검증)"
+   }
+  ],
+  "availability": {
+   "status": "closed",
+   "checked_at": "2026-12-04",
+   "note": "여러 예약 사이트(Hotels.com·Expedia·Travelocity) 숙소 안내에 '11/15~3/31 휴업' 표시 — 최근 12개월 겨울 후기 0건과도 일치",
+   "source": "https://uk.hotels.com/ho629194/emre-s-stone-house-nevsehir-turkey"
+  }
+ }
+}

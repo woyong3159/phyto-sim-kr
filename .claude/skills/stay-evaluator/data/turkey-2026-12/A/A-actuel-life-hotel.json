@@ -1,0 +1,384 @@
+{
+ "id": "A-actuel-life-hotel",
+ "segment": "A",
+ "name": "Actuel Life Hotel",
+ "area": "Taksim",
+ "type": "hotel",
+ "character": [
+  "Taksim"
+ ],
+ "address": "Ergenekon, Dolapdere Cd. no: 128, Sisli, Istanbul, 34375, Türkiye",
+ "coord": [
+  41.04822,
+  28.98533
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-101121587/actuel-life-hotel/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 8.5,
+   "scale": 10,
+   "count": 126,
+   "categories": {
+    "cleanliness": 8.6,
+    "location": 8.4,
+    "service": 8.7,
+    "facilities": 8.4
+   },
+   "positive_reviews": 111,
+   "negative_reviews": 15,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-101121587/actuel-life-hotel/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Premium Room With Balcony",
+   "bed_text": "1 Queen bed",
+   "area": "24m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standart Room",
+   "bed_text": "1 Queen bed or 2 Single bed",
+   "area": "17-18m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Budget Room",
+   "bed_text": "1 Queen bed",
+   "area": "14-15m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Room",
+   "bed_text": "1 Queen bed",
+   "area": "19-20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Family Connected Room",
+   "bed_text": "1 Queen bed and 2 Single bed",
+   "area": "34m²",
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 56394.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-101121587/actuel-life-hotel/",
+    "note": "From KRW 56,394"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "private_bathroom": true,
+  "transit_walk_min": 13,
+  "parking": {
+   "type": null,
+   "note": "Trip.com 시설 목록에 '주차' 미제공 표시(아이콘 defect) — 주변 공영주차 직접 확인 필요"
+  }
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 2,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-27] they changed me for water, did not provide pillows and did not clean my room properly",
+    "[2026-09-19] its super clean the rooms smells good and the stuff are really polite and welcoming",
+    "[2026-10-12] i will say it was clean"
+   ]
+  },
+  "clean.bedding": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-20] the accommodation fee was supposed to include water, instant coffee, towels, and fresh bedding"
+   ]
+  },
+  "noise.road": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-20] the room offered a great view, the air conditioning was quiet and not noisy at all, and the toiletries were of good quality",
+    "[2026-07-22] everything was great – restaurants, shops, and lotus walk are all nearby, and the area is quiet"
+   ]
+  },
+  "noise.neighbors": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-04] the downsides are the very thin walls"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 5,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": []
+  },
+  "sleep.room_temp": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-20] the room offered a great view, the air conditioning was quiet and not noisy at all, and the toiletries were of good quality"
+   ]
+  },
+  "loc.food": {
+   "pos": 12,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-22] everything was great – restaurants, shops, and lotus walk are all nearby, and the area is quiet",
+    "[2026-09-29] the location is great,"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 3,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-29] you have to walk up a hill to get to osmanbey metro station",
+    "[2026-09-26] to get to all the cafes and public transport, you have to walk uphill",
+    "[2026-10-04] the location is also top-notch – a short uphill walk and you're already in the city center"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 6,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-20] to make matters worse, after we checked out, the owner's wife contacted us using her personal phone number to complain that we had left without thanking her and",
+    "[2026-11-13] the staff were so friendly they upgraded us to the deluxe room",
+    "[2026-10-02] the staff are always helpful"
+   ]
+  },
+  "staff.problem_solving": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-06-29] they upgraded my economy room to a standard room because of availability",
+    "[2026-11-13] the staff were so friendly they upgraded us to the deluxe room"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-26] breakfast wasn't included and it was expensive for such a room, and the internet was bad ((("
+   ]
+  },
+  "amen.wifi": {
+   "pos": 0,
+   "neg": 3,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-03] the only downside was the weak wi-fi signal",
+    "[2026-09-26] breakfast wasn't included and it was expensive for such a room, and the internet was bad (((",
+    "[2026-10-20] the wi-fi also did not work properly"
+   ]
+  }
+ },
+ "red_flags": [
+  {
+   "type": "forced_extra_charge",
+   "recent_count": 1,
+   "auto": true,
+   "quotes": [
+    "The male owner of this hotel treats customers like fraudsters. He encouraged us to pay by bank transfer instead of by card, claiming that card payments involved additional fees. However, transfers sent from the United States do not necessar"
+   ]
+  }
+ ],
+ "review_sample": {
+  "count_read": 17,
+  "winter_count": 1,
+  "skipped_older": 7,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "zh": 1,
+   "en": 8,
+   "ru": 6,
+   "tr": 1,
+   "de": 1
+  },
+  "read_as": {
+   "en": 17
+  },
+  "tags_used": [
+   "Great location(21건→5)→loc.food",
+   "Convenient location(8건→5)→loc.food",
+   "Comfortable bed(5건→5)→sleep.mattress"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "2,350 ft from metro station (Osmanbey), approx. 13 mins on foot",
+  "checkin_policy": {
+   "Check-in": "14:00–23:30",
+   "Check-out": "12:00–12:30",
+   "note2": "Front desk hours: 24/7",
+   "note3": "The host or staff will greet you upon arrival"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Istanbul Congress Center",
+    "distance": "3100 ft",
+    "walk_m": "950"
+   },
+   {
+    "name": "Cemal Reşit Rey Concert Hall",
+    "distance": "4250 ft",
+    "walk_m": "1300"
+   },
+   {
+    "name": "Istanbul Lutfi Kirdar International Convention & Exhibition Center",
+    "distance": "2950 ft",
+    "walk_m": "900"
+   },
+   {
+    "name": "Bosphorus",
+    "distance": "3.2 miles",
+    "walk_m": "5230"
+   },
+   {
+    "name": "Istiklal Avenue",
+    "distance": "1.5 miles",
+    "walk_m": "2460"
+   },
+   {
+    "name": "İBB Maçka Democracy Park",
+    "distance": "1.0 mile",
+    "walk_m": "1670"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Location",
+    "positive": true,
+    "based_on": 18,
+    "text": "The hotel is close to Taksim and Osmanbey metro station, with convenient access to shops, restaurants and cafes nearby; the surrounding area is quiet, making it easy to reach many locations in Istanbul.(based on 18 reviews)"
+   },
+   {
+    "title": "Service & Staff",
+    "positive": true,
+    "based_on": 27,
+    "text": "Staff are friendly, helpful and professional, providing smooth check-in services, responding to guest requests promptly, and creating a warm, welcoming atmosphere; some staff speak multiple languages, making international guests feel comfortable.(based on 27 reviews)"
+   },
+   {
+    "title": "Cleanliness & Facilities",
+    "positive": true,
+    "based_on": 5,
+    "text": "Rooms and public areas are kept clean, with comfortable beds, quiet air conditioning, good-quality toiletries, and regular daily housekeeping; the hotel offers good value for money for its budget rate.(based on 5 reviews)"
+   },
+   {
+    "title": "Other Advantages",
+    "positive": true,
+    "based_on": 23,
+    "text": "Rooms have nice views, the atmosphere is relaxing, and the hotel is suitable for short stays or rest; it has positive reviews for its overall experience, with many guests willing to return.(based on 23 reviews)"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 15,
+    "text": "Some customers suggest hotel improve room consistency, enhance internet access, adjust staff behavior, upgrade breakfast quality, fix air conditioning issues.(based on 15 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Parking",
+    "label": "",
+    "icon": "defect",
+    "info": []
+   }
+  ]
+ },
+ "manual": {
+  "options": [
+   {
+    "name": "Budget Room",
+    "bed_text": "1 queen bed",
+    "price": {
+     "amount": 131916,
+     "currency": "KRW",
+     "per": "stay",
+     "basis": "dated",
+     "taxes_included": true,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US",
+     "note": "Total price: KRW 131,916 1 room × 2 nights incl. taxes & fees"
+    },
+    "cancel_text": null,
+    "breakfast_included": null,
+    "list": "전체 목록(표시 객실)"
+   },
+   {
+    "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+    "bed_text": null,
+    "price": {
+     "amount": 56394.0,
+     "currency": "KRW",
+     "per": "night",
+     "basis": "reference",
+     "taxes_included": null,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/istanbul-hotel-detail-101121587/actuel-life-hotel/",
+     "note": "From KRW 56,394"
+    }
+   }
+  ],
+  "availability": {
+   "status": "available",
+   "checked_at": "2026-12-04",
+   "note": "Trip.com 날짜 검색 목록(12/26~28, 성인 2, 객실 1)에 판매 중으로 표시",
+   "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US"
+  },
+  "facts": {
+   "airport_min": 68,
+   "airport_mode": "도보 13분 + 지하철 M2→M11(환승 포함) 약 55분 EST",
+   "airport_source": "EST(공개 자료 합산): M2 탁심→가이레테페 3정거장 약 8분 + M2↔M11 환승 12~15분(FlyerTalk 이용기) + M11 가이레테페→이스탄불공항 약 30분(위키백과 M11·ftnnews) + 대기. Havaist 버스는 약 90분(wego·istanbul.com 안내)",
+   "extra_costs_known": true,
+   "extra_cost_krw_total": 0,
+   "extra_costs_note": "목록 총액이 '세금·수수료 포함'이고 현장 추가 결제 표시가 없음(2026-12-04)"
+  },
+  "red_flags": [
+   {
+    "type": "forced_extra_charge",
+    "recent_count": 1,
+    "auto": true,
+    "quotes": [
+     "The male owner of this hotel treats customers like fraudsters. He encouraged us to pay by bank transfer instead of by card, claiming that card payments involved additional fees. However, transfers sent from the United States do not necessar"
+    ],
+    "verified": "인용문 확인: 주인이 카드 수수료를 이유로 계좌이체를 권하고 입금 확인 문제로 다툼(2026-10) — 결제 관련 문제로 유지(단발 → 경고)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "id": "C-li-v-hotels-erci-yes",
+ "segment": "C",
+ "name": "LİV HOTELS ERCİYES",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Mehmet ozhaseki Bulvari, Hisarcik Erciyes Mahallesi, 38155, Türkiye",
+ "coord": [
+  38.533106,
+  35.529543
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-125760917/liv-hotels-erciyes/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 6.1,
+   "scale": 10,
+   "count": 3,
+   "categories": {
+    "cleanliness": 6.1,
+    "location": 6.1,
+    "service": 6.1,
+    "facilities": 6.1
+   },
+   "positive_reviews": 3,
+   "negative_reviews": null,
+   "url": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-125760917/liv-hotels-erciyes/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Standard King Room - Non-Smoking",
+   "bed_text": "1 King bed",
+   "area": "24m²",
+   "window": null
+  },
+  {
+   "name": "Suite",
+   "bed_text": "1 King bed",
+   "area": "36m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Twin Room",
+   "bed_text": "2 Single bed",
+   "area": "24m²",
+   "window": null
+  },
+  {
+   "name": "Superior Twin Room, 1 Bedroom, Non Smoking",
+   "bed_text": "2 Single bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Superior Double Room, 1 King Bed with Sofa Bed, Non Smoking",
+   "bed_text": "1 King bed and 1 Sofa bed",
+   "area": "36m²",
+   "window": null
+  },
+  {
+   "name": "Twin Suite",
+   "bed_text": "2 Single bed",
+   "area": "36m²",
+   "window": "Has window"
+  }
+ ],
+ "options": [],
+ "facts": {
+  "late_checkin": "24h",
+  "key_spot_m": 1070,
+  "key_spot_basis": "Trip.com 주변 시설 도보 거리(가장 가까운 리프트·스키장 지점)"
+ },
+ "mentions": {
+  "staff.friendliness": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-25 겨울] the staff were kind and helpful, the service was excellent,"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 1,
+  "winter_count": 1,
+  "skipped_older": 2,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "tr": 1
+  },
+  "read_as": {
+   "en": 1
+  },
+  "tags_used": [],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "16.2 miles from Kayseri Erkilet Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "14:00–00:30 the next day",
+   "Check-out": "Before 12:30",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Erciyes Kayak Merkezi - Kayak Kursu - Efsane Veysel Hoca",
+    "distance": "3500 ft",
+    "walk_m": "1070"
+   },
+   {
+    "name": "Erciyes Ski Resort",
+    "distance": "3600 ft",
+    "walk_m": "1090"
+   },
+   {
+    "name": "Deep Up Extreme",
+    "distance": "2900 ft",
+    "walk_m": "890"
+   },
+   {
+    "name": "Erciyes Rumeysa Hoca",
+    "distance": "3550 ft",
+    "walk_m": "1080"
+   },
+   {
+    "name": "Erciyes VIP",
+    "distance": "3600 ft",
+    "walk_m": "1090"
+   },
+   {
+    "name": "Erciyes Zirve Kayak Okulu ve Kafe",
+    "distance": "4000 ft",
+    "walk_m": "1220"
+   }
+  ],
+  "ai_summary": [],
+  "parking_raw": null
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 40,
+   "airport_mode": "렌터카, 카이세리 공항→테키르 게이트(문화관광부 안내 40분, skiresort.info 약 34분)",
+   "snow_access": "moderate",
+   "snow_access_note": "카이세리~스키장 산악도로는 혹한기에도 개방 유지(Hürriyet Daily News). 폭설 직후 체인 필요 가능(예약 사이트 언급, 미검증) → '완만·제설 보통'으로 판정"
+  },
+  "character": [
+   "에르지예스 테키르 게이트(스키장 안)"
+  ],
+  "area": "Erciyes Tekir"
+ }
+}

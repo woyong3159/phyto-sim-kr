@@ -1,0 +1,410 @@
+{
+ "id": "D-holiday-inn-istanbul-old-city-by-ihg",
+ "segment": "D",
+ "name": "Holiday Inn ISTANBUL - OLD CITY by IHG",
+ "area": "Laleli",
+ "type": "hotel",
+ "character": [
+  "Laleli"
+ ],
+ "address": "Gencturk Cad. Sirvanizade Sok, Kemal Paşa, Vezneciler Cd. No: 5, Fatih, Istanbul, 34134, Türkiye",
+ "coord": [
+  41.012064,
+  28.955007
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/istanbul-hotel-detail-744504/holiday-inn-istanbul-old-city-by-ihg/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 8.8,
+   "scale": 10,
+   "count": 117,
+   "categories": {
+    "cleanliness": 9.2,
+    "location": 8.9,
+    "service": 8.6,
+    "facilities": 8.6
+   },
+   "positive_reviews": 110,
+   "negative_reviews": 7,
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-744504/holiday-inn-istanbul-old-city-by-ihg/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Standard Room",
+   "bed_text": "1 Queen bed or 2 Single bed",
+   "area": "20m²",
+   "window": "Has window"
+  },
+  {
+   "name": "King Suite With Jaccuzi",
+   "bed_text": "1 King bed",
+   "area": "35-65m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Executive Room With Sofa Bed",
+   "bed_text": "1 Queen bed",
+   "area": "25-35m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Accessible Queen Room",
+   "bed_text": "1 Queen bed",
+   "area": "18-22m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Queen Room With Balcony",
+   "bed_text": "1 Queen bed",
+   "area": "45m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Room with 2 Single Beds",
+   "bed_text": "2 Single bed",
+   "area": "25m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Queen Room",
+   "bed_text": "1 Queen bed",
+   "area": "15-25m²",
+   "window": "Window faces hallway"
+  },
+  {
+   "name": "Queen Suite",
+   "bed_text": "1 Queen bed",
+   "area": "45m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Queen Suite With Balcony",
+   "bed_text": "1 Queen bed",
+   "area": "45m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Premium Queen Room",
+   "bed_text": "1 Sofa bed and 1 King bed",
+   "area": "28m²",
+   "window": "Has window"
+  },
+  {
+   "name": "King Suite with Balcony",
+   "bed_text": "1 King bed",
+   "area": "73m²",
+   "window": "Has window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 78634.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/istanbul-hotel-detail-744504/holiday-inn-istanbul-old-city-by-ihg/",
+    "note": "From KRW 78,634"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "private_bathroom": true,
+  "transit_walk_min": 7,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Public (not only for guests) is available On-site parking, and Charge, €10.00 (approx. KRW 14,307) Daily. Reservation not needed.",
+   "type": "near_fee_unknown",
+   "walk_m": 0,
+   "reservation": "not_needed"
+  }
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 11,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-26] 바닥이 그다지 깨끗하지 않았고",
+    "[2026-09-25] well-equipped, and the hotel was clean and tidy",
+    "[2026-08-03] the room was clean, tidy, and very comfortable"
+   ]
+  },
+  "noise.road": {
+   "pos": 2,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-17 겨울] the room walls were very thin as we had to endure a noisy neighbour who spoke very loudly up till past 10pm",
+    "[2026-09-30] the hotel's location is not far from the city center, and the surroundings are relatively quiet",
+    "[2026-01-24] centrally located, it is not on a main road, tucked away in a side street, so it is quiet"
+   ]
+  },
+  "noise.neighbors": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-17 겨울] the room walls were very thin as we had to endure a noisy neighbour who spoke very loudly up till past 10pm"
+   ]
+  },
+  "noise.night": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-08-13] also, every morning around 5 am, the call to prayer (adhan) will wake you up"
+   ]
+  },
+  "bath.hot_water": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-28] 샤워기에서는 따뜻한 물이 잘 나왔고"
+   ]
+  },
+  "bath.drainage": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-17 겨울] we also had a leaking shower hose that got fixed"
+   ]
+  },
+  "loc.food": {
+   "pos": 16,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-18] this is a holiday inn chain hotel with a decent location in the old town, making it convenient to get around",
+    "[2026-10-08] the only saving grace is the great location, as it's quite close to the old town attractions",
+    "[2026-10-10] the location is very lively and a parking lot is provided, making it convenient for self-driving trips",
+    "[2026-09-30] the hotel's location is not far from the city center, and the surroundings are relatively quiet"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 10,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-06] the service experience was very bad, and i do not recommend staying here",
+    "[2026-06-01] the environment is beautiful, and the service was excellent",
+    "[2026-09-17] a hotel in a great location with friendly staff, an adequate breakfast and smaller rooms, some of which, unfortunately, only have a window overlooking a narrow "
+   ]
+  },
+  "staff.problem_solving": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-17 겨울] we also had a leaking shower hose that got fixed"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 9,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-03] breakfast was delicious",
+    "[2026-09-17] a hotel in a great location with friendly staff, an adequate breakfast and smaller rooms, some of which, unfortunately, only have a window overlooking a narrow "
+   ]
+  },
+  "amen.wifi": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-28] 와이파이도 안정적이었습니다"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 20,
+  "winter_count": 2,
+  "skipped_older": 4,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "zh": 16,
+   "en": 4
+  },
+  "read_as": {
+   "en": 16,
+   "ko": 4
+  },
+  "tags_used": [
+   "Clean and tidy(30건→5)→clean.room",
+   "Great service(30건→5)→staff.friendliness",
+   "Convenient location(17건→5)→loc.food",
+   "Delicious breakfast(14건→5)→amen.breakfast"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "1,400 ft from metro station (Vezneciler), approx. 7 mins on foot",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "Before 12:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [
+   "turkish bath (hammam)",
+   "sauna"
+  ],
+  "pois": [
+   {
+    "name": "Historic Areas of Istanbul",
+    "distance": "3950 ft",
+    "walk_m": "1210"
+   },
+   {
+    "name": "Grand Bazaar",
+    "distance": "3950 ft",
+    "walk_m": "1210"
+   },
+   {
+    "name": "Sarachane Park",
+    "distance": "1200 ft",
+    "walk_m": "360"
+   },
+   {
+    "name": "Laleli Mosque",
+    "distance": "1300 ft",
+    "walk_m": "400"
+   },
+   {
+    "name": "Hagia Sophia",
+    "distance": "2.6 miles",
+    "walk_m": "4240"
+   },
+   {
+    "name": "Mehmet Emin Tokadi Tomb",
+    "distance": "1.6 miles",
+    "walk_m": "2530"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Service Quality",
+    "positive": true,
+    "based_on": null,
+    "text": "Staff are generally helpful and friendly, with notable mentions for being eager to assist with travel issues. They provide good service, enhancing the overall guest experience."
+   },
+   {
+    "title": "Cleanliness and Room Comfort",
+    "positive": true,
+    "based_on": null,
+    "text": "Rooms are clean and comfortable, with some being spacious enough for a comfortable stay. The hotel maintains cleanliness standards, contributing to a pleasant experience."
+   },
+   {
+    "title": "Breakfast",
+    "positive": true,
+    "based_on": null,
+    "text": "The breakfast is adequate, offering a good variety of fruits and a bright breakfast room. Guests can enjoy their meal while observing the surroundings, adding to the dining experience."
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 7,
+    "text": "Customers propose enhancing service quality through improved communication and attentive staff, addressing room issues like limited space, outdated facilities, and lack of natural views.(based on 7 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Public parking",
+    "label": "Additional charge",
+    "icon": "parking",
+    "info": [
+     "Type: Public (not only for guests)",
+     "Location: On-site parking",
+     "Charges: Charge, €10.00 (approx. KRW 14,307) Daily",
+     "Reservations: Not required"
+    ]
+   },
+   {
+    "name": "Car charging facilities",
+    "label": "",
+    "icon": "carChargingStation",
+    "info": [
+     "Location: On site",
+     "Charging method: Fast and slow charging",
+     "Type: Standard charging station"
+    ]
+   },
+   {
+    "name": "Valet parking",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "manual": {
+  "analyst": {
+   "noise.nye": {
+    "score": 3.5,
+    "reason": "구시가지 라렐리 — 탁심 행사 구역에서 약 4km 떨어짐. 단, 이 지역 새해 전야 상황 자료는 없음(중간보다 약간 높게)",
+    "tag": "EST"
+   }
+  },
+  "facts": {
+   "airport_min": 80,
+   "airport_mode": "M2 베즈네질레르→가이레테페 + M11(환승 포함) EST — 라렐리는 탁심보다 약 20분 더 걸림",
+   "airport_source": "EST(공개 자료 합산): M2 탁심→가이레테페 3정거장 약 8분 + M2↔M11 환승 12~15분(FlyerTalk 이용기) + M11 가이레테페→이스탄불공항 약 30분(위키백과 M11·ftnnews) + 대기. Havaist 버스는 약 90분(wego·istanbul.com 안내)"
+  },
+  "options": [
+   {
+    "name": "Standard Room with 2 Single Beds",
+    "bed_text": "2 single beds",
+    "price": {
+     "amount": 257978,
+     "currency": "KRW",
+     "per": "stay",
+     "basis": "neighbor_dated",
+     "taxes_included": true,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/list?city=532&checkin=2026-12-26&checkout=2026-12-28&adult=2&crn=1&children=0&curr=KRW&locale=en-US&listFilters=4~2*4*2",
+     "note": "A 구간(12/26~28) 날짜로 조회한 2박 총액 — D(12/31~1/2) 가격 아님. Total price: KRW 257,978 1 room × 2 nights incl. taxes & fees"
+    },
+    "cancel_text": null,
+    "breakfast_included": null,
+    "list": "트윈 필터 목록"
+   },
+   {
+    "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+    "bed_text": null,
+    "price": {
+     "amount": 78634.0,
+     "currency": "KRW",
+     "per": "night",
+     "basis": "reference",
+     "taxes_included": null,
+     "checked_at": "2026-12-04",
+     "source": "https://www.trip.com/hotels/istanbul-hotel-detail-744504/holiday-inn-istanbul-old-city-by-ihg/",
+     "note": "From KRW 78,634"
+    }
+   }
+  ]
+ }
+}

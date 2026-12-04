@@ -1,0 +1,248 @@
+{
+ "id": "B-bedrock-cave-hotel",
+ "segment": "B",
+ "name": "Bedrock Cave Hotel",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "İsali - Gaferli - Avcılar, Müdür Sk. no: 7, Goreme, 50180, Türkiye",
+ "coord": [
+  38.642192,
+  34.830456
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/goreme-hotel-detail-6313383/bedrock-cave-hotel/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 8.4,
+   "scale": 10,
+   "count": 110,
+   "categories": {
+    "cleanliness": 8.3,
+    "location": 8.8,
+    "service": 8.5,
+    "facilities": 8.1
+   },
+   "positive_reviews": 103,
+   "negative_reviews": 7,
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-6313383/bedrock-cave-hotel/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Standart Stone Room",
+   "bed_text": "1 Double bed",
+   "area": "30m²",
+   "window": null
+  },
+  {
+   "name": "Superior Cave Room",
+   "bed_text": "1 Double bed",
+   "area": "30m²",
+   "window": null
+  },
+  {
+   "name": "Deluxe Cave Jakuzi",
+   "bed_text": "1 Double bed",
+   "area": "35m²",
+   "window": "No window"
+  },
+  {
+   "name": "Superior Stone Jakuzi Room",
+   "bed_text": "1 Double bed",
+   "area": "30m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Stone Jakuzi Room",
+   "bed_text": "1 Double bed",
+   "area": null,
+   "window": "Has window"
+  },
+  {
+   "name": "King Suite",
+   "bed_text": "1 Queen bed",
+   "area": null,
+   "window": "May not have a window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 81811.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/goreme-hotel-detail-6313383/bedrock-cave-hotel/",
+    "note": "From KRW 81,811"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "key_spot_m": 177,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-28] all the rooms were extremely dusty because the walls were crumbling"
+   ]
+  },
+  "bath.drainage": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-28] the bathrooms flooded every time we took a shower, and the only shower with a proper glass door had a broken enclosure"
+   ]
+  },
+  "loc.food": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-06-07] great location -- you dont have to climb up so high every day",
+    "[2026-03-12] nice view location in the city easy and very convenient"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 2,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-18] it's very difficult to find it, and it's was a bit far and u need to climb to go up and you're taking the big luggage , bed a bit dirty",
+    "[2026-06-07] great location -- you dont have to climb up so high every day"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-28] the staff was not particularly friendly or courteous and showed little interest in helping or resolving these issues"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 8,
+  "winter_count": 2,
+  "skipped_older": 2,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 6,
+   "ja": 1,
+   "id": 1
+  },
+  "read_as": {
+   "en": 8
+  },
+  "tags_used": [],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "18.8 miles from Nevsehir Kapadokya Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "Before 11:30",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Hot Air Balloon Cappadocia",
+    "distance": "1250 ft",
+    "walk_m": "380"
+   },
+   {
+    "name": "Goreme Roma Castle",
+    "distance": "450 ft",
+    "walk_m": "130"
+   },
+   {
+    "name": "Gourd Lamps by Melih",
+    "distance": "450 ft",
+    "walk_m": "140"
+   },
+   {
+    "name": "Imperial Art Gallery",
+    "distance": "550 ft",
+    "walk_m": "170"
+   },
+   {
+    "name": "Göreme Milli Parkı",
+    "distance": "450 ft",
+    "walk_m": "130"
+   },
+   {
+    "name": "Tokalı Church",
+    "distance": "550 ft",
+    "walk_m": "170"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Location",
+    "positive": true,
+    "based_on": 3,
+    "text": "Many users highlight the hotel's excellent location, being close to city attractions, shops, restaurants, and ideal for viewing hot air balloons.(based on 3 reviews)"
+   },
+   {
+    "title": "Cleanliness",
+    "positive": true,
+    "based_on": null,
+    "text": "Some users mention the hotel was clean, like 'The hotel was clean'."
+   },
+   {
+    "title": "Staff",
+    "positive": true,
+    "based_on": null,
+    "text": "Staff are described as professional, helpful, and accommodating, such as 'The staff very professional and knowledgeable' and 'Staff was helpful in getting our events set up'."
+   },
+   {
+    "title": "Breakfast",
+    "positive": true,
+    "based_on": null,
+    "text": "Breakfast has varied and delicious options, e.g., 'The breakfast was delicious with so many authentic food options' and 'Breakfast spread exceeded our expectations'."
+   },
+   {
+    "title": "Atmosphere",
+    "positive": true,
+    "based_on": null,
+    "text": "Lighting creates a nice atmosphere, and some hotels have beautiful spots for photos, like 'the lighting created a nice atmosphere'"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 7,
+    "text": "Some customers suggest room facilities with leaks, poor AC; lack of privacy from short curtains; booking duplicates and refunds issues(based on 7 reviews)"
+   }
+  ],
+  "parking_raw": null
+ },
+ "manual": {
+  "facts": {
+   "balloon_pickup": true,
+   "balloon_pickup_note": "열기구 업체 상품의 호텔 픽업 구역에 괴레메 포함(Civitatis·Headout 상품 안내). 업체마다 다르고, 차가 못 들어가는 골목은 가까운 지점에서 픽업 — 예약 시 숙소 이름으로 확인"
+  }
+ }
+}

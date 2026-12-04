@@ -1,0 +1,1218 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/goreme-hotel-detail-127135195/kismet-cave-mansion/",
+ "fetched_at": "2026-12-04T08:10:51+00:00",
+ "hotel_id": "127135195",
+ "name": "Kismet Cave Mansion",
+ "star": 5,
+ "address": "Adnan Menderes Cad, Kağnı Yolu Sk. no: 8, Goreme, 50180, Türkiye",
+ "zone": "",
+ "lat": 38.646036,
+ "lng": 34.828504,
+ "traffic": "18.6 miles from Nevsehir Kapadokya Airport (straight line distance)",
+ "pois": [
+  {
+   "name": "Hot Air Balloon Cappadocia",
+   "distance": "1400 ft",
+   "walk_m": "420"
+  },
+  {
+   "name": "Cappadocia Workshop House",
+   "distance": "850 ft",
+   "walk_m": "260"
+  },
+  {
+   "name": "Elis Hamam",
+   "distance": "900 ft",
+   "walk_m": "270"
+  },
+  {
+   "name": "Balon Kalkış Noktası",
+   "distance": "1350 ft",
+   "walk_m": "410"
+  },
+  {
+   "name": "Cappadocia | UNESCO World Heritage Sites",
+   "distance": "1450 ft",
+   "walk_m": "440"
+  },
+  {
+   "name": "Discovery Balloons",
+   "distance": "1400 ft",
+   "walk_m": "430"
+  },
+  {
+   "name": "Light Of Cappadocia Workshop",
+   "distance": "1600 ft",
+   "walk_m": "490"
+  },
+  {
+   "name": "Goreme Roma Castle",
+   "distance": "1500 ft",
+   "walk_m": "460"
+  },
+  {
+   "name": "Cappadocia Workshops: Highlights in Türkiye Workshops",
+   "distance": "1600 ft",
+   "walk_m": "490"
+  },
+  {
+   "name": "Cappadocia Cultural Antique Collection",
+   "distance": "1750 ft",
+   "walk_m": "530"
+  }
+ ],
+ "rating": {
+  "score": 8.9,
+  "count": 122,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 8.9,
+   "location": 9.2,
+   "service": 8.9,
+   "facilities": 8.5
+  },
+  "positive_reviews": 115,
+  "negative_reviews": 7,
+  "level": "Very good"
+ },
+ "tags": [
+  {
+   "name": "Awesome stay",
+   "count": 39,
+   "positive": true
+  },
+  {
+   "name": "Delicious breakfast",
+   "count": 31,
+   "positive": true
+  },
+  {
+   "name": "Loved the view",
+   "count": 22,
+   "positive": true
+  },
+  {
+   "name": "Has rooms for families",
+   "count": 9,
+   "positive": true
+  },
+  {
+   "name": "Family activities available",
+   "count": 8,
+   "positive": true
+  },
+  {
+   "name": "Large rooms",
+   "count": 8,
+   "positive": true
+  },
+  {
+   "name": "Average sound insulation",
+   "count": 6,
+   "positive": false
+  },
+  {
+   "name": "Located downtown",
+   "count": 5,
+   "positive": true
+  }
+ ],
+ "negative_tags": [],
+ "ai_summary": [
+  {
+   "title": "Unique Experience",
+   "positive": true,
+   "based_on": 18,
+   "text": "Guests highly praise the unique experience of staying in a cave hotel, offering a distinct atmosphere with charming cave rooms. The terrace provides breathtaking views of the hot air balloons at sunrise, an unforgettable highlight of their stay.(based on 18 reviews)"
+  },
+  {
+   "title": "Guest Suggestion",
+   "positive": false,
+   "based_on": 7,
+   "text": "Some customers suggest avoiding the superior suite due to excessive noise and lack of cleaning, and caution against booking cave-style rooms as they may be dimly lit and poorly maintained.(based on 7 reviews)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "After 14:00",
+  "Check-out": "Before 11:00",
+  "note2": "Front desk hours: 24/7",
+  "note3": "The host or staff will greet you upon arrival",
+  "note4": "The property will provide check-in details after booking"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "Free",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Parking": [
+   {
+    "name": "Parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Street parking",
+     "Location: Off-site parking",
+     "Reservations: Reservation not possible",
+     "Availability: Limited parking spaces"
+    ]
+   }
+  ],
+  "Parking (설명)": [
+   {
+    "name": "Street parking is available Off-site parking. Limited parking spaces Reservation not possible",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Transportation": [
+   {
+    "name": "Taxi booking service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Car rentals",
+    "label": "",
+    "icon": "carRental",
+    "info": []
+   },
+   {
+    "name": "Public transport tickets available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Bicycle rental",
+    "label": "Additional charge",
+    "icon": "",
+    "info": [
+     "Charges: Fees apply, €25.00 (approx. KRW 35,767) Per day"
+    ]
+   },
+   {
+    "name": "Airport pick-up",
+    "label": "Additional charge",
+    "icon": "pickup",
+    "info": [
+     "Name: Priority airport pick-up",
+     "Airports: Kayseri Erkilet Airport, Nevsehir Kapadokya Airport",
+     "Charges: Fees apply, €12.00 (approx. KRW 17,168) Per person",
+     "Business hours: [Mon - Sun] 00:00-23:59",
+     "Reservations: Required. Contact the hotel at least 1 Day(s) in advance to make a reservation.",
+     "Car make: Mercedes-Benz"
+    ]
+   },
+   {
+    "name": "Airport drop-off",
+    "label": "Additional charge",
+    "icon": "",
+    "info": [
+     "Name: Priority airport drop-off",
+     "Airports: Kayseri Erkilet Airport, Nevsehir Kapadokya Airport",
+     "Charges: Fees apply, €12.00 (approx. KRW 17,168) Per person",
+     "Business hours: [Mon - Sun] 00:00-23:59",
+     "Reservations: Required. Contact the hotel at least 5 Hour(s) in advance to make a reservation.",
+     "Car make: Mercedes-Benz",
+     "Please note: Ride may be shared with other guests"
+    ]
+   }
+  ],
+  "Restaurant": [
+   {
+    "name": "Restaurant",
+    "label": "",
+    "icon": "restaurantline",
+    "info": [
+     "Open for: Breakfast",
+     "Business hours: [Mon - Sun] 08:30-10:30"
+    ]
+   }
+  ],
+  "Business services": [
+   {
+    "name": "Coworking spaces",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fax/copying service",
+    "label": "Free",
+    "icon": "printer",
+    "info": []
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Host welcome service",
+    "label": "",
+    "icon": "",
+    "info": [
+     "Business hours: [Mon - Sun] 08:30-20:00"
+    ]
+   },
+   {
+    "name": "Lockers available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Concierge service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "VIP check-in service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Express check-in and check-out",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Safe at front desk",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Luggage storage",
+    "label": "Free",
+    "icon": "baggage",
+    "info": []
+   },
+   {
+    "name": "Wake-up call",
+    "label": "",
+    "icon": "wakeUp",
+    "info": []
+   },
+   {
+    "name": "Translation tools available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Tour and ticket booking service",
+    "label": "",
+    "icon": "polyglot",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Turkish",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Japanese",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Food & drink": [
+   {
+    "name": "Alcohol-free rooms (on request)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Halal meals provided",
+    "label": "",
+    "icon": "",
+    "info": [
+     "Location: On site"
+    ]
+   },
+   {
+    "name": "Room service",
+    "label": "",
+    "icon": "",
+    "info": [
+     "Business hours: [Mon - Sun] 10:00-22:00"
+    ]
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "Water purifier",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Elevator",
+    "label": "",
+    "icon": "defect",
+    "info": []
+   },
+   {
+    "name": "Humidifier",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "No smoking in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Outdoor furniture",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoking area",
+    "label": "",
+    "icon": "smoking",
+    "info": []
+   },
+   {
+    "name": "Library",
+    "label": "",
+    "icon": "library",
+    "info": []
+   },
+   {
+    "name": "PA and sound system",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Non-smoking floor",
+    "label": "",
+    "icon": "noSmoking",
+    "info": []
+   }
+  ],
+  "Health & wellness": [
+   {
+    "name": "Sunbathing area",
+    "label": "",
+    "icon": "sunbath",
+    "info": []
+   },
+   {
+    "name": "Mountain climbing",
+    "label": "Off-site",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Mountain biking",
+    "label": "Off-site",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Rock climbing",
+    "label": "Off-site",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Horse riding",
+    "label": "Off-site",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Hiking",
+    "label": "Off-site",
+    "icon": "onfoot",
+    "info": []
+   }
+  ],
+  "Activities": [
+   {
+    "name": "Eco tours",
+    "label": "Off-site",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Cleaning services": [
+   {
+    "name": "Clothes dryer",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ironing service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (off-site)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (on-site)",
+    "label": "Additional charge",
+    "icon": "access",
+    "info": []
+   }
+  ],
+  "Facilities for children": [
+   {
+    "name": "Children's meals available",
+    "label": "",
+    "icon": "children",
+    "info": []
+   },
+   {
+    "name": "Children's slippers",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Childcare service",
+    "label": "Additional charge",
+    "icon": "childcaree",
+    "info": [
+     "Charges: Fees apply, €50.00 (approx. KRW 71,533) Per service"
+    ]
+   }
+  ],
+  "Accessibility": [
+   {
+    "name": "Handrails on stairs",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Stair-free main entrance",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Safety & security": [
+   {
+    "name": "First aid kit",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire extinguisher",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Security personnel",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Intruder alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoke detector",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "CCTV in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Carbon monoxide alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Sunbathing area",
+  "Horse riding",
+  "Hiking",
+  "Parking",
+  "Airport pick-up",
+  "Car rentals",
+  "Library",
+  "Restaurant",
+  "Taxi booking service",
+  "Airport drop-off",
+  "Childcare service",
+  "Tour and ticket booking service",
+  "Wi-Fi in public areas",
+  "Luggage storage",
+  "Bicycle rental"
+ ],
+ "rooms": [
+  {
+   "name": "Mansion Classic Room",
+   "bed": "1 Queen bed",
+   "bed_detail": [
+    "1 Queen bed(1m wide)"
+   ],
+   "max_person": 2,
+   "area": "30m²",
+   "window": "Window faces hallway",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping"
+   ]
+  },
+  {
+   "name": "Comfort Cave Room",
+   "bed": "1 King bed",
+   "bed_detail": [
+    "1 King bed(2m wide)"
+   ],
+   "max_person": 2,
+   "area": "35m²",
+   "window": "No window",
+   "facilities": [
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping",
+    "Video streaming services"
+   ]
+  },
+  {
+   "name": "Junior Cave Suite",
+   "bed": "1 King bed",
+   "bed_detail": [
+    "1 King bed(2m wide)"
+   ],
+   "max_person": 2,
+   "area": "35m²",
+   "window": null,
+   "facilities": [
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping",
+    "Video streaming services"
+   ]
+  },
+  {
+   "name": "Mansion Deluxe Room",
+   "bed": "1 King bed",
+   "bed_detail": [
+    "1 King bed(2m wide)"
+   ],
+   "max_person": 2,
+   "area": "40m²",
+   "window": "Has window",
+   "facilities": [
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping",
+    "Video streaming services"
+   ]
+  },
+  {
+   "name": "Honeymoon Cave Suite",
+   "bed": "1 King bed",
+   "bed_detail": [
+    "1 King bed(2m wide)"
+   ],
+   "max_person": 2,
+   "area": "50-70m²",
+   "window": "Has window",
+   "facilities": [
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping",
+    "Video streaming services"
+   ]
+  },
+  {
+   "name": "Comfort Family Suite",
+   "bed": "2 Single bed and 1 Queen bed",
+   "bed_detail": [
+    "2 Single bed(1m wide) and 1 Queen bed(1m wide)"
+   ],
+   "max_person": 4,
+   "area": "50m²",
+   "window": "Has window",
+   "facilities": [
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping",
+    "Video streaming services"
+   ]
+  },
+  {
+   "name": "Deluxe Family Suite",
+   "bed": "2 King bed",
+   "bed_detail": [
+    "2 King bed(2m wide)"
+   ],
+   "max_person": 4,
+   "area": "50m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping"
+   ]
+  },
+  {
+   "name": "Royal Panoramic Family Suite",
+   "bed": "1 King bed and 2 Single bed",
+   "bed_detail": [
+    "1 King bed(2m wide) and 2 Single bed(1m wide)"
+   ],
+   "max_person": 4,
+   "area": "50m²",
+   "window": "Has window",
+   "facilities": [
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping",
+    "Video streaming services"
+   ]
+  },
+  {
+   "name": "Royal Panoramic Suite",
+   "bed": "1 King bed",
+   "bed_detail": [
+    "1 King bed"
+   ],
+   "max_person": 2,
+   "area": "45m²",
+   "window": "Has window",
+   "facilities": [
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Daily housekeeping",
+    "Video streaming services"
+   ]
+  },
+  {
+   "name": "Standard Family Twin",
+   "bed": null,
+   "bed_detail": null,
+   "max_person": 4,
+   "area": "40m²",
+   "window": null,
+   "facilities": [
+    "Private bathroom",
+    "Minibar",
+    "Daily housekeeping",
+    "Video streaming services",
+    "Closed captioning for TV"
+   ]
+  },
+  {
+   "name": "Panoramic Room, Bathtub, Valley View",
+   "bed": "1 King bed",
+   "bed_detail": [
+    "1 King bed"
+   ],
+   "max_person": 2,
+   "area": null,
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "Daily housekeeping",
+    "Video streaming services"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2026-12-02",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Business traveler",
+   "room": "Comfort Family Suite",
+   "text": "非常非常推薦這一家寶藏酒店，也非常非常感謝酒店大叔福如克先生的款待。\n我們是3天兩夜的行程，住在該洞穴酒店 24小時地暖供應，環境乾淨衞生，早餐也非常好吃（牛奶是老闆自己的奶牛奶，非常鮮！）坐在早餐店裡就能看到熱氣球，並且露台也可以看到熱氣球。\n在酒店可以直接找福如克大叔幫忙訂好熱氣球和一切行程，大叔不會坑我們，我們3個人坐熱氣球，7個人一個籃子 一個人才500塊錢，真的是非常划算，沒有多收我們錢，福如克大叔會説英文，非常好溝通，他也很熱心的開車帶我們去他的農場嘗葡萄，跟我們一起吃晚宴，帶我們去買紅酒（幫我們砍價）、做陶瓷，騎馬，一路上非常開心，我們沒有報所謂的紅線綠線，我更喜歡跟着當地人一起走走停停，非常開心。\n我真的超級愛這家酒店與福如克大叔，非常熱情真誠。大叔老説自己是名人（早期上過CCTV且被BBC採訪過）\n\n最後附上合照，真的很開心！帶我們完成了卡帕之行。沒踩坑，不是託，大家真的可以考慮一下，如果可以的話，將評論給大叔看看，讓他還記得我！\n\nI highly, highly recommend this hidden gem of a hotel, and I’m so grateful to Mr. Furuk, the kind hotel owner, for looking after us.\n\nWe had a 3-day, 2-night trip and stayed at this cave hotel. It has underfloor heating available 24 hours a day, the place is clean and tidy, and the breakfast is absolutely delicious. The milk comes straight from the owner’s own cows, so it’s incredibly fresh! You can watch the hot air balloons right from the breakfast area, and the terrace offers great views of them too.\n\nYou can ask Mr. Furuk to book the hot air balloon ride and arrange all your tours directly through the hotel. He’s honest and won’t overcharge you. There were three of us, and seven people shared one balloon basket. It cost only 500 RMB per person — such a great deal, and he didn’t charge us anything extra.\n\nMr. Furuk speaks English, so communication was easy. He’s also incredibly warm and helpful. He drove us to his farm to try fresh grapes, had dinner with us, took us to buy wine and even helped us bargain, and took us to make pottery and go horseback riding. We had such a wonderful time together.\n\nWe didn’t book the so-called Red Tour or Green Tour. I personally preferred wandering around with a local, stopping wherever we wanted.\n\nI absolutely love this hotel and Mr. Furuk. He’s so welcoming and genuine. He often jokes that he’s a celebrity — he appeared on CCTV early on and was interviewed by the BBC.\n\nA photo of us is attached. It was truly an amazing trip! He helped make our Cappadocia experience complete. We had no bad experiences, and this isn’t a sponsored review. Everyone should really consider staying here. If possible, please show him this review so he’ll remember me!",
+   "text_en": "I highly, highly recommend this hidden gem of a hotel, and I’m so grateful to Mr. Furuk, the kind gentleman who hosted us.\n\nWe stayed at this cave hotel for 3 days and 2 nights. It features 24-hour underfloor heating, the rooms are spotless, and the breakfast is fantastic (the milk comes from the owner's own cows and is super fresh!). You can watch the hot air balloons right from the breakfast area, and the terrace also offers great views of them.\n\nYou can book your hot air balloon ride and all other excursions directly through Mr. Furuk. He won’t rip you off. There were 3 of us in our group, and we shared a basket with 7 people in total for only 500 RMB per person. It was an incredible deal with no hidden fees. Mr. Furuk speaks English, making communication a breeze. He was so kind and enthusiastic—he drove us out to his farm to taste fresh grapes, joined us for dinner, took us wine shopping (and even helped us bargain!), took us to try pottery making, and even arranged horseback riding. We had an absolute blast. We skipped the standard Red and Green tours; I much preferred just exploring at a local's pace, stopping whenever and wherever we liked.\n\nI honestly adore this hotel and Mr. Furuk. He is so warm and genuine. He always jokes about being a celebrity, having been featured on CCTV and interviewed by the BBC back in the day.\n\nI'm attaching a photo with him. We had such an amazing time! He truly made our Cappadocia trip complete. No tourist traps here, and this is not a sponsored review—you guys should seriously consider staying here. If possible, please show this review to Mr. Furuk so he remembers me!",
+   "hotel_reply": false,
+   "id": "2192435011",
+   "text_ko": "정말 정말 추천하고 싶은 숨은 보석 같은 호텔입니다. 그리고 친절하게 맞이해주신 호텔의 파룩(Furuk) 아저씨께 진심으로 감사드립니다.\n\n3일 2박 일정으로 이 동굴 호텔에 머물렀는데, 24시간 바닥 난방이 제공되어 따뜻하고 환경이 매우 깨끗하며 위생적입니다. 조식도 정말 맛있어요(사장님이 직접 키우는 소에서 짠 우유라 엄청 신선합니다!). 조식당에 앉아서 열기구를 볼 수 있고, 테라스에서도 열기구가 잘 보입니다.\n\n호텔에서 바로 파룩 아저씨께 열기구 예약과 모든 일정을 부탁드릴 수 있습니다. 아저씨는 바가지를 씌우지 않으세요. 저희 3명이서 바구니 하나당 7명이 타는 열기구를 탔는데, 1인당 단 500위안밖에 안 했어요. 정말 가성비 최고였고 추가 요금도 전혀 없었습니다. 파룩 아저씨는 영어를 잘하셔서 소통하기가 아주 편합니다.\n\n또한 아저씨는 매우 친절하고 다정하셔서 직접 운전해 본인의 농장에 데려가 신선한 포도도 맛보게 해주셨고, 저녁 식사도 함께 했으며, 와인을 사러 갈 때도 동행해 흥정을 도와주셨습니다. 도자기 만들기 체험과 승마까지 시켜주셔서 내내 너무나 즐거웠습니다. 저희는 이른바 '레드 투어'나 '그린 투어'를 신청하지 않았는데, 현지인과 함께 이곳저곳 여유롭게 구경하는 방식을 훨씬 더 좋아해서 정말 즐거운 시간을 보냈습니다.\n\n이 호텔과 파룩 아저씨를 정말 사랑하게 되었어요. 너무나 열정적이고 진실된 분입니다. 아저씨는 스스로를 유명인이라고 자주 말씀하시는데(예전에 CCTV에 나온 적이 있고 BBC 인터뷰도 하셨대요), 정말 유쾌하십니다!\n\n마지막으로 함께 찍은 사진을 첨부합니다. 정말 즐거운 여행이었어요! 우리의 카파도키아 여행을 완벽하게 만들어 주셨습니다. 실패 없는 선택이었고, 알바나 홍보성 리뷰가 아니니 여러분도 꼭 한번 고려해 보세요. 가능하다면 이 리뷰를 아저씨께 보여드려서 저를 기억해 주셨으면 좋겠네요!"
+  },
+  {
+   "date": "2026-11-06",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Deluxe Family Suite",
+   "text": "哎呦這輩子沒住過這麼周到細緻體貼的酒店！入住有apple tea 和其他飲品，而且還能免費體驗騎馬、採摘，酒店早餐也都是酒店老闆娘自己做的，新年的奶酪、水果、牛奶！amazing time！離開的時候還送了Turkish candy，這次因為天氣原因沒看成熱氣球，下次再來！kismet cave mansion see you next time！",
+   "text_en": "Oh, I've never stayed in such a thoughtful and attentive hotel in my entire life! Upon check-in, we were welcomed with apple tea and other drinks, plus complimentary horse riding and fruit picking experiences. The breakfast is entirely homemade by the owner, featuring New Year's cheeses, fresh fruits, and milk! An amazing time! When we left, they even gave us Turkish candy. Unfortunately, we couldn't see the hot air balloons this time due to the weather, but we'll be back! Kismet Cave Mansion, see you next time!",
+   "hotel_reply": true,
+   "id": "2165348171",
+   "text_ko": "와, 이렇게 세심하고 꼼꼼한 호텔은 처음 경험해 봤어요! 체크인할 때 사과차와 다른 음료들을 제공해 주셨고, 승마와 과일 따기 체험도 무료로 할 수 있었어요. 호텔 주인분께서 직접 새해 특제 치즈, 과일, 우유로 아침 식사를 준비해 주셨답니다! 정말 멋진 시간이었어요! 떠날 때는 터키 전통 사탕까지 선물로 주셨어요. 이번에는 날씨 때문에 열기구 타기를 놓쳤지만, 다음에는 꼭 다시 방문할 거예요! 키스멧 케이브 맨션, 다음에 또 만나요!"
+  },
+  {
+   "date": "2026-09-30",
+   "stay_month": "2026-09",
+   "rating10": 9,
+   "sub": {
+    "ratingAll": 9,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 10,
+    "ratingRoom": 8
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "Royal Panoramic Family Suite",
+   "text": "The breastfast is amazing, there is homemade fresh milk. Excellent support and planning for the trip by the family.",
+   "text_en": "The breastfast is amazing, there is homemade fresh milk. Excellent support and planning for the trip by the family.",
+   "hotel_reply": true,
+   "id": "2121198244"
+  },
+  {
+   "date": "2026-10-26",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Royal Panoramic Suite",
+   "text": "Friendly staff and great location !!! View from the rooftop in the morning !",
+   "text_en": "Friendly staff and great location !!! View from the rooftop in the morning !",
+   "hotel_reply": true,
+   "id": "2153555216"
+  },
+  {
+   "date": "2026-10-12",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ja",
+   "travel_type": "Traveling with friends",
+   "room": "Comfort Family Suite",
+   "text": "ギョレメの街中にあって、観光に便利！家族経営とのことでしたが、ツアーの手配などもすごく臨機応変に対応してくださり、短期間でしたが大満足の滞在になりました！",
+   "text_en": "Right in the heart of Göreme, making sightseeing super convenient! It's a family-run hotel, and they were incredibly flexible with organizing tours for us. Even though our stay was short, we were thoroughly satisfied!",
+   "hotel_reply": true,
+   "id": "2137721724",
+   "text_ko": "괴레메의 거리에 있어, 관광에 편리! 가족 경영이라는 것이었습니다만, 투어의 준비도 굉장히 임기 응변에 대응해 주셔, 단기간이었습니다만 대만족의 체재가 되었습니다!"
+  },
+  {
+   "date": "2026-09-11",
+   "stay_month": "2026-09",
+   "rating10": 9.5,
+   "sub": {
+    "ratingAll": 9.5,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 8
+   },
+   "lang": "ko",
+   "travel_type": "Family",
+   "room": "Mansion Deluxe Room",
+   "text": "가장 기대했던 숙소였는데 우선 동굴호텔이라는 새로운 경험이 좋았고, 무엇보다 숙소 위에서 보이는 열기구 뷰가 너무 좋았습니다.\n다만 한가지 아쉬운점은 화장실 천장에서 흙이 떨어진다는 점 하나가 아쉬웠습니다.",
+   "text_en": "This was the accommodation I was most looking forward to. First, the new experience of staying in a cave hotel was great, and above all, the hot air balloon view from above the accommodation was simply amazing. However, one small downside was that some dirt fell from the bathroom ceiling.",
+   "hotel_reply": true,
+   "text_ko": "가장 기대했던 숙소였는데 우선 동굴호텔이라는 새로운 경험이 좋았고, 무엇보다 숙소 위에서 보이는 열기구 뷰가 너무 좋았습니다.\n다만 한가지 아쉬운점은 화장실 천장에서 흙이 떨어진다는 점 하나가 아쉬웠습니다.",
+   "id": "2098905056"
+  },
+  {
+   "date": "2026-09-05",
+   "stay_month": "2026-09",
+   "rating10": 8,
+   "sub": {
+    "ratingAll": 8,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 6
+   },
+   "lang": "it",
+   "travel_type": "Couple",
+   "room": "Mansion Classic Room",
+   "text": "Hotel a gestione familiare, camere ok, colazione home-made, genuina, buona, tutto fatto in casa. Si occupano anche dell'organizzazione delle uscite e dei transfer.",
+   "text_en": "A family-run hotel with decent rooms. The homemade breakfast is genuine, good, and everything is freshly made on-site. They also assist with organizing excursions and transfers.",
+   "hotel_reply": true,
+   "id": "2092793975"
+  },
+  {
+   "date": "2026-09-18",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "pt",
+   "travel_type": "Traveling with friends",
+   "room": "Comfort Cave Room",
+   "text": "O hotel é muito bem localizado, o quarto caverna é incrível, chuveiro agua quentinha e o terraço para ver os balões é perfeito.",
+   "text_en": "The hotel has an excellent location. The cave room is incredible, the shower has wonderfully hot water, and the terrace is perfect for watching the balloons.",
+   "hotel_reply": true,
+   "id": "2107327393"
+  },
+  {
+   "date": "2026-09-06",
+   "stay_month": "2026-08",
+   "rating10": 8.5,
+   "sub": {
+    "ratingAll": 8.5,
+    "ratingLocation": 8,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Couple",
+   "room": "Mansion Classic Room",
+   "text": "酒店天台放了不少地氈，日出時可以看到熱氣球，可以打卡！\n酒店房間空間不錯，環境清潔，只是隔音並不是太好。",
+   "text_en": "The hotel rooftop has many carpets, and you can see hot air balloons at sunrise, which is great for photos! The hotel room space is good, and the environment is clean, but the soundproofing is not very good.",
+   "hotel_reply": true,
+   "id": "2093164296"
+  },
+  {
+   "date": "2026-07-24",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "Mansion Classic Room",
+   "text": "This hotel is in a prime location, just a 5-minute walk from the downtown shopping area, making it incredibly convenient for exploring the town. The highlight of our stay was definitely the terrace, where we could watch the hot air balloons flying so close overhead every morning a truly unforgettable experience.\nThe staff were warm and welcoming, and a special thanks to Yousef, who went above and beyond to help us book last-minute tours and activities. His assistance made our trip so much easier and more enjoyable.\nBeing a family owned hotel, the hospitality felt genuine and personal. The breakfast was delicious, offering a great start to each day, and the views from the hotel were absolutely stunning. Staying in this beautiful cave hotel was a unique and memorable experience, and I would happily stay here again on my next visit to Cappadocia.",
+   "text_en": "This hotel is in a prime location, just a 5-minute walk from the downtown shopping area, making it incredibly convenient for exploring the town. The highlight of our stay was definitely the terrace, where we could watch the hot air balloons flying so close overhead every morning a truly unforgettable experience.\nThe staff were warm and welcoming, and a special thanks to Yousef, who went above and beyond to help us book last-minute tours and activities. His assistance made our trip so much easier and more enjoyable.\nBeing a family owned hotel, the hospitality felt genuine and personal. The breakfast was delicious, offering a great start to each day, and the views from the hotel were absolutely stunning. Staying in this beautiful cave hotel was a unique and memorable experience, and I would happily stay here again on my next visit to Cappadocia.",
+   "hotel_reply": true,
+   "id": "2033698688"
+  },
+  {
+   "id": "1968472083",
+   "date": "2026-06-01",
+   "stay_month": "2026-05",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Couple",
+   "room": "Panoramic Room, Bathtub, Valley View",
+   "text": "真實的洞穴酒店，和其他洞穴酒店不一樣，非常浪漫愜意，老闆人也特別好，還有一點非常的好，就是非常方便，距離小鎮很靠近，走幾步就能走到小鎮去買東西吃吃喝喝了，距離熱氣球的地方也非常靠近，熱氣球是酒店幫忙定的，比外麪價格便宜，服務還超級好，真心推薦！",
+   "text_en": "This is a genuine cave hotel, unlike others I've stayed in. It's incredibly romantic and cozy. The owner is also super nice. Another huge plus is its convenience; it's very close to town, just a short walk to go shopping and grab food and drinks. It's also really close to the hot air balloon launch site. The hotel even helped us book the hot air balloon, and it was cheaper than booking outside, with fantastic service! Highly recommend!",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2176272323",
+   "date": "2026-11-16",
+   "stay_month": "2026-11",
+   "rating10": 3,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Solo traveler",
+   "room": "Mansion Classic Room",
+   "text": "房間根本不像照片這麼美麗，就是個小民宿破破爛爛的，豪華房給你分配到路邊的馬路樓梯上去的房間跟整個民宿分離開，早上五六點摩託車就給你吵醒。寄存行李能直接把你行李一起拿上別人的接機車給你送丟。我花了200美刀讓出租車送過來，那接機司機知道後第一時間不反饋情況，明明一點就在他手裡兩點多等我來問才反饋，害我差點趕不上飛機求着登機閘口放我上去。他説免費給我送到機場前提是他的司機接完別的乘客四點多給我送來，我四點多的飛機我怎麼登機。",
+   "text_en": "The room is nothing like the pictures—it's just a run-down little guesthouse. For the \"deluxe room,\" they put us in a separate annex up some stairs right by the main road, completely detached from the main property. We were woken up by motorcycles at 5 or 6 in the morning. When storing luggage, they managed to mix ours up with someone else's airport transfer car and almost lost it. I paid $200 USD for a taxi to get here. Instead of reporting the issue right away when they realized it, the driver sat on it from 1:00 until I asked about it past 2:00, almost causing me to miss my flight—I had to beg the gate agents to let me board. They offered a free airport drop-off on the condition that their driver would drop me off around 4:00 AM after picking up other passengers. My flight was at 4:00 AM, how on earth was I supposed to make my flight?",
+   "text_ko": "방이 사진만큼 예쁘기는커녕 그냥 허름한 작은 민박집이었어요. 디럭스룸을 예약했는데 길가 계단 위쪽에 있어서 본관과 완전히 분리된 방을 배정해 주더라고요. 아침 5~6시부터 오토바이 소리 때문에 잠을 깼습니다. 짐을 맡겼더니 다른 사람 픽업 차량에 제 짐을 같이 실어 보냈다가 잃어버릴 뻔했어요. 200달러나 내고 택시 타고 찾아왔는데, 픽업 기사는 그 사실을 알고도 바로 알려주지도 않았어요. 분명 1시쯤에 자기 손에 들어왔으면서 2시가 넘어서 제가 물어보고 나서야 연락을 주는 바람에 비행기를 거의 놓칠 뻔했고, 사정사정해서 겨우 탑승할 수 있었습니다. 공항까지 무료로 데려다주겠다고 하더니 조건이 가관이더더라고요. 다른 승객 픽업을 끝내고 4시가 넘어서 데려다주겠다는데, 제 비행기가 4시 출발인데 도대체 어떻게 비행기를 타라는 건지 모르겠네요.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2177916792",
+   "date": "2026-11-18",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Royal Panoramic Suite",
+   "text": "Had a wonderful stay! The room was clean and comfortable, the staff were friendly and accommodating, and the overall experience was excellent. Highly recommended. Would definitely stay here again!",
+   "text_en": "Had a wonderful stay! The room was clean and comfortable, the staff were friendly and accommodating, and the overall experience was excellent. Highly recommended. Would definitely stay here again!",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1894290903",
+   "date": "2026-03-31",
+   "stay_month": "2026-03",
+   "rating10": 9.2,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Couple",
+   "room": "Mansion Classic Room",
+   "text": "位置不錯，走幾步就到鬧市區，停車也相對方便。\n房間有地暖，相比空調的暖氣，沒那麼幹。\n面積也夠，在陽台上就能看到熱氣球。",
+   "text_en": "Great location, just a short walk to the bustling downtown area, and parking was relatively easy to find. The room had underfloor heating, which felt much less dry than air conditioning. It was also spacious enough, and we could even see hot air balloons from our balcony.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2110752599",
+   "date": "2026-09-21",
+   "stay_month": "2026-09",
+   "rating10": 3.5,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Couple",
+   "room": "Cave Suite with Private Jetted Tub",
+   "text": "沒有見過這麼爛的酒店，衞生很差，吹風機都是上個顧客的頭髮，馬桶圈有尿液，梳粧台有頭髮，沒有花灑，床單和被罩都很潮，床頭有沙子，沒有空調。服務態度很差，讓他換個新的床單被拒絕。衹有一個小窗，噪音很大。",
+   "text_en": "I've never seen such a terrible hotel. The hygiene was awful. The hairdryer still had hair from the previous guest, the toilet seat had urine stains, and there was hair on the dressing table. There was no showerhead, and the sheets and duvet cover were damp. There was sand on the headboard, and no air conditioning. The service attitude was very poor; they refused my request to change to new sheets. There was only one small window, and it was very noisy.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2184018822",
+   "date": "2026-11-23",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "커플",
+   "room": "맨션 디럭스룸",
+   "text": "12박 13일 허니문으로 처음 튀르키예에 방문했고, 여행 5일 차에 카파도키아로 넘어와 묵게 된 숙소입니다.\n\n숙소에 처음 들어서는 순간 저희 둘 다 동시에 “우와!” 하고 감탄했을 정도로 정말 예쁘고 포근한 공간이었어요. 사진으로 보는 것보다 실제로 봤을 때 훨씬 더 매력적이고, 숙소 곳곳에 따뜻하고 아늑한 분위기가 가득해서 도착하자마자 기분이 좋아졌습니다.\n\n무엇보다 사장님이 정말 친절하세요! 유쾌하시고 센스도 넘치시는데 심지어 저희보다 영어도 훨씬 잘하십니다 ㅎㅎ\n\n예약 직후부터 공항 픽업, 각종 투어 예약까지 모두 사장님께서 직접 도와주셨고, 선셋 투어를 하고 싶다고 말씀드렸더니 직접 프라이빗 투어까지 진행해 주셨어요. 덕분에 정말 편하고 특별한 시간을 보낼 수 있었습니다.\n\n그리고 트립닷컴 벌룬뷰 1위라는 말도 절대 과장이 아니에요. 실제로 눈앞에서 보는 벌룬뷰는 정말 말이 안 나올 정도로 멋집니다. 아침에 펼쳐지는 풍경은 평생 기억에 남을 것 같아요.\n\n숙소도 최고, 뷰도 최고, 사장님은 더 최고!\n\n카파도키아에서의 시간이 이렇게 행복할 수 있었던 건 이 숙소 덕분인 것 같아요. 허니문으로 방문하시는 분들이라면 더더욱 추천하고 싶습니다.\n\n다음에 카파도키아에 다시 오게 되더라도 고민 없이 이곳을 선택할 것 같아요. 정말 감사했습니다! 덕분에 행복한 추억 많이 만들고 갑니다 🤍",
+   "text_en": "",
+   "text_ko": "12박 13일 허니문으로 처음 튀르키예에 방문했고, 여행 5일 차에 카파도키아로 넘어와 묵게 된 숙소입니다.\n\n숙소에 처음 들어서는 순간 저희 둘 다 동시에 “우와!” 하고 감탄했을 정도로 정말 예쁘고 포근한 공간이었어요. 사진으로 보는 것보다 실제로 봤을 때 훨씬 더 매력적이고, 숙소 곳곳에 따뜻하고 아늑한 분위기가 가득해서 도착하자마자 기분이 좋아졌습니다.\n\n무엇보다 사장님이 정말 친절하세요! 유쾌하시고 센스도 넘치시는데 심지어 저희보다 영어도 훨씬 잘하십니다 ㅎㅎ\n\n예약 직후부터 공항 픽업, 각종 투어 예약까지 모두 사장님께서 직접 도와주셨고, 선셋 투어를 하고 싶다고 말씀드렸더니 직접 프라이빗 투어까지 진행해 주셨어요. 덕분에 정말 편하고 특별한 시간을 보낼 수 있었습니다.\n\n그리고 트립닷컴 벌룬뷰 1위라는 말도 절대 과장이 아니에요. 실제로 눈앞에서 보는 벌룬뷰는 정말 말이 안 나올 정도로 멋집니다. 아침에 펼쳐지는 풍경은 평생 기억에 남을 것 같아요.\n\n숙소도 최고, 뷰도 최고, 사장님은 더 최고!\n\n카파도키아에서의 시간이 이렇게 행복할 수 있었던 건 이 숙소 덕분인 것 같아요. 허니문으로 방문하시는 분들이라면 더더욱 추천하고 싶습니다.\n\n다음에 카파도키아에 다시 오게 되더라도 고민 없이 이곳을 선택할 것 같아요. 정말 감사했습니다! 덕분에 행복한 추억 많이 만들고 갑니다 🤍",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2167516181",
+   "date": "2026-11-08",
+   "stay_month": "2026-08",
+   "rating10": 9.5,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "친구와 여행",
+   "room": "맨션 디럭스룸",
+   "text": "如果想體驗熱氣球，可以直接在民宿預訂，價格非常優惠，服務和安全也很好",
+   "text_en": "",
+   "text_ko": "열기구를 체험하고 싶다면 게스트하우스에서 직접 예약할 수 있으며, 가격도 매우 합리적이고 서비스와 안전성도 훌륭합니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2022769988",
+   "date": "2026-07-15",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "가족 단위",
+   "room": "맨션 디럭스룸",
+   "text": "非常好的體驗， 住宿環境舒適，服務人員友善，酒店價格親民，酒店地址非常方便，步行幾分鐘就可以到達主街，在酒店頂樓可以看到熱氣球升空， 門前可以停車。不錯的選擇👍",
+   "text_en": "",
+   "text_ko": "정말 좋은 경험이었어요. 숙소는 편안했고 직원들은 친절했어요. 가격도 합리적이었고, 위치도 메인 거리까지 걸어서 몇 분이면 갈 수 있어서 아주 편리했습니다. 호텔 옥상에서는 열기구가 떠오르는 모습도 볼 수 있었고, 호텔 앞에 주차도 가능했어요. 훌륭한 선택입니다! 👍",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1850204365",
+   "date": "2026-02-20",
+   "stay_month": "2026-02",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "커플",
+   "room": "맨션 클래식룸",
+   "text": "滿分體驗！火山凝灰巖開鑿的洞穴客房質感拉滿，塞爾柱風格內飾與巖壁紋路相映成趣，既復古又舒適。清晨在露台直擊漫天熱氣球升空，景觀絕佳，隨手就是大片。地道土耳其早餐新鮮豐富，老闆一家熱情周到，細節處盡顯誠意。這裏不僅是住宿，更是與千年時光對話的獨特旅程，絕對是格雷梅之行的不二之選！",
+   "text_en": "",
+   "text_ko": "만점짜리 경험이었어요! 화산암을 깎아 만든 동굴 객실은 정말 멋졌고, 셀주크 스타일의 인테리어와 암벽 무늬가 어우러져 고풍스러우면서도 편안했습니다. 이른 아침 테라스에서 하늘을 가득 채운 열기구를 바로 볼 수 있었는데, 경치가 정말 최고였고, 아무렇게나 찍어도 인생샷이 나왔어요. 신선하고 풍성한 현지 터키식 아침 식사도 훌륭했고, 사장님 가족분들도 친절하고 세심하게 배려해주셔서 진심이 느껴졌습니다. 이곳은 단순한 숙소를 넘어, 천 년의 시간과 대화하는 듯한 특별한 여행이었어요. 괴레메 여행의 최고의 선택이라고 단언할 수 있습니다!",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1784565813",
+   "date": "2025-12-17",
+   "stay_month": "2025-12",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "출장객",
+   "room": "맨션 클래식룸",
+   "text": "房間很大，早餐豐盛",
+   "text_en": "",
+   "text_ko": "방이 넓고 아침 식사가 풍성했어요.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1855993555",
+   "date": "2026-02-24",
+   "stay_month": "2026-02",
+   "rating10": 8,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "가족 단위",
+   "room": "로열 파노라믹 패밀리 스위트",
+   "text": "房間很簡陋，衞生間特別小。其他空間倒是挺大。酒店老闆和他的孩子們都很熱情，早餐也不錯。",
+   "text_en": "",
+   "text_ko": "방은 아주 낡았고, 화장실은 특히 작았어요. 다른 공간은 꽤 넓었지만요. 호텔 주인과 아이들이 모두 친절했고, 아침 식사도 괜찮았습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2146954826",
+   "date": "2026-10-20",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ja",
+   "travel_type": "친구와 여행",
+   "room": "맨션 디럭스룸",
+   "text": "ギョレメにある家族経営の洞窟ホテルです。\nお部屋は清潔で広く、テラスからはとっても綺麗に気球をながめることができました。\n何より経営されているご家族の皆さんがひ暖かく、チェックアウトが惜しかったです。またカッパドキアに訪れることがあれば、またぜひ宿泊させていただきます！",
+   "text_en": "",
+   "text_ko": "괴레메에 있는 가족 경영의 동굴 호텔입니다.\n방은 깨끗하고 넓고, 테라스에서는 매우 깨끗하게 풍선을 끌 수 있습니다.\n무엇보다 경영되고 있는 가족 여러분이 따뜻하고, 체크아웃이 아쉬웠습니다. 또 카파도키아에 방문하는 것이 있으면, 또 꼭 숙박하겠습니다!",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2140330135",
+   "date": "2026-10-14",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ja",
+   "travel_type": "친구와 여행",
+   "room": "맨션 클래식룸",
+   "text": "素敵なオーナーが経営するホテルでの滞在は最高でした！テラスからは気球が綺麗に見れ、朝食も新鮮な野菜やフルーツ、搾りたてのミルク、美味しいパンなど、カッパドキアでの旅を一層素敵なものにしてくれました。ギョレメの中心地までも徒歩5分圏内でアクセスも非常に良かったです。",
+   "text_en": "",
+   "text_ko": "멋진 주인이 운영하는 호텔에서의 체류는 최고였습니다! 테라스에서는 풍선이 깨끗하게 보였고 아침 식사도 신선한 야채와 과일, 갓 짜낸 우유, 맛있는 빵 등 카파도키아에서의 여행을 한층 멋진 것으로 해 주었습니다. 괴레메의 중심지까지도 도보 5분 이내에 접근도 매우 좋았습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2117437896",
+   "date": "2026-09-27",
+   "stay_month": "2026-09",
+   "rating10": 9.5,
+   "sub": {},
+   "lang": "ja",
+   "travel_type": "친구와 여행",
+   "room": "코지 패밀리 스위트",
+   "text": "総じて満点の対応です。\n（※一部、ホテルで紹介された日本語ツアーには問題あり）\n\nサービス\n・ホテルに到着した途端、カッパドキアでの予定を確認され、我々の旅程に合わせて提案をしてくれました。\n・気球ツアーに関しても、不明なことがあれば僕が電話するからと言ってくれ、とにかく優しいです。\n\n朝食\n・オムレツが美味しいです。\n・彼らが作った野菜や、ハチミツも美味\n\n設備\n・清潔です\n\nその他\n・彼らのホテルから紹介された日本語ツアーに参加しました。ツアーの内容自体はとても良かったのですが、ツアースタッフ（ホテル経営の親戚）がいわゆるノンモラです。彼の価値観を日本人に押し付けてくるような感じがあり、「あの日本人女性はなぜいつも笑っているのか、頭悪そう」などという発言がありその点は日本人として許せません。\nこちらのホテルはとても素敵でまた泊まりたいですが、不快な思いをされたくない方は日本語ツアー参加は慎重にされてください。",
+   "text_en": "",
+   "text_ko": "일반적으로 만점의 대응입니다.\n(※일부, 호텔에서 소개된 일본어 투어에는 문제 있음)\n\n서비스\n・호텔에 도착한 순간, 카파도키아에서의 예정을 확인해, 우리의 여정에 맞추어 제안을 해 주었습니다.\n・풍선 투어에 관해서도, 불명한 것이 있으면 내가 전화하니까라고 말해 주어, 어쨌든 상냥합니다.\n\n조식\n・오믈렛이 맛있습니다.\n· 그들이 만든 야채와 꿀도 맛\n\n장비\n・청결합니다\n\n기타\n・그들의 호텔에서 소개된 일본어 투어에 참가했습니다. 투어의 내용 자체는 매우 좋았습니다만, 투어 스탭(호텔 경영의 친척)이 이른바 논모라입니다. 그의 가치관을 일본인에게 밀어붙이는 듯한 느낌이 있어, 「그 일본인 여성은 왜 언제나 웃고 있는 것인가, 머리 나쁘다」등의 발언이 있어 그 점은 일본인으로서 용서할 수 없습니다.\n이 호텔은 매우 멋지고 또 묵고 싶습니다만, 불쾌한 생각을 하고 싶지 않은 분은 일본어 투어 참가는 신중하게 되어 주세요.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2112547946",
+   "date": "2026-09-23",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ja",
+   "travel_type": "가족 단위",
+   "room": "맨션 클래식룸",
+   "text": "テラスからの眺めが良く、間近で気球を見ることができました。クッションが設置されており、素敵な写真が撮れます！朝食のビュッフェは、野菜とフルーツ、自家製のオムレツが絶品でした。落ち着く洞窟部屋で、長期的に滞在したい気分になりました。ホテルの方々も大変親切で、皆さんにおすすめしたいです。",
+   "text_en": "",
+   "text_ko": "테라스에서의 전망이 좋고, 가까이에서 풍선을 볼 수있었습니다. 쿠션이 설치되어있어 멋진 사진을 찍을 수 있습니다! 조식 뷔페는 야채와 과일, 수제 오믈렛이 일품이었습니다. 차분한 동굴 방에서 장기적으로 머물고 싶은 기분이되었습니다. 호텔 분들도 매우 친절하고, 여러분에게 추천하고 싶습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From KRW 139,396",
+  "currency": "KRW",
+  "amount": 139396.0
+ },
+ "review_pages": [
+  {
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-127135195/kismet-cave-mansion/review.html",
+   "fetched_at": "2026-12-04T08:23:15+00:00",
+   "added": 5
+  },
+  {
+   "url": "https://kr.trip.com/hotels/goreme-hotel-detail-127135195/kismet-cave-mansion/review.html",
+   "fetched_at": "2026-12-04T08:23:20+00:00",
+   "added": 10
+  }
+ ]
+}

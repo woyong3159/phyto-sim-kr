@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Four Mansions Hotel",
+  "area": "",
+  "rating": "9.5 (trip.com, 108건)",
+  "ref_price": "USD 70 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/kayseri-hotel-detail-109050776/four-mansions-hotel/"
+ },
+ {
+  "name": "Holiday Inn KAYSERI - DUVENONU by IHG",
+  "area": "",
+  "rating": "9.3 (trip.com, 62건)",
+  "ref_price": "USD 89 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/kayseri-hotel-detail-8991817/holiday-inn-kayseri-duvenonu-by-ihg/"
+ },
+ {
+  "name": "KAF MOUNT ERCİYES",
+  "area": "",
+  "rating": "8.0 (trip.com, 1건)",
+  "ref_price": "미확인",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/hacilar-1-hotel-detail-126844896/kaf-mount-erciyes/"
+ },
+ {
+  "name": "LİV HOTELS ERCİYES",
+  "area": "",
+  "rating": "6.1 (trip.com, 3건)",
+  "ref_price": "미확인",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-125760917/liv-hotels-erciyes/"
+ },
+ {
+  "name": "Novotel Kayseri",
+  "area": "",
+  "rating": "8.7 (trip.com, 71건)",
+  "ref_price": "USD 76 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/kayseri-hotel-detail-2215549/novotel-kayseri/"
+ },
+ {
+  "name": "Radisson Blu Hotel, Kayseri",
+  "area": "",
+  "rating": "9.7 (trip.com, 82건)",
+  "ref_price": "USD 93 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/kayseri-hotel-detail-3457147/radisson-blu-hotel-kayseri/"
+ },
+ {
+  "name": "Radisson Blu Hotel, Mount Erciyes",
+  "area": "",
+  "rating": "8.5 (trip.com, 64건)",
+  "ref_price": "KRW 407,665 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-83333300/radisson-blu-hotel-mount-erciyes/"
+ },
+ {
+  "name": "Wyndham Grand Kayseri",
+  "area": "",
+  "rating": "8.8 (trip.com, 129건)",
+  "ref_price": "USD 63 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/kayseri-hotel-detail-2254111/wyndham-grand-kayseri/"
+ },
+ {
+  "name": "X Mountain Lodge Erciyes",
+  "area": "",
+  "rating": "8.4 (trip.com, 12건)",
+  "ref_price": "KRW 154,091 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/hacilar-1-hotel-detail-21851412/amalia-hotel-all-inclusive/"
+ },
+ {
+  "name": "Zümrüt Palas Otel",
+  "area": "",
+  "rating": "8.4 (trip.com, 38건)",
+  "ref_price": "KRW 53,039 참고가",
+  "deep": true,
+  "note": "",
+  "source": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-84707965/zmrt-palas-otel/"
+ },
+ {
+  "name": "Megasaray Mount Erciyes",
+  "area": "Erciyes",
+  "rating": "미확인",
+  "ref_price": "미확인",
+  "deep": false,
+  "note": "Trip.com 페이지에 숙소 데이터가 없어 추출 실패",
+  "source": "https://www.trip.com/hotels/kayseri-erciyes-kayak-merkezi-hisarck-kap/hotels-c1756m38112273/"
+ },
+ {
+  "name": "Prime Inn City",
+  "area": "Kayseri 시내",
+  "rating": "9.1 (trip.com)",
+  "ref_price": "미확인",
+  "deep": false,
+  "note": "시간 제약으로 심층 평가 안 함",
+  "source": "https://www.trip.com/hotels/kayseri-erciyes-kayak-merkezi-hisarck-kap/hotels-c1756m38112273/"
+ },
+ {
+  "name": "Büpa delüxe hotel",
+  "area": "Kayseri 시내",
+  "rating": "9.2 (trip.com)",
+  "ref_price": "미확인",
+  "deep": false,
+  "note": "후기 수 미확인",
+  "source": "https://www.trip.com/hotels/kayseri-erciyes-kayak-merkezi-hisarck-kap/hotels-c1756m38112273/"
+ },
+ {
+  "name": "Dedeman Kayseri",
+  "area": "Kayseri 시내",
+  "rating": "8.6 (trip.com)",
+  "ref_price": "미확인",
+  "deep": false,
+  "note": "시간 제약으로 심층 평가 안 함",
+  "source": "https://www.trip.com/hotels/kayseri-erciyes-kayak-merkezi-hisarck-kap/hotels-c1756m38112273/"
+ },
+ {
+  "name": "Bupa Hotel",
+  "area": "Kayseri 시내",
+  "rating": "8.2 (trip.com)",
+  "ref_price": "미확인",
+  "deep": false,
+  "note": "",
+  "source": "https://www.trip.com/hotels/kayseri-erciyes-kayak-merkezi-hisarck-kap/hotels-c1756m38112273/"
+ },
+ {
+  "name": "Fier Life Center",
+  "area": "Kayseri 시내",
+  "rating": "8.0 (trip.com)",
+  "ref_price": "미확인",
+  "deep": false,
+  "note": "",
+  "source": "https://www.trip.com/hotels/kayseri-erciyes-kayak-merkezi-hisarck-kap/hotels-c1756m38112273/"
+ },
+ {
+  "name": "Ibis Kayseri",
+  "area": "Kayseri 시내",
+  "rating": "7.8 (trip.com)",
+  "ref_price": "미확인",
+  "deep": false,
+  "note": "평점 7점대",
+  "source": "https://www.trip.com/hotels/kayseri-erciyes-kayak-merkezi-hisarck-kap/hotels-c1756m38112273/"
+ },
+ {
+  "name": "Camlica Hotel",
+  "area": "Kayseri 시내",
+  "rating": "7.7 (trip.com)",
+  "ref_price": "미확인",
+  "deep": false,
+  "note": "평점 7점대",
+  "source": "https://www.trip.com/hotels/kayseri-erciyes-kayak-merkezi-hisarck-kap/hotels-c1756m38112273/"
+ },
+ {
+  "name": "Atalay Hotel",
+  "area": "Kayseri 시내",
+  "rating": "6 (trip.com)",
+  "ref_price": "미확인",
+  "deep": false,
+  "note": "평점 낮음",
+  "source": "https://www.trip.com/hotels/kayseri-erciyes-kayak-merkezi-hisarck-kap/hotels-c1756m38112273/"
+ },
+ {
+  "name": "Talaslioglu Hotel",
+  "area": "Kayseri 시내",
+  "rating": "5.9 (trip.com)",
+  "ref_price": "미확인",
+  "deep": false,
+  "note": "평점 낮음",
+  "source": "https://www.trip.com/hotels/kayseri-erciyes-kayak-merkezi-hisarck-kap/hotels-c1756m38112273/"
+ }
+]

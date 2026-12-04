@@ -1,0 +1,1344 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/kayseri-hotel-detail-2254111/wyndham-grand-kayseri/",
+ "fetched_at": "2026-12-04T08:33:32+00:00",
+ "hotel_id": "2254111",
+ "name": "Wyndham Grand Kayseri",
+ "star": 5,
+ "address": "Gevhernesibe, Tekin Sk. No: 2, Kocasinan, Kayseri, Kayseri Province, 38110, Türkiye",
+ "zone": "",
+ "lat": 38.723219,
+ "lng": 35.48537,
+ "traffic": "6.4 km from Kayseri Erkilet Airport, approx. 13 mins by car",
+ "pois": [
+  {
+   "name": "Kursunlu Mosque",
+   "distance": "130m",
+   "walk_m": "130"
+  },
+  {
+   "name": "Avgunlu Madrasa",
+   "distance": "240m",
+   "walk_m": "240"
+  },
+  {
+   "name": "İmtaṣ Park",
+   "distance": "140m",
+   "walk_m": "140"
+  },
+  {
+   "name": "Sahabiye Çeşmesi",
+   "distance": "260m",
+   "walk_m": "260"
+  },
+  {
+   "name": "Seljuk Civilization Museum",
+   "distance": "220m",
+   "walk_m": "220"
+  },
+  {
+   "name": "Gevher Nesibe Hastahanesi",
+   "distance": "280m",
+   "walk_m": "280"
+  },
+  {
+   "name": "Yeraltı Çarşısı",
+   "distance": "190m",
+   "walk_m": "190"
+  },
+  {
+   "name": "SAHABİYE Medresesi 13.YY",
+   "distance": "270m",
+   "walk_m": "270"
+  },
+  {
+   "name": "Roma Mezarlari",
+   "distance": "340m",
+   "walk_m": "340"
+  },
+  {
+   "name": "Kurşunlu Parkı",
+   "distance": "190m",
+   "walk_m": "190"
+  }
+ ],
+ "rating": {
+  "score": 8.8,
+  "count": 129,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 8.8,
+   "location": 9.4,
+   "service": 8.3,
+   "facilities": 8.5
+  },
+  "positive_reviews": 122,
+  "negative_reviews": 7,
+  "level": "Very good"
+ },
+ "tags": [
+  {
+   "name": "Great service",
+   "count": 22,
+   "positive": true
+  },
+  {
+   "name": "Awesome stay",
+   "count": 16,
+   "positive": true
+  },
+  {
+   "name": "Awesome rooms",
+   "count": 15,
+   "positive": true
+  },
+  {
+   "name": "Located downtown",
+   "count": 15,
+   "positive": true
+  },
+  {
+   "name": "Convenient location",
+   "count": 10,
+   "positive": true
+  },
+  {
+   "name": "Delicious breakfast",
+   "count": 9,
+   "positive": true
+  },
+  {
+   "name": "Clean pool",
+   "count": 7,
+   "positive": true
+  },
+  {
+   "name": "Shower difficult to use",
+   "count": 5,
+   "positive": false
+  }
+ ],
+ "negative_tags": [
+  {
+   "name": "Shower difficult to use",
+   "count": 5
+  }
+ ],
+ "ai_summary": [
+  {
+   "title": "Staff and Service",
+   "positive": true,
+   "based_on": 9,
+   "text": "Guests consistently praise the friendly, helpful, and professional staff. The reception staff, in particular, are noted for their welcoming demeanor and efficiency, contributing positively to the overall experience.(based on 9 reviews)"
+  },
+  {
+   "title": "Facilities",
+   "positive": true,
+   "based_on": 1,
+   "text": "The hotel offers a range of facilities, including a spacious and clean pool, a health club, sauna, and hammam. The presence of a gym and the availability of free parking are additional benefits appreciated by guests.(based on 1 review)"
+  },
+  {
+   "title": "Cleanliness and Comfort",
+   "positive": true,
+   "based_on": 6,
+   "text": "Most guests find the rooms to be clean and comfortable, with good amenities such as comfortable beds, pillows, and mattresses. A few guests noted the cleanliness of the bathrooms and overall room condition as satisfactory.(based on 6 reviews)"
+  },
+  {
+   "title": "Free Services",
+   "positive": true,
+   "based_on": null,
+   "text": "Guests appreciate the availability of free services such as additional beds for children, which enhances the family-friendliness of the hotel. The provision of free parking is also seen as a significant advantage."
+  },
+  {
+   "title": "Guest Suggestion",
+   "positive": false,
+   "based_on": 7,
+   "text": "Some customers suggest improving staff friendliness, fixing room maintenance issues, and revising pool access policies.(based on 7 reviews)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "After 14:00",
+  "Check-out": "Before 12:00",
+  "note2": "Front desk hours: 24/7",
+  "note3": "If you will arrive outside of check-in hours, contact the property in advance"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "Free",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Indoor swimming pool": [],
+  "Parking": [
+   {
+    "name": "Private parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Private (exclusively for guests)",
+     "Location: On-site parking",
+     "Reservations: Required"
+    ]
+   },
+   {
+    "name": "Valet parking",
+    "label": "Free",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Parking (설명)": [
+   {
+    "name": "Private (exclusively for guests) is available On-site parking. Reservation needed.",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "2 Restaurants": [
+   {
+    "name": "Restaurant 1",
+    "label": "",
+    "icon": "restaurantline",
+    "info": [
+     "Open for: Breakfast, Lunch, Dinner",
+     "Business hours: [Mon - Sun] 08:00-23:00"
+    ]
+   },
+   {
+    "name": "Restaurant 2",
+    "label": "",
+    "icon": "restaurantline",
+    "info": [
+     "Open for: Dinner",
+     "Business hours: [Mon] 17:00-01:00 the next day, [Tues] 17:00-01:00 the next day, [Wed] 17:00-01:00 the next day, [Thurs] 17:00-01:00 the next day, [Fri] 17:00-01:00 the next day, [Sat] 17:00-01:00 the next day"
+    ]
+   }
+  ],
+  "Business services": [
+   {
+    "name": "Multi-function room",
+    "label": "",
+    "icon": "multimedia",
+    "info": []
+   },
+   {
+    "name": "Multimedia display system",
+    "label": "",
+    "icon": "media",
+    "info": []
+   },
+   {
+    "name": "Conference room",
+    "label": "Additional charge",
+    "icon": "business",
+    "info": []
+   },
+   {
+    "name": "Business center",
+    "label": "",
+    "icon": "businesscenter",
+    "info": []
+   },
+   {
+    "name": "Postal service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fax/copying service",
+    "label": "",
+    "icon": "printer",
+    "info": []
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Lockers available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Concierge service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "VIP check-in service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Safe at front desk",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Bellhop",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Luggage storage",
+    "label": "",
+    "icon": "baggage",
+    "info": []
+   },
+   {
+    "name": "Wake-up call",
+    "label": "",
+    "icon": "wakeUp",
+    "info": []
+   },
+   {
+    "name": "Currency exchange",
+    "label": "",
+    "icon": "conversionLine",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Turkish",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Russian",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Food & drink": [
+   {
+    "name": "Snack bar",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Bar",
+    "label": "",
+    "icon": "bar",
+    "info": []
+   },
+   {
+    "name": "Lobby bar",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Halal meals provided",
+    "label": "",
+    "icon": "",
+    "info": [
+     "Location: On site"
+    ]
+   },
+   {
+    "name": "Alcohol-free rooms (on request)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Room service",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "Gift shop",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Shopping mall",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "PA and sound system",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Non-smoking floor",
+    "label": "",
+    "icon": "noSmoking",
+    "info": []
+   },
+   {
+    "name": "Water purifier",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Elevator",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ventilation system",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Humidifier",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "No smoking in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoking area",
+    "label": "",
+    "icon": "smoking",
+    "info": []
+   },
+   {
+    "name": "ATM",
+    "label": "",
+    "icon": "atm",
+    "info": []
+   }
+  ],
+  "Health & wellness": [
+   {
+    "name": "Hair and beauty salon",
+    "label": "",
+    "icon": "hairdressing",
+    "info": []
+   },
+   {
+    "name": "Gym",
+    "label": "Free",
+    "icon": "gym",
+    "info": [
+     "Business hours: [Mon - Sun] 08:00-23:00"
+    ]
+   },
+   {
+    "name": "Massage room",
+    "label": "",
+    "icon": "massage",
+    "info": []
+   },
+   {
+    "name": "Sauna",
+    "label": "",
+    "icon": "sauna",
+    "info": []
+   },
+   {
+    "name": "Sunbathing area",
+    "label": "",
+    "icon": "sunbath",
+    "info": []
+   },
+   {
+    "name": "Turkish bath (Hammam)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ski passes",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ski shuttle",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Full-service spa",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Thalassotherapy",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Spa",
+    "label": "",
+    "icon": "spa",
+    "info": [
+     "Business hours: [Mon - Sun] 08:00-22:30"
+    ]
+   },
+   {
+    "name": "Beauty and makeup",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Bathing facilities",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Skiing",
+    "label": "Off-site",
+    "icon": "skiing",
+    "info": []
+   }
+  ],
+  "Cleaning services": [
+   {
+    "name": "Laundry service (off-site)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Clothes dryer",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Clothes steamer",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Dry cleaning",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ironing service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (on-site)",
+    "label": "Additional charge",
+    "icon": "access",
+    "info": []
+   }
+  ],
+  "Facilities for children": [
+   {
+    "name": "Children's meals available",
+    "label": "",
+    "icon": "children",
+    "info": []
+   },
+   {
+    "name": "Children's toothbrushes",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Children's pool",
+    "label": "",
+    "icon": "swimming",
+    "info": [
+     "Age restrictions: 6–12 yrs"
+    ]
+   }
+  ],
+  "Accessibility": [
+   {
+    "name": "Wheelchairs available",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Accessible rooms available",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Safety & security": [
+   {
+    "name": "CCTV in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "First aid kit",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Keycard entry system",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire extinguisher",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Security personnel",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Carbon monoxide alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Intruder alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoke detector",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Sunbathing area",
+  "Indoor swimming pool",
+  "Skiing",
+  "Sauna",
+  "Spa",
+  "Massage room",
+  "Gym",
+  "Private parking",
+  "Bar",
+  "2 Restaurants",
+  "Conference room",
+  "Multi-function room",
+  "Business center",
+  "Children's pool",
+  "Currency exchange",
+  "Wi-Fi in public areas",
+  "Luggage storage"
+ ],
+ "rooms": [
+  {
+   "name": "Presidential Suite",
+   "bed": "1 King bed",
+   "bed_detail": [
+    "1 King bed"
+   ],
+   "max_person": 5,
+   "area": "127m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Tea bags"
+   ]
+  },
+  {
+   "name": "Junior Suite",
+   "bed": "1 King bed and 1 Sofa bed",
+   "bed_detail": [
+    "1 King bed and 1 Sofa bed"
+   ],
+   "max_person": 4,
+   "area": "48m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Tea bags"
+   ]
+  },
+  {
+   "name": "Executive Deluxe Suite",
+   "bed": "1 King bed and 1 Single bed",
+   "bed_detail": [
+    "1 King bed and 1 Single bed"
+   ],
+   "max_person": 4,
+   "area": "68m²",
+   "window": "Fixed window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Tea bags"
+   ]
+  },
+  {
+   "name": "Deluxe Twin Room",
+   "bed": "2 Single bed",
+   "bed_detail": [
+    "2 Single bed"
+   ],
+   "max_person": 2,
+   "area": "23m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Tea bags"
+   ]
+  },
+  {
+   "name": "Executive King Suite With Terrace",
+   "bed": "1 King bed",
+   "bed_detail": [
+    "1 King bed"
+   ],
+   "max_person": 4,
+   "area": null,
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Tea bags"
+   ]
+  },
+  {
+   "name": "Deluxe King Room",
+   "bed": "1 King bed",
+   "bed_detail": [
+    "1 King bed"
+   ],
+   "max_person": 3,
+   "area": "21m²",
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Tea bags"
+   ]
+  },
+  {
+   "name": "Executive Twin Room",
+   "bed": "2 Single bed",
+   "bed_detail": [
+    "2 Single bed"
+   ],
+   "max_person": 4,
+   "area": "41m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Tea bags"
+   ]
+  },
+  {
+   "name": "Executive King Room",
+   "bed": "1 King bed and 1 Sofa bed",
+   "bed_detail": [
+    "1 King bed and 1 Sofa bed"
+   ],
+   "max_person": 4,
+   "area": "41m²",
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Minibar",
+    "Tea bags"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "id": "2188750318",
+   "date": "2026-11-28",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Deluxe King Room",
+   "text": "I love it it nice hotel, staffs is so friendly and the views is magical",
+   "text_en": "I love it it nice hotel, staffs is so friendly and the views is magical",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "2186016413",
+   "date": "2026-11-25",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Traveling with friends",
+   "room": "Deluxe King Room",
+   "text": "Good plaxe to stay with yoyr friends and damily really freindly stuff",
+   "text_en": "Good plaxe to stay with yoyr friends and damily really freindly stuff",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "2015398047",
+   "date": "2026-07-10",
+   "stay_month": "2026-07",
+   "rating10": 9.5,
+   "sub": {
+    "ratingAll": 9.5,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "de",
+   "travel_type": "Business traveler",
+   "room": "Deluxe Twin Room",
+   "text": "Das Hotel liegt ziemlich zentral und ist gut erreichbar. Die Betten sind bequem alles sauber. Leider ist die Einrichtung etwas in die Jahre gekommen. Was aber kein Hindernis ist, kann dieses Hotel sehr gut weiterempfehlen",
+   "text_en": "The hotel is quite centrally located and easily accessible. The beds are comfortable and everything is clean. Unfortunately, the furnishings are a bit dated, but that's not a dealbreaker. I can highly recommend this hotel.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "detail"
+  },
+  {
+   "id": "2116337654",
+   "date": "2026-09-26",
+   "stay_month": "2026-09",
+   "rating10": 7.5,
+   "sub": {
+    "ratingAll": 7.5,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 6,
+    "ratingRoom": 6
+   },
+   "lang": "zh",
+   "travel_type": "Couple",
+   "room": "Deluxe King Room",
+   "text": "1. 入住手續時的前台工作人員非常冷漠，接過護照後沒有任何招呼玩了三四分鐘手機才開始辦理手續。我向她諮詢次日前往機場的訊息，她沒等我説完就立馬回一句“我們沒有機場接送巴士。”我説我知道你們沒有，衹想問一下明早七點三十分的時候開車30分鐘能到機場嗎？她説我不知道。作為酒店前台工作人員，需要具備給住客提供一些基本城市訊息的能力吧？這種服務態度我從來沒在自己國家遇見過。\n2. 衞生間的浴室地上有頭髮。馬桶圈上有頭髮。床上的枕頭上有頭髮。玻璃水杯上全是水垢，是我自己洗乾淨使用的。\n3. 早餐非常棒，衹有這點值得讚揚。種類很多，吃得很舒服，作為外國人能嘗試到本地風味，非常喜歡。",
+   "text_en": "1. The front desk staff during check-in was very cold. After taking my passport, she spent three or four minutes on her phone without saying a word before starting the check-in process. When I asked her about getting to the airport the next day, she immediately cut me off with, 'We don't have an airport shuttle bus.' I told her I knew that and just wanted to know if a 30-minute drive at 7:30 AM tomorrow would get me to the airport. She replied, 'I don't know.' As a hotel front desk staff member, shouldn't she be able to provide guests with some basic city information? I've never encountered such service attitude in my own country.\n2. There was hair on the bathroom floor, on the toilet seat, and on the pillows on the bed. The glass water cups were covered in water stains, which I had to clean myself before using.\n3. The breakfast was excellent, truly the only thing worth praising. There was a wide variety, and I enjoyed the meal thoroughly. As a foreigner, I really appreciated being able to try the local flavors.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "2051329046",
+   "date": "2026-08-05",
+   "stay_month": "2026-08",
+   "rating10": 2.5,
+   "sub": {
+    "ratingAll": 2.5,
+    "ratingLocation": 4,
+    "ratingFacility": 2,
+    "ratingService": 2,
+    "ratingRoom": 2
+   },
+   "lang": "en",
+   "travel_type": "Business traveler",
+   "room": "Deluxe Twin Room",
+   "text": "First and last time will be , they gave us a room for smokers and we didn’t accept but they replied this is the only available room , next room has a door to my room and they kept smoking whole night and we couldn’t sleep , I will do everything to write about this horrible hotel , I’m so upset that you list this hotel in your page with good review",
+   "text_en": "First and last time will be , they gave us a room for smokers and we didn’t accept but they replied this is the only available room , next room has a door to my room and they kept smoking whole night and we couldn’t sleep , I will do everything to write about this horrible hotel , I’m so upset that you list this hotel in your page with good review",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "2168780862",
+   "date": "2026-11-10",
+   "stay_month": "2026-11",
+   "rating10": 9,
+   "sub": {
+    "ratingAll": 9,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Business traveler",
+   "room": "Deluxe Twin Room",
+   "text": "It’s centrally located and has parking. The breakfast is quite good.",
+   "text_en": "It’s centrally located and has parking. The breakfast is quite good.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "detail"
+  },
+  {
+   "id": "2038164941",
+   "date": "2026-07-27",
+   "stay_month": "2026-07",
+   "rating10": 9,
+   "sub": {
+    "ratingAll": 9,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 6,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Other",
+   "room": "Deluxe King Room",
+   "text": "Hotel is beautiful, only issue i faced was a 1 hour wait for my check in which was supposed to be at 2pm, their excuse was that the room wasnt ready but i dont see how its fair for a guest to have to wait a whole hour in the lobby just for the room to get ready even though it should already be ready, beyond that issue everything was perfect, good hotel with nice staff and amazing facilities. Health club was very good and the people working their were quite nice.",
+   "text_en": "Hotel is beautiful, only issue i faced was a 1 hour wait for my check in which was supposed to be at 2pm, their excuse was that the room wasnt ready but i dont see how its fair for a guest to have to wait a whole hour in the lobby just for the room to get ready even though it should already be ready, beyond that issue everything was perfect, good hotel with nice staff and amazing facilities. Health club was very good and the people working their were quite nice.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "detail"
+  },
+  {
+   "id": "2037592607",
+   "date": "2026-07-26",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "tr",
+   "travel_type": "Family",
+   "room": "Deluxe Twin Room",
+   "text": "Aile oteli mükemmel personel güler yüzlü odalar çok güzel rahat ettik herkese teşekkürler",
+   "text_en": "Excellent family hotel with friendly staff and lovely, comfortable rooms. We had a great stay, thank you everyone!",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "detail"
+  },
+  {
+   "id": "2033862551",
+   "date": "2026-07-24",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Executive Twin Room",
+   "text": "Excellent location.  Staff were friendly and helpful.  Lot's of shops everywhere.  Mosque is just round the corner.  Nice green park.  Free parking available.",
+   "text_en": "Excellent location.  Staff were friendly and helpful.  Lot's of shops everywhere.  Mosque is just round the corner.  Nice green park.  Free parking available.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "detail"
+  },
+  {
+   "id": "2028174775",
+   "date": "2026-07-19",
+   "stay_month": "2026-07",
+   "rating10": 8,
+   "sub": {
+    "ratingAll": 8,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 6
+   },
+   "lang": "tr",
+   "travel_type": "Couple",
+   "room": "Deluxe Twin Room",
+   "text": "Merkezi yerde olması güzel.banyoda saç kurutma makinası yoktur,çıkışta resepsiyona sorduğumuzda dolaptavolduğunu söylediler büz göremefik",
+   "text_en": "The central location is great. There's no hairdryer in the bathroom, and when we asked at reception during checkout, they said it was in the cabinet, but we couldn't find it.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "detail"
+  },
+  {
+   "id": "1781767136",
+   "date": "2025-12-14",
+   "stay_month": "2025-11",
+   "rating10": 7,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "출장객",
+   "room": "디럭스 킹룸",
+   "text": "출장중 머물렀던 호텔이며 5성호텔치고 너무 낡고 오래된 호텔이었음, 객실은 대체로 따뜻했으며 더운날씨에는 객실도 더웠음. 주말에 저녁시간대에 온수가 나오지않았으나 직원들은 별다른 조치를 안하는걸로보였음, 머문기간동안 이틀정도 온수가 안나오는 경험을 했음.가격은 5성호텔치고는 비싸진않지만, 다음에 또 가고싶진않음.",
+   "text_en": "",
+   "text_ko": "출장중 머물렀던 호텔이며 5성호텔치고 너무 낡고 오래된 호텔이었음, 객실은 대체로 따뜻했으며 더운날씨에는 객실도 더웠음. 주말에 저녁시간대에 온수가 나오지않았으나 직원들은 별다른 조치를 안하는걸로보였음, 머문기간동안 이틀정도 온수가 안나오는 경험을 했음.가격은 5성호텔치고는 비싸진않지만, 다음에 또 가고싶진않음.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1803330746",
+   "date": "2026-01-03",
+   "stay_month": "2025-12",
+   "rating10": 8,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "1인 여행자",
+   "room": "디럭스 킹룸",
+   "text": "깔끔하고 웅장했습니다! 다만 조금 비싼 감이 있었습니다. 사람들은 친절하였고 위치가 좋아 여행하며 돌아다니기 좋았습니다.",
+   "text_en": "",
+   "text_ko": "깔끔하고 웅장했습니다! 다만 조금 비싼 감이 있었습니다. 사람들은 친절하였고 위치가 좋아 여행하며 돌아다니기 좋았습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1701974063",
+   "date": "2025-10-08",
+   "stay_month": "2025-10",
+   "rating10": 2.2,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "가족 단위",
+   "room": "디럭스 킹룸",
+   "text": "房間滿是黴味。 酒店WiFi 也不工作。 也不説。 早晨為了趕飛機起來早， 卻被留着等服務生查看有沒有用冰箱裏的東西。 跟他説了沒有，還讓我們等。 卻遲遲沒有人去查。 很久才説查了，沒有。",
+   "text_en": "",
+   "text_ko": "방에서 곰팡내가 났습니다. 호텔 와이파이도 작동하지 않았고, 호텔 직원들은 아무 말도 하지 않았습니다. 비행기를 타려고 일찍 일어났는데, 호텔 직원들이 냉장고에서 뭔가를 꺼냈는지 확인하려고 기다리고 있었습니다. 냉장고에서 뭔가 꺼낸 적이 없다고 했더니, 직원들은 우리를 기다리게 했습니다. 오랫동안 아무도 확인하지 않았습니다. 결국, 직원들은 확인했지만 아무것도 찾지 못했다고 했습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1954909583",
+   "date": "2026-05-20",
+   "stay_month": "2026-05",
+   "rating10": 7,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "가족 단위",
+   "room": "이그제큐티브 킹룸",
+   "text": "5 yıldızın karşılığı bu olmasa gerek..",
+   "text_en": "5 yıldızın karşılığı bu olmasa gerek..",
+   "text_ko": "이건 절대로 별 5개를 받을 자격이 없어요...",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1532281296",
+   "date": "2025-05-25",
+   "stay_month": "2025-05",
+   "rating10": 7.5,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "가족 단위",
+   "room": "디럭스 트윈룸",
+   "text": "Konumu güzel. Tam merkezde. Kendine ait otoparkı var. Park sorunu da yaşamadık. Otelin çalışanları, yemekleri iyiydi. Ancak otelin genel anlamda bir renovasyona ihtiyacı var. Eşyalar, banyo 90'larda kalmış gibi hissettirdi. TV'si çalışmıyordu. Klima daha çok fan olarak çalışıyordu. Tuvalette musluk, sifon sıkıntılıydı. Buna ek olarak 5 yıldızlı bir otelseniz müşteriniz talep etmese bile çarşafları 2-3 günde bir değiştirmeniz lazım. Bir daha Kayseri'ye gelirsem diğer otelleri denemeyi düşünürüm.",
+   "text_en": "",
+   "text_ko": "위치는 좋습니다. 바로 중심부에 있고, 자체 주차장도 있습니다. 주차 문제는 전혀 없었습니다. 호텔 직원과 음식은 좋았습니다. 다만, 호텔 전체 리모델링이 필요합니다. 가구와 욕실은 90년대 분위기가 물씬 풍겼습니다. TV는 작동하지 않았고, 에어컨은 선풍기처럼 작동했습니다. 변기 수도꼭지와 플러시 밸브도 문제가 있었습니다. 게다가 5성급 호텔이라면 투숙객이 요청하지 않더라도 2~3일에 한 번씩 침대 시트를 교체해야 합니다. 카이세리에 다시 온다면 다른 호텔을 고려해 볼 생각입니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1450200273",
+   "date": "2025-03-14",
+   "stay_month": "2025-03",
+   "rating10": 7.5,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "출장객",
+   "room": "디럭스 트윈룸",
+   "text": "酒店是大品牌，不過也許年限比較久，設施有一點成就舊，酒店規模很大，房間樓層朝向的選擇性比較多。服務態度非常好，帶一個餐廳可以解決晚餐。早餐特別豐富，早餐要點贊。位置離機場比較近，但是周邊似乎不是很繁華。外出就餐的地方不是很多。",
+   "text_en": "",
+   "text_ko": "호텔은 유명 브랜드지만, 오래된 탓인지 시설은 다소 노후된 편입니다. 호텔은 꽤 넓고, 객실 층과 방향도 다양합니다. 서비스도 훌륭하고, 저녁 식사를 위한 레스토랑도 있습니다. 특히 조식은 풍성해서 칭찬할 만합니다. 공항과 비교적 가까운 편이지만, 주변 지역은 그다지 붐비지 않습니다. 밖에서 식사할 곳도 많지 않습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1547838330",
+   "date": "2025-06-09",
+   "stay_month": "2025-05",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "가족 단위",
+   "room": "디럭스 킹룸",
+   "text": "rooms are very spacious :) room service has big portions and very delicious! Very responsive to everything we need during our stay",
+   "text_en": "rooms are very spacious :) room service has big portions and very delicious! Very responsive to everything we need during our stay",
+   "text_ko": "객실이 정말 넓어요 :) 룸서비스 음식도 양도 많고 맛있어요! 숙박하는 동안 필요한 모든 것에 대해 신속하게 응대해 주셨습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1619677825",
+   "date": "2025-08-04",
+   "stay_month": "2025-08",
+   "rating10": 10,
+   "sub": {},
+   "lang": "nl",
+   "travel_type": "가족 단위",
+   "room": "이그제큐티브 킹룸",
+   "text": "Super lieve mensen werken er in het hotel. Ze staan 24/7 voor je klaar. Ik kom er zeker terug met mijn gezin.",
+   "text_en": "",
+   "text_ko": "호텔 직원들이 정말 친절해요. 24시간 내내 대기하고 있어요. 가족들과 꼭 다시 올 거예요.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1497141299",
+   "date": "2025-04-26",
+   "stay_month": "2025-04",
+   "rating10": 7.5,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "친구와 여행",
+   "room": "디럭스 트윈룸",
+   "text": "房間陳設，傢俱都可以，但衞生間面盆下水有點堵，淋浴房中的洗澡香波已經用完沒有及時加上",
+   "text_en": "",
+   "text_ko": "객실 가구와 설비는 괜찮은 편이지만, 욕실 세면대 배수구가 약간 막혔고, 샤워실에 있는 샤워 샴푸가 떨어져서 채워지지 않았습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2053144676",
+   "date": "2026-08-07",
+   "stay_month": "2026-07",
+   "rating10": 8,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "출장객",
+   "room": "디럭스 킹룸",
+   "text": "İLGİLİ PERSONEL\nSORUNSUZ KONAKLAMA",
+   "text_en": "İLGİLİ PERSONEL\nSORUNSUZ KONAKLAMA",
+   "text_ko": "친절한 직원\n편안한 숙박",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1319067479",
+   "date": "2024-11-10",
+   "stay_month": "2024-10",
+   "rating10": 8,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "출장객",
+   "room": "이그제큐티브 킹룸",
+   "text": "Faturam daha gelmedi otel trip ten alacaksınız diyor tripe ulaşılmıyor bir daha tripten rezarvasyon yaptırmayacam",
+   "text_en": "",
+   "text_ko": "아직 청구서가 도착하지 않았습니다. 호텔 측에서는 해당 여행에서 청구서를 받을 수 있다고 합니다. 해당 여행은 예약이 불가능합니다. 다시는 해당 여행에서 예약하지 않을 예정입니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1087093429",
+   "date": "2024-04-13",
+   "stay_month": "2024-04",
+   "rating10": 6,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "가족 단위",
+   "room": "디럭스 트윈룸",
+   "text": "Trip.com sitesi üzerinden eşim ve 16 yaşındaki oğlumla birlikte 3 kişilik oda rezervasyonu yaptırdım. Bir çift kişilik ve bir de tek kişilik yatak beklerken bize verdikleri odaya çıkınca 2 tek yataklı  olduğunu görerek şok olduk. Odamızı değiştirmelerini istedik. Çift kişilik ve tek kişilik yatak olan odalarının olmadığını iddia ettiler, tabiki 3 yetişkinin 2 tek kişilikte yatması mümkün olmadığından kabul etmedi. Bize uzunca bire süre zorluk çıkardılar. Biz kabul etmeyince bir kişiye ayrı bir oda açalım demek durumunda kaldılar. Kabul ettik. Ancak epeyce bir bekledikten durumu sorduğumuzda odaya açılır portatif bir yatak eklemeyi önerdiler. Gece müdürünün tutarsız ve sorunlu yaklaşımı ardından ön büro müdür aradı ve benzer tavrı kendisi de sergiledi. Biz ısrarla bu saçma durumu kabul etmeyince size suit odaya alıyoruz dediler. Suit odada iki kişilik yatak var. Yine uzun bekleyişler sonrasında odaya tek kişilik bir yatak getirdiler.\n\nOda maalesef kirliydi ve standart şekilde olması beklenen saç kurutma makinası gibi bir çok eşya emtialar da eksikti.\n\n1.86 boyundaki oğlum maalesef getirdikleri yatakta yatamadı. Yatak beşik gibi sallanıyordu, sabitlemek için getirdikleri yatağı kanepeye dayadım ve diğer yanına da koltuk koydum. Ama maalesef çözüm olmadı. Zorla artık lanet olsun diyerek uyumaya çalıştığımızda gecenin 03 ü olmuştu. Sabah bitkin çok rahatsız ve dinlenmemiş olarak kalkıp hızla çıktık otelden.  En az 50 ülke  görmüş ve 500 den fazla otelde kalmış biri olarak 3. sınıf otellerde dahi karşılaşmadığım böylesine berbat bir durumu Wyndham markasında görmek bende büyük şaşkınlık yarattı. \n\nGece oda servisinden yiyecek bir şeyler istedim, basit bir talep için dahi yaklaşık 45 dakika bekledik.  \n\nWyndham da son derece konforlu bir konaklama hayali ile rezervasyon yaptırmışken ve rezervasyonumuzda herhangi bir hata yokken böylesine kabul edilemez bir olayın başımıza gelmesi inanılır gibi değil.\n\nBize bu şoku yaşatan ve konuyu çözmek yerine türlü bahanelere sığınan gece müdürü ve ön büro müdürünü kınıyorum.\n\nHer türlü merciye şikayet ederek bu durumu yanlarına bırakmamayı düşünüyorum. \n\nTrip.com sitesinden ise bu rezil ve çileli gece için ödediğimiz bedelin iadesini bekliyorum.",
+   "text_en": "Trip.com sitesi üzerinden eşim ve 16 yaşındaki oğlumla birlikte 3 kişilik oda rezervasyonu yaptırdım. Bir çift kişilik ve bir de tek kişilik yatak beklerken bize verdikleri odaya çıkınca 2 tek yataklı  olduğunu görerek şok olduk. Odamızı değiştirmelerini istedik. Çift kişilik ve tek kişilik yatak olan odalarının olmadığını iddia ettiler, tabiki 3 yetişkinin 2 tek kişilikte yatması mümkün olmadığından kabul etmedi. Bize uzunca bire süre zorluk çıkardılar. Biz kabul etmeyince bir kişiye ayrı bir oda açalım demek durumunda kaldılar. Kabul ettik. Ancak epeyce bir bekledikten durumu sorduğumuzda odaya açılır portatif bir yatak eklemeyi önerdiler. Gece müdürünün tutarsız ve sorunlu yaklaşımı ardından ön büro müdür aradı ve benzer tavrı kendisi de sergiledi. Biz ısrarla bu saçma durumu kabul etmeyince size suit odaya alıyoruz dediler. Suit odada iki kişilik yatak var. Yine uzun bekleyişler sonrasında odaya tek kişilik bir yatak getirdiler.\n\nOda maalesef kirliydi ve standart şekilde olması beklenen saç kurutma makinası gibi bir çok eşya emtialar da eksikti.\n\n1.86 boyundaki oğlum maalesef getirdikleri yatakta yatamadı. Yatak beşik gibi sallanıyordu, sabitlemek için getirdikleri yatağı kanepeye dayadım ve diğer yanına da koltuk koydum. Ama maalesef çözüm olmadı. Zorla artık lanet olsun diyerek uyumaya çalıştığımızda gecenin 03 ü olmuştu. Sabah bitkin çok rahatsız ve dinlenmemiş olarak kalkıp hızla çıktık otelden.  En az 50 ülke  görmüş ve 500 den fazla otelde kalmış biri olarak 3. sınıf otellerde dahi karşılaşmadığım böylesine berbat bir durumu Wyndham markasında görmek bende büyük şaşkınlık yarattı. \n\nGece oda servisinden yiyecek bir şeyler istedim, basit bir talep için dahi yaklaşık 45 dakika bekledik.  \n\nWyndham da son derece konforlu bir konaklama hayali ile rezervasyon yaptırmışken ve rezervasyonumuzda herhangi bir hata yokken böylesine kabul edilemez bir olayın başımıza gelmesi inanılır gibi değil.\n\nBize bu şoku yaşatan ve konuyu çözmek yerine türlü bahanelere sığınan gece müdürü ve ön büro müdürünü kınıyorum.\n\nHer türlü merciye şikayet ederek bu durumu yanlarına bırakmamayı düşünüyorum. \n\nTrip.com sitesinden ise bu rezil ve çileli gece için ödediğimiz bedelin iadesini bekliyorum.",
+   "text_ko": "아내와 16세 아들과 함께 트립닷컴을 통해 트리플룸을 예약했습니다. 우리는 더블 침대와 싱글 침대를 기대했지만 그들이 우리에게 준 방에 갔을 때 싱글 침대가 2개 있는 것을 보고 충격을 받았습니다. 우리는 그들에게 방을 바꿔달라고 요청했습니다. 물론 더블베드나 싱글베드가 있는 방은 없다고 주장했는데, 싱글베드 2개에 성인 3명이 잘 수는 없었기 때문에 받아들이지 않았습니다. 그들은 오랫동안 우리에게 어려움을 안겨주었습니다. 우리가 거절하자 그들은 우리에게 한 사람을 위한 별도의 방을 열어달라고 요청해야 했습니다. 우리는 받아들였습니다. 그런데 한참을 기다린 끝에 상황을 물어보니 접이식 휴대용 침대를 방에 추가하자고 제안하더군요. 일관되지 않고 문제가 있는 나이트 매니저의 접근에 프론트 오피스 매니저도 전화를 걸어 비슷한 태도를 보였다. 이런 어처구니없는 상황을 우리가 끈질기게 받아들이지 않자 스위트룸으로 데려가겠다고 하더군요. 스위트룸에는 더블 침대가 있습니다. 오랜 기다림 끝에 그들은 싱글 침대를 방으로 가져왔습니다.\n\n안타깝게도 방은 더러웠고 헤어드라이어 등 기본적으로 갖춰야 할 물품들이 많이 없어졌습니다.\n\n안타깝게도 키 1.86인 제 아들은 그들이 가져온 침대에서 잠을 잘 수 없었습니다. 침대가 요람처럼 흔들리고 있어서, 가져온 침대를 기대어 소파에 고정하고 반대편에 안락의자를 놓았습니다. 하지만 안타깝게도 해결책은 없었습니다. \"빌어먹을\" 말을 하며 잠을 자려고 한 것은 새벽 3시였다. 우리는 아침에 일어나서 지치고 불편하고 불안한 상태로 빨리 호텔을 떠났습니다.  50개국 이상을 방문하고 500개 이상의 호텔에 묵어본 저로서는 3급 호텔에서도 접해보지 못한 이런 처참한 상황을 윈덤 브랜드에서 접했다는 사실에 큰 놀라움을 느꼈습니다. \n\n밤에는 룸서비스로 먹을 것을 달라고 했고, 간단한 요청에도 45분 정도 기다렸습니다.  \n\n아주 편안한 숙박을 꿈꾸며 윈덤을 예약했고, 예약에 착오가 없었음에도 불구하고, 이런 말도 안되는 일이 우리에게 일어났다는 것이 믿기지 않습니다.\n\n문제를 해결하기는커녕 이런저런 충격을 주고 온갖 핑계를 대는 나이트 매니저와 프론트 오피스 매니저를 규탄합니다.\n\n나는 그들이 어떤 당국에 불만을 제기한다고 해서 이 상황을 그냥 넘어가도록 놔두지는 않을 것이라고 생각합니다. \n\n나는 이 치욕스럽고 고통스러운 밤을 보내기 위해 우리가 지불한 가격을 Trip.com에서 환불받기를 기다리고 있습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1727913101",
+   "date": "2025-10-26",
+   "stay_month": "2025-10",
+   "rating10": 10,
+   "sub": {},
+   "lang": "nl",
+   "travel_type": "가족 단위",
+   "room": "디럭스 트윈룸",
+   "text": "Mooi en schoon hotel! 🤩",
+   "text_en": "",
+   "text_ko": "깨끗하고 좋은 호텔이에요! 🤩",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1685639167",
+   "date": "2025-09-26",
+   "stay_month": "2025-09",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "출장객",
+   "room": "디럭스 트윈룸",
+   "text": "很方便，挺乾淨的",
+   "text_en": "",
+   "text_ko": "매우 편리하고 깨끗합니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1562116805",
+   "date": "2025-06-21",
+   "stay_month": "2025-06",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "출장객",
+   "room": "디럭스 트윈룸",
+   "text": "環境好 周圍出行方便",
+   "text_en": "",
+   "text_ko": "좋은 환경과 편리한 교통.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2016216441",
+   "date": "2026-07-11",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Couple",
+   "room": "Deluxe Twin Room",
+   "text": "酒店就在市中心的中心，旁邊就有室內的市集，旁邊還有一個清真寺，另外旁邊也有一些景點10分方便，還有開賽利的舊皇宮就在旁邊，走路幾分鐘就到，10分的方便",
+   "text_en": "This hotel is right in the heart of the city center, conveniently located next to an indoor market, a mosque, and several other attractions. Kayseri's Old Palace is also just a few minutes' walk away, making it incredibly convenient.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2008842517",
+   "date": "2026-07-05",
+   "stay_month": "2026-07",
+   "rating10": 5,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "Couple",
+   "room": "Deluxe King Room",
+   "text": "Havuz işletmesi ayrı ve bone şartı var diye Bone satıyorlar içeride hiç kimse bone kullanamıyor",
+   "text_en": "The pool operates separately and they make you buy a swimming cap, claiming it's mandatory, but then nobody actually wears one inside.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2002269477",
+   "date": "2026-06-29",
+   "stay_month": "2026-06",
+   "rating10": 9.5,
+   "sub": {},
+   "lang": "tr",
+   "travel_type": "Family",
+   "room": "Executive King Room",
+   "text": "Tek sorun sigara içilmeyen oda da yorganın sigara kokmasıydı. Konum acısından kolay ulaşılabilir bir noktada. Personel güleryüzlü.",
+   "text_en": "The only issue was that the duvet in the non-smoking room smelled of cigarettes. The location is easily accessible, and the staff are friendly.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1999668953",
+   "date": "2026-06-27",
+   "stay_month": "2026-06",
+   "rating10": 10,
+   "sub": {},
+   "lang": "it",
+   "travel_type": "Traveling with friends",
+   "room": "Deluxe Twin Room",
+   "text": "Tutto perfetto dal check in al check out, stanza ampia, confortevole, colazione eccellente,\nAssolutamente consigliato",
+   "text_en": "Everything was perfect from check-in to check-out. The room was spacious and comfortable, and the breakfast was excellent. Absolutely recommended.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1996904261",
+   "date": "2026-06-24",
+   "stay_month": "2026-06",
+   "rating10": 5.5,
+   "sub": {},
+   "lang": "de",
+   "travel_type": "Couple",
+   "room": "Deluxe King Room",
+   "text": "Die Hotelanlage ist in die Jahre gekommen bracht dringend Renovierung, was Zimmer und Flur betrifft.\nDer Hoteleingang ist sehr blöd, mit dem Auto zu erreichen.",
+   "text_en": "The hotel facilities are quite dated and urgently need renovation, especially the rooms and hallways. The hotel entrance is very inconvenient to access by car.",
+   "text_ko": "",
+   "hotel_reply": true,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From US$63",
+  "currency": "USD",
+  "amount": 63.0
+ },
+ "review_pages": [
+  {
+   "url": "https://kr.trip.com/hotels/kayseri-hotel-detail-2254111/wyndham-grand-kayseri/review.html",
+   "fetched_at": "2026-12-04T08:34:16+00:00",
+   "added": 15
+  },
+  {
+   "url": "https://www.trip.com/hotels/kayseri-hotel-detail-2254111/wyndham-grand-kayseri/review.html",
+   "fetched_at": "2026-12-04T08:34:09+00:00",
+   "added": 5
+  }
+ ]
+}

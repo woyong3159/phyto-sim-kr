@@ -1,0 +1,188 @@
+{
+ "id": "ex-a-good",
+ "is_example": true,
+ "segment": "A",
+ "name": "예시 호텔 좋음",
+ "area": "Taksim",
+ "type": "hotel",
+ "character": [
+  "Taksim"
+ ],
+ "links": {
+  "trip": "https://example.invalid/ex-a-good"
+ },
+ "availability": {
+  "status": "available",
+  "checked_at": "2026-12-04",
+  "source": "예시"
+ },
+ "ratings": [
+  {
+   "platform": "example",
+   "score": 9.4,
+   "scale": 10,
+   "count": 1200,
+   "categories": {
+    "cleanliness": 9.5,
+    "location": 9.5,
+    "service": 9.4
+   }
+  }
+ ],
+ "options": [
+  {
+   "name": "Twin",
+   "bed_text": "2 single beds",
+   "cancel_free_until": "2026-12-20",
+   "price": {
+    "amount": 240000,
+    "currency": "KRW",
+    "per": "stay",
+    "basis": "dated",
+    "taxes_included": true,
+    "checked_at": "2026-12-04",
+    "source": "예시"
+   }
+  },
+  {
+   "name": "Double",
+   "bed_text": "1 double bed",
+   "cancel_free_until": "2026-12-20",
+   "price": {
+    "amount": 200000,
+    "currency": "KRW",
+    "per": "stay",
+    "basis": "dated",
+    "taxes_included": true,
+    "checked_at": "2026-12-04",
+    "source": "예시"
+   }
+  }
+ ],
+ "facts": {
+  "extra_costs_known": true,
+  "extra_cost_krw_total": 0,
+  "private_bathroom": true,
+  "transit_walk_min": 6,
+  "airport_min": 70,
+  "airport_mode": "지하철+도보",
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 3,
+   "neg": 0
+  },
+  "clean.bedding": {
+   "pos": 3,
+   "neg": 0
+  },
+  "clean.bathroom": {
+   "pos": 3,
+   "neg": 0
+  },
+  "clean.odor_mold": {
+   "pos": 3,
+   "neg": 0
+  },
+  "clean.pests": {
+   "pos": 3,
+   "neg": 0
+  },
+  "noise.road": {
+   "pos": 3,
+   "neg": 0
+  },
+  "noise.neighbors": {
+   "pos": 3,
+   "neg": 0
+  },
+  "noise.venues": {
+   "pos": 3,
+   "neg": 0
+  },
+  "noise.night": {
+   "pos": 3,
+   "neg": 0
+  },
+  "sleep.mattress": {
+   "pos": 3,
+   "neg": 0
+  },
+  "sleep.pillow_duvet": {
+   "pos": 3,
+   "neg": 0
+  },
+  "sleep.bed_size": {
+   "pos": 3,
+   "neg": 0
+  },
+  "sleep.room_temp": {
+   "pos": 3,
+   "neg": 0
+  },
+  "sleep.darkness": {
+   "pos": 3,
+   "neg": 0
+  },
+  "bath.heating": {
+   "pos": 3,
+   "neg": 0
+  },
+  "bath.pressure": {
+   "pos": 3,
+   "neg": 0
+  },
+  "bath.hot_water": {
+   "pos": 3,
+   "neg": 0
+  },
+  "bath.drainage": {
+   "pos": 3,
+   "neg": 0
+  },
+  "loc.food": {
+   "pos": 3,
+   "neg": 0
+  },
+  "loc.hills": {
+   "pos": 3,
+   "neg": 0
+  },
+  "staff.friendliness": {
+   "pos": 3,
+   "neg": 0
+  },
+  "staff.problem_solving": {
+   "pos": 3,
+   "neg": 0
+  },
+  "amen.breakfast": {
+   "pos": 3,
+   "neg": 0
+  },
+  "amen.wifi": {
+   "pos": 3,
+   "neg": 0
+  },
+  "amen.outlets": {
+   "pos": 3,
+   "neg": 0
+  }
+ },
+ "pros": [
+  "예시 장점 1",
+  "예시 장점 2",
+  "예시 장점 3"
+ ],
+ "cons": [
+  "예시 단점 1",
+  "예시 단점 2",
+  "예시 단점 3"
+ ],
+ "check_before_booking": [
+  "예시 확인 사항"
+ ]
+}

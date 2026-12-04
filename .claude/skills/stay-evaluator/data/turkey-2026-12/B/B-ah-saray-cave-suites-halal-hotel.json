@@ -1,0 +1,391 @@
+{
+ "id": "B-ah-saray-cave-suites-halal-hotel",
+ "segment": "B",
+ "name": "Şah Saray Cave Suites Halal Hotel",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Uzundere-1 Sokak No: 1, Goreme, 50180, Türkiye",
+ "coord": [
+  38.641248,
+  34.824486
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/goreme-hotel-detail-82118110/ah-saray-cave-suites-halal-hotel/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.5,
+   "scale": 10,
+   "count": 181,
+   "categories": {
+    "cleanliness": 9.6,
+    "location": 9.4,
+    "service": 9.7,
+    "facilities": 9.3
+   },
+   "positive_reviews": 176,
+   "negative_reviews": 5,
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-82118110/ah-saray-cave-suites-halal-hotel/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Kubbealti Room",
+   "bed_text": "1 King bed",
+   "area": "75m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Sah Room",
+   "bed_text": "1 King bed",
+   "area": "100m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Has Room",
+   "bed_text": "1 King bed",
+   "area": "75m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Harem Room",
+   "bed_text": "1 Round bed",
+   "area": "70m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Saklihan Room",
+   "bed_text": "1 Queen bed",
+   "area": "75m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Mahpeyker Room",
+   "bed_text": "1 Queen bed",
+   "area": "35m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Mihrimah Room",
+   "bed_text": "1 King bed",
+   "area": "35m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Kosem Room",
+   "bed_text": "1 King bed",
+   "area": "35m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Sultan Room",
+   "bed_text": "1 King bed and 2 Sofa bed",
+   "area": "40m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Kemerhan Room",
+   "bed_text": "1 King bed and 1 Sofa bed",
+   "area": "45m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Mahidevran Room",
+   "bed_text": "1 King bed and 2 Single bed and 1 Sofa bed",
+   "area": "75m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Hurrem Room",
+   "bed_text": "1 King bed",
+   "area": "30m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Double or Twin Room",
+   "bed_text": "1 Double bed or 2 Single bed",
+   "area": "35m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Presidential Suite",
+   "bed_text": "1 King bed",
+   "area": "75m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior Suite",
+   "bed_text": "Bedroom 1:1 Queen bed and 2 Sofa bed ● Bedroom 2:1 Sofa bed",
+   "area": "45m²",
+   "window": "Has window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 220612.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/goreme-hotel-detail-82118110/ah-saray-cave-suites-halal-hotel/",
+    "note": "From KRW 220,612"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": false,
+  "private_bathroom": true,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Private (exclusively for guests) is available On-site parking. Reservation not needed.",
+   "type": "free_onsite",
+   "walk_m": 0,
+   "fee_krw_per_night": 0,
+   "reservation": "not_needed"
+  },
+  "key_spot_m": 454,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 5,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-29] the rooms are spotless and tidy, the bedding is comfortable, and some room types even feature spa bathtubs",
+    "[2026-10-26] our room was clean, cozy, and beautifully decorated with unique local charm"
+   ]
+  },
+  "clean.bedding": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-29] the rooms are spotless and tidy, the bedding is comfortable, and some room types even feature spa bathtubs"
+   ]
+  },
+  "clean.odor_mold": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-04-12] 하수구 냄새도 올라오고 세면대 물도 새고 샤워기도 고장 났습니다"
+   ]
+  },
+  "noise.road": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-10 겨울] 비수기라서 그런지 아침에는 마을이 매우 조용했고"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-10-31] the room was completely free of any strange odors, and the bed was soft and very comfortable"
+   ]
+  },
+  "bath.hot_water": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-10 겨울] 저희에게는 뜨거운 물과 따뜻한 차를 준비해 주셨습니다"
+   ]
+  },
+  "bath.drainage": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-04-12] 하수구 냄새도 올라오고 세면대 물도 새고 샤워기도 고장 났습니다"
+   ]
+  },
+  "loc.food": {
+   "pos": 3,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-14] it's a very cozy hotel with a good location",
+    "[2026-07-28] 레스토랑도 좋았어요"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-06-23] the only downside is the uphill climb every time you come back,"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 8,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-05] every staff member was incredibly friendly, warm, and helpful",
+    "[2026-10-26] the reception team was incredibly professional and helpful, assisting us with both local travel plans and bookings"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 14,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-05] the breakfast was absolutely amazing, truly 5-star quality, and the views were simply breathtaking",
+    "[2026-10-31] we were welcomed with complimentary fruit upon check-in, and the included breakfast was also very generous"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 20,
+  "winter_count": 2,
+  "skipped_older": 9,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 7,
+   "zh": 12,
+   "tr": 1
+  },
+  "read_as": {
+   "en": 15,
+   "ko": 5
+  },
+  "tags_used": [
+   "Delicious breakfast(39건→5)→amen.breakfast"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "18.5 miles from Nevsehir Kapadokya Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "14:00–24:00",
+   "Check-out": "11:00–11:30",
+   "note2": "Front desk hours: 24/7",
+   "note3": "The host or staff will greet you upon arrival",
+   "note4": "The property will provide check-in details after booking",
+   "note5": "To check-in, contact the property 2 days in advance by phone"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Hot Air Balloon Cappadocia",
+    "distance": "2350 ft",
+    "walk_m": "710"
+   },
+   {
+    "name": "Yusuf Koç Church",
+    "distance": "800 ft",
+    "walk_m": "250"
+   },
+   {
+    "name": "Children park",
+    "distance": "900 ft",
+    "walk_m": "280"
+   },
+   {
+    "name": "Pigeon Valley Trailhead East",
+    "distance": "900 ft",
+    "walk_m": "280"
+   },
+   {
+    "name": "Cappadocia Cultural Antique Collection",
+    "distance": "1600 ft",
+    "walk_m": "490"
+   },
+   {
+    "name": "Discovery Balloons",
+    "distance": "1500 ft",
+    "walk_m": "460"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Service",
+    "positive": true,
+    "based_on": null,
+    "text": "Guests praised the hotel's exceptional service, highlighting the staff's warmth, hospitality, and attentiveness. Many appreciated the staff's assistance with tour arrangements, airport transfers, and their proactive communication via WeChat."
+   },
+   {
+    "title": "Facilities",
+    "positive": true,
+    "based_on": null,
+    "text": "The hotel is noted for its unique cave-style accommodations with modern facilities. Guests enjoyed spacious and clean rooms, good air conditioning, and free minibar items. The breakfast received rave reviews for its variety and quality."
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 5,
+    "text": "Some customers suggest improving cleanliness in rooms, addressing insect issues like horseflies, and enhancing air conditioning performance, especially during warmer months.(based on 5 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Private parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Private (exclusively for guests)",
+     "Location: On-site parking",
+     "Reservations: Not required"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "balloon_pickup": true,
+   "balloon_pickup_note": "열기구 업체 상품의 호텔 픽업 구역에 괴레메 포함(Civitatis·Headout 상품 안내). 업체마다 다르고, 차가 못 들어가는 골목은 가까운 지점에서 픽업 — 예약 시 숙소 이름으로 확인"
+  },
+  "special": {
+   "type": "cave_room",
+   "description": "괴레메 암반을 파낸 동굴 스위트 호텔(호텔 이름·객실 구성 자체가 동굴 객실)",
+   "evidence": [
+    "후기 2026-10-04(Trip.com): \"The cave room is stunning with a huge round bathtub and a gorgeous arched window\"",
+    "후기 2026-10-26(Trip.com): 괴레메의 동굴 호텔 중 골랐다는 후기",
+    "반대 의견 2026-04-12(Trip.com, 한국어): \"동굴 스타일을 정말 좋아하는 분이 아니라면 신중하게\" — 어메니티·디퓨저 향 불만"
+   ],
+   "what_you_get_extra": "진짜 동굴 객실 + 평점 9.5(181건). 다만 침대 2개 보장 객실은 'Mahidevran Room'(75㎡) 하나뿐이고 'Deluxe Double or Twin Room'은 보장 아님 — 문의 필수"
+  },
+  "pros": [
+   "진짜 동굴 객실 — '원형 대형 욕조·아치형 창의 동굴 방'(2026-10 후기)",
+   "평점 9.5(181건)로 후보 중 최고 수준, 조식 언급 긍정 14·부정 0, 직원 친절 긍정 8·부정 0",
+   "무료 자체 주차·예약 불필요"
+  ],
+  "cons": [
+   "비쌈: 참고가 1박 220,612원(날짜 미반영), 보정 추정 약 34만 원 — 1순위보다 2박 기준 약 27만 원 더(참고가 기준)",
+   "침대 2개가 보장되는 객실은 'Mahidevran Room'(킹 1 + 싱글 2, 75㎡ — 큰 방이라 더 비쌀 가능성) 하나뿐, 'Deluxe Double or Twin Room'은 더블/트윈 선택형(보장 아님), 나머지는 킹·퀸 1개",
+   "언덕 오르막(2026-06), 엘리베이터 없음, 하수구 냄새·세면대 누수(2026-04 한국어 후기)"
+  ],
+  "check_before_booking": [
+   "'Mahidevran Room'의 12/28~30 날짜 가격(세금 포함)이 1박 50만 원 이하인지, 또는 'Deluxe Double or Twin Room'을 트윈으로 확정할 수 있는지(영어 문의문 참고)",
+   "12/28~30 날짜 가격(세금 포함)"
+  ],
+  "segment_checks": {
+   "열기구 픽업": "괴레메 — 업체 픽업 구역",
+   "동굴 여부": "동굴 객실(후기 확인)",
+   "주차·언덕": "자체 무료 주차, 오르막 언급 1건"
+  }
+ }
+}

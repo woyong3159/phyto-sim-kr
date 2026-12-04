@@ -1,0 +1,314 @@
+{
+ "id": "C-radisson-blu-hotel-mount-erciyes",
+ "segment": "C",
+ "name": "Radisson Blu Hotel, Mount Erciyes",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Hisarcik Mh.Tekir Yaylasi, Kume Evler 163, Hisarcik Erciyes Mahallesi, 38220, Türkiye",
+ "coord": [
+  38.532177,
+  35.527264
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-83333300/radisson-blu-hotel-mount-erciyes/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 8.5,
+   "scale": 10,
+   "count": 64,
+   "categories": {
+    "cleanliness": 8.5,
+    "location": 8.5,
+    "service": 8.5,
+    "facilities": 8.5
+   },
+   "positive_reviews": 56,
+   "negative_reviews": 8,
+   "url": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-83333300/radisson-blu-hotel-mount-erciyes/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Suite - Mountain View - Balcony",
+   "bed_text": "1 King bed and 1 Sofa bed",
+   "area": "55m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior Room",
+   "bed_text": null,
+   "area": "30m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Junior Suite With Balcony",
+   "bed_text": null,
+   "area": "45m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Premium Room With Balcony",
+   "bed_text": "1 King bed or 2 Single bed",
+   "area": "35m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Superior Room With Balcony",
+   "bed_text": null,
+   "area": null,
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 407665.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/hisarcik-erciyes-mahallesi-hotel-detail-83333300/radisson-blu-hotel-mount-erciyes/",
+    "note": "From KRW 407,665"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": true,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Parking(Free); Valet parking(Free)",
+   "type": "free_onsite",
+   "fee_krw_per_night": 0,
+   "note": "무료 표시, 위치 문구 없음 — 자체 주차로 가정하지 않으려면 확인"
+  },
+  "key_spot_m": 840,
+  "key_spot_basis": "Trip.com 주변 시설 도보 거리(가장 가까운 리프트·스키장 지점)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 3,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-11 겨울] room and all other facilities were spotless",
+    "[2026-01-23 겨울] new and clean rooms, lovely athmosphere, great value for money"
+   ]
+  },
+  "bath.heating": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-03] we were delighted with every detail, from the heated pool and its location near the ski slopes to the delicious food and thoughtful breakfast"
+   ]
+  },
+  "loc.food": {
+   "pos": 4,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-08 겨울] with regard to food and beverage service: the quality of the food and drinks was excellent, and i would like to explicitly acknowledge that",
+    "[2026-02-11 겨울] perfect ski-in-ski-out location"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-08 겨울] during my most recent holiday, january 2026, i was approached on the slope in front of the hotel by an employee of a ski company operating within the hotel"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 4,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-08 겨울] with regard to food and beverage service: the quality of the food and drinks was excellent, and i would like to explicitly acknowledge that",
+    "[2026-02-11 겨울] staff were friendly and professional"
+   ]
+  },
+  "staff.problem_solving": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-02-11 겨울] the only issues:  thermostat in bedroom was fixed at 25 c, to warm to sleep well"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-03] we were delighted with every detail, from the heated pool and its location near the ski slopes to the delicious food and thoughtful breakfast"
+   ]
+  }
+ },
+ "red_flags": [
+  {
+   "type": "safety",
+   "recent_count": 1,
+   "auto": true,
+   "quotes": [
+    "I would like to share a personal experience that I consider relevant for future guests.  I regularly visit this hotel during my ski holidays in Erciyes and have stayed here several times in the past. I usually make use of the lounge or rest"
+   ]
+  }
+ ],
+ "review_sample": {
+  "count_read": 10,
+  "winter_count": 6,
+  "skipped_older": 7,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "ru": 1,
+   "zh": 1,
+   "en": 4,
+   "tr": 4
+  },
+  "read_as": {
+   "en": 10
+  },
+  "tags_used": [],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "16.3 miles from Kayseri Erkilet Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "15:00–24:00",
+   "Check-out": "Before 12:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [
+   "sauna"
+  ],
+  "pois": [
+   {
+    "name": "Radisson Blu Mount Erciyes",
+    "distance": "50 ft",
+    "walk_m": "10"
+   },
+   {
+    "name": "Erciyes Ski Resort",
+    "distance": "2750 ft",
+    "walk_m": "840"
+   },
+   {
+    "name": "Erciyes Kayak Merkezi - Kayak Kursu - Efsane Veysel Hoca",
+    "distance": "2900 ft",
+    "walk_m": "890"
+   },
+   {
+    "name": "Tekir kapı",
+    "distance": "7.1 miles",
+    "walk_m": "11410"
+   },
+   {
+    "name": "Erciyes Rumeysa Hoca",
+    "distance": "2800 ft",
+    "walk_m": "850"
+   },
+   {
+    "name": "Deep Up Extreme",
+    "distance": "6.9 miles",
+    "walk_m": "11080"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Location",
+    "positive": true,
+    "based_on": null,
+    "text": "The hotel offers a perfect ski-in-ski-out location, making it an excellent choice for ski enthusiasts. Its proximity to the slopes allows guests to enjoy skiing without hassle, and the mountain views are breathtaking."
+   },
+   {
+    "title": "Cleanliness and Facilities",
+    "positive": true,
+    "based_on": 1,
+    "text": "Rooms and facilities are consistently praised for their cleanliness and modernity. Guests find the spa well-organized and relaxing, adding to the overall comfortable atmosphere of the hotel.(based on 1 review)"
+   },
+   {
+    "title": "Staff and Service",
+    "positive": true,
+    "based_on": 2,
+    "text": "The staff receives high marks for their friendliness and professionalism. Guests appreciate the attentive service, which enhances the overall experience. Multilingual staff and efficient service are noted benefits.(based on 2 reviews)"
+   },
+   {
+    "title": "Food Quality",
+    "positive": true,
+    "based_on": null,
+    "text": "The hotel offers a variety of fresh and delicious meals, with breakfast and dinner receiving positive feedback. The quality of food is consistently highlighted, although some guests find the presentation could be improved."
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 8,
+    "text": "Some customers suggest improving administrative management, addressing equipment rental issues, and enhancing room quality and amenities, as these areas have been frequently mentioned as problematic.(based on 8 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": []
+   },
+   {
+    "name": "Valet parking",
+    "label": "Free",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "airport_min": 40,
+   "airport_mode": "렌터카, 카이세리 공항→테키르 게이트(문화관광부 안내 40분, skiresort.info 약 34분)",
+   "snow_access": "moderate",
+   "snow_access_note": "카이세리~스키장 산악도로는 혹한기에도 개방 유지(Hürriyet Daily News). 폭설 직후 체인 필요 가능(예약 사이트 언급, 미검증) → '완만·제설 보통'으로 판정"
+  },
+  "red_flags": [
+   {
+    "type": "safety",
+    "recent_count": 1,
+    "auto": true,
+    "quotes": [
+     "I would like to share a personal experience that I consider relevant for future guests.  I regularly visit this hotel during my ski holidays in Erciyes and have stayed here several times in the past. I usually make use of the lounge or rest"
+    ],
+    "verified": "인용문 확인: 2026-02 장비 대여 관련 직원의 위협적 응대로 '불안했다'는 후기 — 시설 안전 문제는 아니나 보수적으로 유지(단발 → 경고)"
+   }
+  ],
+  "special": {
+   "type": "sauna",
+   "description": "테키르 게이트 스키 리조트 호텔 — 스파(사우나·스팀룸·실내 온수 수영장)",
+   "evidence": [
+    "Trip.com 시설 목록: Sauna",
+    "후기 2025-02(Trip.com): \"Recreation, swimming pool, sauna, and steam room\"",
+    "후기 2026-02-11(Trip.com): \"Wonderfully well organized spa\""
+   ],
+   "what_you_get_extra": "스키 후 사우나·스팀룸·온수 수영장, 리프트 근접 대형 호텔. 단 침대 2개 옵션('Premium Room With Balcony: 1 King bed or 2 Single bed')은 보장 아님"
+  },
+  "character": [
+   "에르지예스 테키르 게이트(스키장 안)"
+  ],
+  "area": "Erciyes Tekir"
+ }
+}

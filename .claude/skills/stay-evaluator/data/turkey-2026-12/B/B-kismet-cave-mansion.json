@@ -1,0 +1,311 @@
+{
+ "id": "B-kismet-cave-mansion",
+ "segment": "B",
+ "name": "Kismet Cave Mansion",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Adnan Menderes Cad, Kağnı Yolu Sk. no: 8, Goreme, 50180, Türkiye",
+ "coord": [
+  38.646036,
+  34.828504
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/goreme-hotel-detail-127135195/kismet-cave-mansion/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 8.9,
+   "scale": 10,
+   "count": 122,
+   "categories": {
+    "cleanliness": 8.9,
+    "location": 9.2,
+    "service": 8.9,
+    "facilities": 8.5
+   },
+   "positive_reviews": 115,
+   "negative_reviews": 7,
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-127135195/kismet-cave-mansion/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Mansion Classic Room",
+   "bed_text": "1 Queen bed",
+   "area": "30m²",
+   "window": "Window faces hallway"
+  },
+  {
+   "name": "Comfort Cave Room",
+   "bed_text": "1 King bed",
+   "area": "35m²",
+   "window": "No window"
+  },
+  {
+   "name": "Junior Cave Suite",
+   "bed_text": "1 King bed",
+   "area": "35m²",
+   "window": null
+  },
+  {
+   "name": "Mansion Deluxe Room",
+   "bed_text": "1 King bed",
+   "area": "40m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Honeymoon Cave Suite",
+   "bed_text": "1 King bed",
+   "area": "50-70m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Comfort Family Suite",
+   "bed_text": "2 Single bed and 1 Queen bed",
+   "area": "50m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Deluxe Family Suite",
+   "bed_text": "2 King bed",
+   "area": "50m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Royal Panoramic Family Suite",
+   "bed_text": "1 King bed and 2 Single bed",
+   "area": "50m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Royal Panoramic Suite",
+   "bed_text": "1 King bed",
+   "area": "45m²",
+   "window": "Has window"
+  },
+  {
+   "name": "Standard Family Twin",
+   "bed_text": null,
+   "area": "40m²",
+   "window": null
+  },
+  {
+   "name": "Panoramic Room, Bathtub, Valley View",
+   "bed_text": "1 King bed",
+   "area": null,
+   "window": "Has window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 139396.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/goreme-hotel-detail-127135195/kismet-cave-mansion/",
+    "note": "From KRW 139,396"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "elevator": false,
+  "private_bathroom": true,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Street parking is available Off-site parking. Limited parking spaces Reservation not possible",
+   "type": "far_or_uncertain",
+   "fee_krw_per_night": 0
+  },
+  "key_spot_m": 307,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.room": {
+   "pos": 6,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-12-02] it features 24-hour underfloor heating, the rooms are spotless, and the breakfast is fantastic (the milk comes from the owner's own cows and is super fresh",
+    "[2026-09-06] the hotel room space is good, and the environment is clean,"
+   ]
+  },
+  "clean.bathroom": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-21] the hairdryer still had hair from the previous guest, the toilet seat had urine stains, and there was hair on the dressing table"
+   ]
+  },
+  "noise.road": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-21] there was only one small window, and it was very noisy"
+   ]
+  },
+  "bath.hot_water": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-18] the cave room is incredible, the shower has wonderfully hot water, and the terrace is perfect for watching the balloons"
+   ]
+  },
+  "loc.food": {
+   "pos": 12,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-12-02] you can watch the hot air balloons right from the breakfast area, and the terrace also offers great views of them",
+    "[2026-10-26] friendly staff and great location"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-11-16] for the \"deluxe room,\" they put us in a separate annex up some stairs right by the main road, completely detached from the main property"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 10,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-21] the service attitude was very poor",
+    "[2026-10-26] friendly staff and great location",
+    "[2026-07-24] the staff were warm and welcoming, and a special thanks to yousef, who went above and beyond to help us book last-minute tours and activities"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 13,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-12-02] it features 24-hour underfloor heating, the rooms are spotless, and the breakfast is fantastic (the milk comes from the owner's own cows and is super fresh",
+    "[2026-11-06] the breakfast is entirely homemade by the owner, featuring new year's cheeses, fresh fruits, and milk"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 25,
+  "winter_count": 3,
+  "skipped_older": 0,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "zh": 12,
+   "en": 4,
+   "ja": 5,
+   "ko": 2,
+   "it": 1,
+   "pt": 1
+  },
+  "read_as": {
+   "en": 15,
+   "ko": 10
+  },
+  "tags_used": [
+   "Delicious breakfast(31건→5)→amen.breakfast",
+   "Located downtown(5건→5)→loc.food"
+  ],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "18.6 miles from Nevsehir Kapadokya Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "Before 11:00",
+   "note2": "Front desk hours: 24/7",
+   "note3": "The host or staff will greet you upon arrival",
+   "note4": "The property will provide check-in details after booking"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Hot Air Balloon Cappadocia",
+    "distance": "1400 ft",
+    "walk_m": "420"
+   },
+   {
+    "name": "Cappadocia Workshop House",
+    "distance": "850 ft",
+    "walk_m": "260"
+   },
+   {
+    "name": "Elis Hamam",
+    "distance": "900 ft",
+    "walk_m": "270"
+   },
+   {
+    "name": "Balon Kalkış Noktası",
+    "distance": "1350 ft",
+    "walk_m": "410"
+   },
+   {
+    "name": "Cappadocia | UNESCO World Heritage Sites",
+    "distance": "1450 ft",
+    "walk_m": "440"
+   },
+   {
+    "name": "Discovery Balloons",
+    "distance": "1400 ft",
+    "walk_m": "430"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Unique Experience",
+    "positive": true,
+    "based_on": 18,
+    "text": "Guests highly praise the unique experience of staying in a cave hotel, offering a distinct atmosphere with charming cave rooms. The terrace provides breathtaking views of the hot air balloons at sunrise, an unforgettable highlight of their stay.(based on 18 reviews)"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 7,
+    "text": "Some customers suggest avoiding the superior suite due to excessive noise and lack of cleaning, and caution against booking cave-style rooms as they may be dimly lit and poorly maintained.(based on 7 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Street parking",
+     "Location: Off-site parking",
+     "Reservations: Reservation not possible",
+     "Availability: Limited parking spaces"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "balloon_pickup": true,
+   "balloon_pickup_note": "열기구 업체 상품의 호텔 픽업 구역에 괴레메 포함(Civitatis·Headout 상품 안내). 업체마다 다르고, 차가 못 들어가는 골목은 가까운 지점에서 픽업 — 예약 시 숙소 이름으로 확인"
+  }
+ }
+}

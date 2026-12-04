@@ -1,0 +1,303 @@
+{
+ "id": "B-travel-inn-cave-hotel",
+ "segment": "B",
+ "name": "Travel Inn Cave Hotel",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Aydınlı - Orta, Harım Sk. No: 39, Goreme, 50180, Türkiye",
+ "coord": [
+  38.642502,
+  34.826511
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/goreme-hotel-detail-9851281/travel-inn-cave-hotel/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 8.8,
+   "scale": 10,
+   "count": 51,
+   "categories": {
+    "cleanliness": 8.9,
+    "location": 8.7,
+    "service": 9.1,
+    "facilities": 8.7
+   },
+   "positive_reviews": 47,
+   "negative_reviews": 4,
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-9851281/travel-inn-cave-hotel/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Family Room",
+   "bed_text": "1 King bed and 2 Single bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Standard Room",
+   "bed_text": "1 Double bed",
+   "area": "25m²",
+   "window": null
+  },
+  {
+   "name": "Deluxe Pool Room Queen",
+   "bed_text": "1 King bed",
+   "area": "25m²",
+   "window": null
+  },
+  {
+   "name": "Deluxe Double Room",
+   "bed_text": "1 Double bed",
+   "area": "35m²",
+   "window": null
+  },
+  {
+   "name": "Suite with Spa Bath",
+   "bed_text": "1 King bed",
+   "area": "30m²",
+   "window": null
+  },
+  {
+   "name": "King Suite Room With Pool",
+   "bed_text": "1 King bed",
+   "area": "30m²",
+   "window": "No window"
+  },
+  {
+   "name": "Deluxe Junior Suite",
+   "bed_text": "1 King bed",
+   "area": null,
+   "window": null
+  },
+  {
+   "name": "Standard Twin Room",
+   "bed_text": "2 Single bed",
+   "area": "25m²",
+   "window": null
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 65925.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/goreme-hotel-detail-9851281/travel-inn-cave-hotel/",
+    "note": "From KRW 65,925"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "luggage_storage": true,
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Private (exclusively for guests) is available On-site parking. Reservation not needed.",
+   "type": "free_onsite",
+   "walk_m": 0,
+   "fee_krw_per_night": 0,
+   "reservation": "not_needed"
+  },
+  "key_spot_m": 234,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.bedding": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-30] the bed was soft, and the sheets were comfortable and fresh"
+   ]
+  },
+  "noise.road": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-30] what i liked most was the quietness of the room: no mosque, no street noise, no neighbors—you couldn't hear anything, so i slept very well"
+   ]
+  },
+  "noise.night": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-30] what i liked most was the quietness of the room: no mosque, no street noise, no neighbors—you couldn't hear anything, so i slept very well"
+   ]
+  },
+  "sleep.mattress": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-30] the bed was soft, and the sheets were comfortable and fresh"
+   ]
+  },
+  "loc.food": {
+   "pos": 2,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-09-20] the food was delicious and filling—a great way to start the day",
+    "[2026-04-08] the location is good, and the service is excellent"
+   ]
+  },
+  "loc.hills": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-04-08] the staff will help you carry your luggage up and down the stairs"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-04-08] the location is good, and the service is excellent"
+   ]
+  },
+  "amen.breakfast": {
+   "pos": 1,
+   "neg": 0,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-07-30] the breakfast buffet was very varied and delicious"
+   ]
+  }
+ },
+ "red_flags": [],
+ "review_sample": {
+  "count_read": 9,
+  "winter_count": 0,
+  "skipped_older": 8,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "en": 4,
+   "ru": 1,
+   "zh": 4
+  },
+  "read_as": {
+   "en": 9
+  },
+  "tags_used": [],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "18.6 miles from Nevsehir Kapadokya Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "Before 11:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Hot Air Balloon Cappadocia",
+    "distance": "1500 ft",
+    "walk_m": "450"
+   },
+   {
+    "name": "Children park",
+    "distance": "150 ft",
+    "walk_m": "50"
+   },
+   {
+    "name": "Cappadocia Cultural Antique Collection",
+    "distance": "550 ft",
+    "walk_m": "170"
+   },
+   {
+    "name": "TRIBAL COLLECTIONS NOMADIC RUGS",
+    "distance": "450 ft",
+    "walk_m": "140"
+   },
+   {
+    "name": "Kervan carpet &kilim",
+    "distance": "450 ft",
+    "walk_m": "140"
+   },
+   {
+    "name": "Discovery Balloons",
+    "distance": "650 ft",
+    "walk_m": "200"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Location",
+    "positive": true,
+    "based_on": null,
+    "text": "Convenient location, close to the airport bus station and Goreme, easy to reach main streets"
+   },
+   {
+    "title": "Room",
+    "positive": true,
+    "based_on": null,
+    "text": "Large space, quiet environment, comfortable bed, fresh bedding"
+   },
+   {
+    "title": "Service",
+    "positive": true,
+    "based_on": null,
+    "text": "Staff are friendly, helpful, assist with luggage, book tours and activities"
+   },
+   {
+    "title": "Breakfast",
+    "positive": true,
+    "based_on": null,
+    "text": "Varied and delicious, including Turkish and international dishes"
+   },
+   {
+    "title": "View",
+    "positive": true,
+    "based_on": null,
+    "text": "Rooftop terrace or balcony allows seeing hot air balloons"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 4,
+    "text": "Some customers suggest improving hygiene standards, upgrading mattress quality, and enhancing communication to address recurring concerns about cleanliness, comfort, and service coordination.(based on 4 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Private parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Private (exclusively for guests)",
+     "Location: On-site parking",
+     "Reservations: Not required"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "balloon_pickup": true,
+   "balloon_pickup_note": "열기구 업체 상품의 호텔 픽업 구역에 괴레메 포함(Civitatis·Headout 상품 안내). 업체마다 다르고, 차가 못 들어가는 골목은 가까운 지점에서 픽업 — 예약 시 숙소 이름으로 확인"
+  }
+ }
+}

@@ -1,0 +1,927 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/istanbul-hotel-detail-3929075/mint-residence-taksim/",
+ "fetched_at": "2026-12-04T08:09:43+00:00",
+ "hotel_id": "3929075",
+ "name": "Mint Residence Taksim",
+ "star": 3,
+ "address": "Şehit Muhtar, Nane Sk. No: 14 D: 14, Beyoglu, Istanbul, 34437, Türkiye",
+ "zone": "Taksim",
+ "lat": 41.036077,
+ "lng": 28.980613,
+ "traffic": "1,900 ft from metro station (Taksim), approx. 9 mins on foot",
+ "pois": [
+  {
+   "name": "Istiklal Avenue",
+   "distance": "1500 ft",
+   "walk_m": "460"
+  },
+  {
+   "name": "Historic Areas of Istanbul",
+   "distance": "2150 ft",
+   "walk_m": "660"
+  },
+  {
+   "name": "Bosphorus",
+   "distance": "1.7 miles",
+   "walk_m": "2730"
+  },
+  {
+   "name": "Hatay Medeniyetler Sofrasi Taksim",
+   "distance": "1050 ft",
+   "walk_m": "320"
+  },
+  {
+   "name": "Aga Hamami",
+   "distance": "1400 ft",
+   "walk_m": "430"
+  },
+  {
+   "name": "Çiçek Pasajı",
+   "distance": "1450 ft",
+   "walk_m": "440"
+  },
+  {
+   "name": "Galata Tower",
+   "distance": "1.6 miles",
+   "walk_m": "2630"
+  },
+  {
+   "name": "Taksim Mosque",
+   "distance": "1200 ft",
+   "walk_m": "360"
+  },
+  {
+   "name": "Taksim Gezi Park",
+   "distance": "1950 ft",
+   "walk_m": "590"
+  },
+  {
+   "name": "The Museum of Innocence",
+   "distance": "1.0 mile",
+   "walk_m": "1620"
+  }
+ ],
+ "rating": {
+  "score": 9.0,
+  "count": 197,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 8.9,
+   "location": 9.3,
+   "service": 9.1,
+   "facilities": 8.6
+  },
+  "positive_reviews": 186,
+  "negative_reviews": 11,
+  "level": "Great"
+ },
+ "tags": [
+  {
+   "name": "Clean and tidy",
+   "count": 51,
+   "positive": true
+  },
+  {
+   "name": "Convenient location",
+   "count": 26,
+   "positive": true
+  },
+  {
+   "name": "Great value for money",
+   "count": 17,
+   "positive": true
+  },
+  {
+   "name": "Small room size",
+   "count": 16,
+   "positive": false
+  },
+  {
+   "name": "Easy to get around",
+   "count": 14,
+   "positive": true
+  },
+  {
+   "name": "Stayed multiple times",
+   "count": 10,
+   "positive": true
+  },
+  {
+   "name": "Friendly front desk staff",
+   "count": 10,
+   "positive": true
+  },
+  {
+   "name": "Located downtown",
+   "count": 9,
+   "positive": true
+  }
+ ],
+ "negative_tags": [
+  {
+   "name": "Poor air conditioning",
+   "count": 9
+  }
+ ],
+ "ai_summary": [
+  {
+   "title": "Special Concierge Services",
+   "positive": true,
+   "based_on": 38,
+   "text": "The hotel offers airport taxi booking services, and some guests were allowed early check-in without extra fees.(based on 38 reviews)"
+  },
+  {
+   "title": "Guest Suggestion",
+   "positive": false,
+   "based_on": 11,
+   "text": "Some customers suggest bedding issues, street/cafe noise, and housekeeping issues(based on 11 reviews)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "After 14:00",
+  "Check-out": "Before 12:00",
+  "note2": "Front desk hours: 24/7",
+  "note3": "The host or staff will greet you upon arrival"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "Free",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Parking": [
+   {
+    "name": "Parking",
+    "label": "",
+    "icon": "defect",
+    "info": []
+   }
+  ],
+  "Transportation": [
+   {
+    "name": "Taxi booking service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Car rentals",
+    "label": "",
+    "icon": "carRental",
+    "info": []
+   }
+  ],
+  "Restaurant": [
+   {
+    "name": "Restaurant",
+    "label": "",
+    "icon": "defect",
+    "info": [
+     "None: No additional info available"
+    ]
+   }
+  ],
+  "Business services": [
+   {
+    "name": "Fax/copying service",
+    "label": "Free",
+    "icon": "printer",
+    "info": []
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Concierge service",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Bellhop",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Luggage storage",
+    "label": "Free",
+    "icon": "baggage",
+    "info": []
+   },
+   {
+    "name": "Wake-up call",
+    "label": "",
+    "icon": "wakeUp",
+    "info": []
+   },
+   {
+    "name": "Currency exchange",
+    "label": "",
+    "icon": "conversionLine",
+    "info": []
+   },
+   {
+    "name": "Tour and ticket booking service",
+    "label": "",
+    "icon": "polyglot",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Turkish",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Persian",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Arabic",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "Elevator",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "No smoking in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Non-smoking floor",
+    "label": "",
+    "icon": "noSmoking",
+    "info": []
+   }
+  ],
+  "Cleaning services": [
+   {
+    "name": "Dry cleaning",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Ironing service",
+    "label": "Additional charge",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (off-site)",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Laundry service (on-site)",
+    "label": "Additional charge",
+    "icon": "access",
+    "info": []
+   }
+  ],
+  "Safety & security": [
+   {
+    "name": "First aid kit",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire extinguisher",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Intruder alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoke detector",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "CCTV in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Carbon monoxide alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Luggage storage",
+  "Taxi booking service",
+  "Car rentals",
+  "Currency exchange",
+  "Wake-up call",
+  "Wi-Fi in public areas"
+ ],
+ "rooms": [
+  {
+   "name": "Economy Double Room",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed"
+   ],
+   "max_person": 2,
+   "area": "12m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Tea bags",
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "Standard Twin Room",
+   "bed": "2 Single bed",
+   "bed_detail": [
+    "2 Single bed"
+   ],
+   "max_person": 2,
+   "area": "15m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Tea bags",
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "Standard Double Room",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed"
+   ],
+   "max_person": 2,
+   "area": "15m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Tea bags",
+    "Private toilet"
+   ]
+  },
+  {
+   "name": "Triple Room With Terrace",
+   "bed": "1 Single bed and 1 Double bed",
+   "bed_detail": [
+    "1 Single bed and 1 Double bed"
+   ],
+   "max_person": 3,
+   "area": "25m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Refrigerator",
+    "Private toilet",
+    "Shampoo"
+   ]
+  },
+  {
+   "name": "Standard Triple Room",
+   "bed": "1 Double bed and 1 Single bed",
+   "bed_detail": [
+    "1 Double bed and 1 Single bed"
+   ],
+   "max_person": 3,
+   "area": "25m²",
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Shower",
+    "Private toilet",
+    "Shampoo"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2026-12-03",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Solo traveler",
+   "room": "Economy Double Room",
+   "text": "房間舒適整潔，設施齊全，離塔克西姆廣場比較近，周圍有超市，晚上樓下比較熱鬧但窗户能夠鎖死，隔音還不錯，總體體驗良好",
+   "text_en": "The room was comfortable and clean with complete amenities. It is quite close to Taksim Square with supermarkets nearby. Although downstairs is a bit lively at night, the windows can be securely locked and the soundproofing is pretty good. Overall, it was a great experience.",
+   "hotel_reply": false,
+   "id": "2193389049"
+  },
+  {
+   "date": "2026-11-14",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Family",
+   "room": "Economy Double Room",
+   "text": "房間不大，但是很整潔，主要地理位置非常好，離塔克西姆廣場很近。晚上很熱鬧。主要接待我的EL人非常好，主動告訴我哪地方好玩，並且找不到他還出來接待了我們。",
+   "text_en": "The room is small but very clean, and the location is fantastic, very close to Taksim Square. It's quite lively at night. Special thanks to El, who checked me in—she was wonderful! She enthusiastically recommended great places to visit and even came out to guide us when we couldn't find the way.",
+   "hotel_reply": false,
+   "id": "2173714443"
+  },
+  {
+   "date": "2026-10-16",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Traveling with friends",
+   "room": "Standard Twin Room",
+   "text": "很滿意，尤其是前台小哥EI，很細心，給我提供了很多幫助，很感謝他，希望老闆給他加薪😛",
+   "text_en": "Very satisfied, especially with the front desk guy, EI. He was very attentive and provided me with a lot of help. I really appreciate him, and I hope the boss gives him a raise 😛",
+   "hotel_reply": false,
+   "id": "2142334871"
+  },
+  {
+   "date": "2026-10-15",
+   "stay_month": "2026-10",
+   "rating10": 2.5,
+   "sub": {
+    "ratingAll": 2.5,
+    "ratingLocation": 4,
+    "ratingFacility": 2,
+    "ratingService": 2,
+    "ratingRoom": 2
+   },
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Economy Double Room",
+   "text": "One of the worst hotel I stayed on my trip to Türkiye. I can get along with the small sized rooms, because I booked them and I saw room sizes as well. But what I didn't expect is, the amount of bad smells were coming from the bathroom. We prepaid our booking for 4 nights and had to stay with the super bad smells from the bathroom of room 501. We have complained several times, their room cleaners came and just sprayed. Which did nothing at all. Actually, the bathroom fittings and pipe sanitization had problems, where the bad odors were leaking. If you still want to book this hotel, make sure it's not 501.",
+   "text_en": "One of the worst hotel I stayed on my trip to Türkiye. I can get along with the small sized rooms, because I booked them and I saw room sizes as well. But what I didn't expect is, the amount of bad smells were coming from the bathroom. We prepaid our booking for 4 nights and had to stay with the super bad smells from the bathroom of room 501. We have complained several times, their room cleaners came and just sprayed. Which did nothing at all. Actually, the bathroom fittings and pipe sanitization had problems, where the bad odors were leaking. If you still want to book this hotel, make sure it's not 501.",
+   "hotel_reply": false,
+   "id": "2140537170",
+   "text_ko": "터키 여행 중 묵었던 호텔 중 최악이었습니다. 방 크기는 예약할 때 미리 확인했으니 괜찮다고 생각했습니다. 하지만 예상치 못한 것은 화장실에서 나는 악취였습니다. 4박 예약을 하고 선불 결제까지 했는데, 501호 화장실에서 나는 지독한 악취 때문에 정말 견디기 힘들었습니다. 여러 번 항의했지만, 청소 직원이 와서 방향제만 뿌릴 뿐 아무 효과가 없었습니다. 사실 화장실 설비와 배관에 문제가 있어서 악취가 새어 나오고 있었습니다. 이 호텔을 예약하고 싶으시다면, 501호는 절대 피하세요."
+  },
+  {
+   "date": "2026-10-15",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "ru",
+   "travel_type": "Solo traveler",
+   "room": "Economy Double Room",
+   "text": "Отель очень уютный, локация прекрасная - до улицы Истикляль 2 минуты, до остановки автобуса- 2 минуты, до метро- 580 метров. Интернет без перебоев. Администратор Эль осень доброжелательный, немного говорит по-русски.\n Постель удобная. Полотенца меняют через день. Могу всем рекомендовать",
+   "text_en": "The hotel is very cozy and the location is fantastic—just a 2-minute walk to Istiklal Street, 2 minutes to the bus stop, and 580 meters to the metro. The internet connection is stable without any interruptions. El, the front desk receptionist, is very friendly and speaks a little Russian. The bed is comfortable, and towels are changed every other day. I would definitely recommend it to everyone!",
+   "hotel_reply": false,
+   "id": "2140390083",
+   "text_ko": "이 호텔은 매우 아늑하고 위치가 훌륭합니다. 이스티클랄 거리까지 2분, 버스 정류장까지 2분, 지하철역까지 580미터 거리입니다. 인터넷은 항상 이용 가능합니다. 프런트 직원인 엘 오센은 친절하고 러시아어를 조금 할 줄 압니다.\n침대도 편안합니다. 수건은 이틀에 한 번씩 교체해 줍니다. 강력 추천합니다."
+  },
+  {
+   "date": "2026-09-28",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Standard Twin Room",
+   "text": "Excellent location, just a 2-minute walk to Taksim’s main avenue. It felt safe even at night. The metro is nearby, and the 24-hour Havaist airport bus stop is about a 15-minute walk away.\n\nThe room was small but very clean, the beds were comfortable, and it was quiet. The window faced a wall, but if you need a good night’s sleep, that’s actually a plus!\n\nThe staff were very polite, friendly, and helpful. El was especially kind and welcoming, and thanks to him, we felt very comfortable! Thank you!",
+   "text_en": "Excellent location, just a 2-minute walk to Taksim’s main avenue. It felt safe even at night. The metro is nearby, and the 24-hour Havaist airport bus stop is about a 15-minute walk away.\n\nThe room was small but very clean, the beds were comfortable, and it was quiet. The window faced a wall, but if you need a good night’s sleep, that’s actually a plus!\n\nThe staff were very polite, friendly, and helpful. El was especially kind and welcoming, and thanks to him, we felt very comfortable! Thank you!",
+   "hotel_reply": false,
+   "id": "2118814603"
+  },
+  {
+   "date": "2026-09-21",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Other",
+   "room": "Standard Twin Room",
+   "text": "雖然是在伊斯坦堡這家酒店價格很便宜，兩三百塊錢，性價比高，也比較乾淨衞生，在經濟型旅店裡也屬於性價比高的。",
+   "text_en": "Although it's in Istanbul, this hotel is very affordable, only a couple of hundred Turkish Lira, offering great value for money. It's also quite clean and hygienic, making it a top-notch budget hotel.",
+   "hotel_reply": false,
+   "id": "2110754951"
+  },
+  {
+   "date": "2026-08-12",
+   "stay_month": "2026-08",
+   "rating10": 8.5,
+   "sub": {
+    "ratingAll": 8.5,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 8
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Economy Double Room",
+   "text": "The location is great where it’s close to Taksim central area and MRT nearby. The staff greeted nicely.\nThere were some noisy sounds coming from Aircon during a whole night no matter whether turning off so it affected the sleep.",
+   "text_en": "The location is great where it’s close to Taksim central area and MRT nearby. The staff greeted nicely.\nThere were some noisy sounds coming from Aircon during a whole night no matter whether turning off so it affected the sleep.",
+   "hotel_reply": false,
+   "id": "2060695988"
+  },
+  {
+   "date": "2026-09-20",
+   "stay_month": "2026-09",
+   "rating10": 8,
+   "sub": {
+    "ratingAll": 8,
+    "ratingLocation": 8,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 8
+   },
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Economy Double Room",
+   "text": "Room was small, even bed was small for 2 people.. little noisy room..",
+   "text_en": "Room was small, even bed was small for 2 people.. little noisy room..",
+   "hotel_reply": false,
+   "id": "2109589291"
+  },
+  {
+   "date": "2026-11-09",
+   "stay_month": "2026-08",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Economy Double Room",
+   "text": "The owner is very kind and helpful, the location also is very good 👍🏻👍🏻👍🏻👍🏻👍🏻",
+   "text_en": "The owner is very kind and helpful, the location also is very good 👍🏻👍🏻👍🏻👍🏻👍🏻",
+   "hotel_reply": false,
+   "id": "2168660736"
+  },
+  {
+   "id": "2001480897",
+   "date": "2026-06-28",
+   "stay_month": "2026-06",
+   "rating10": 9,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Economy Double Room",
+   "text": "We had a comfortable stay at Mint Residence Taksim, right in the heart of Taksim where everything is happening. The staff were friendly and helpful throughout my stay. The room was very clean, with regular cleaning, fresh beddings and towels, and a soft, comfortable bed and pillows. The mini‑fridge in the room was a nice bonus.\n\nThey also arranged a taxi to Istanbul Airport for 1500 TL, and on a Sunday morning it reached in about 30 minutes, which was very convenient.\n\nPros\n• Great location in the centre of Taksim\n• Good staff, polite and responsive\n• Very clean rooms, cleaned regularly\n• Soft bed & pillows\n• Fresh towels and beddings\n• Mini fridge in the room\n• Airport taxi service available\n\nCons\n• Toiletries isn’t great, get your own like soaps. \n• No toothbrush or toothpaste provided\n• The air conditioner only blows air, not cold, even when set to 18°C.",
+   "text_en": "We had a comfortable stay at Mint Residence Taksim, right in the heart of Taksim where everything is happening. The staff were friendly and helpful throughout my stay. The room was very clean, with regular cleaning, fresh beddings and towels, and a soft, comfortable bed and pillows. The mini‑fridge in the room was a nice bonus.\n\nThey also arranged a taxi to Istanbul Airport for 1500 TL, and on a Sunday morning it reached in about 30 minutes, which was very convenient.\n\nPros\n• Great location in the centre of Taksim\n• Good staff, polite and responsive\n• Very clean rooms, cleaned regularly\n• Soft bed & pillows\n• Fresh towels and beddings\n• Mini fridge in the room\n• Airport taxi service available\n\nCons\n• Toiletries isn’t great, get your own like soaps. \n• No toothbrush or toothpaste provided\n• The air conditioner only blows air, not cold, even when set to 18°C.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2172742068",
+   "date": "2026-11-13",
+   "stay_month": "2026-11",
+   "rating10": 6,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Standard Double Room",
+   "text": "Location was good",
+   "text_en": "Location was good",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2186018258",
+   "date": "2026-11-25",
+   "stay_month": "2026-11",
+   "rating10": 4.5,
+   "sub": {},
+   "lang": "de",
+   "travel_type": "Family",
+   "room": "Economy Double Room",
+   "text": "Kein kompoft bei Betten\nEs gab ein merkwürdige geruch im Erdgeschoss bzw Rezeption",
+   "text_en": "The beds were uncomfortable. There was a strange smell on the ground floor and at the reception area.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2185612289",
+   "date": "2026-11-25",
+   "stay_month": "2026-11",
+   "rating10": 8.7,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Other",
+   "room": "Standard Double Room",
+   "text": "前台服務熱情，房間裏床單不是很乾凈，酒店的位置逛街很方便",
+   "text_en": "The front desk staff were warm and welcoming, the bed sheets in the room were not very clean, and the hotel's location is very convenient for shopping.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2186898652",
+   "date": "2026-11-26",
+   "stay_month": "2026-11",
+   "rating10": 9.5,
+   "sub": {},
+   "lang": "ru",
+   "travel_type": "Couple",
+   "room": "Economy Double Room",
+   "text": "Останавливались второй раз, на обратном пути через Стамбул домой. Выбирала из-за расположения: отель находится в 7 минутах ходьбы от метро Таксим, откуда можно с одной пересадкой добраться до нового аэропорта (весь маршрут занимает примерно 1ч15 мин), а также до аэропорта на азиатской стороне (Сабихи) на автобусе Havabus (ехать примерно час). От площади Таксим идет туристическая улица со множеством магазинов, кафе, ресторанов, которые работают до полуночи и позже. Но отель расположен на параллельной улице и там спокойно.\nОтель небольшой, буквально по 2-3 номера на этаже. Есть лифт. Но при входе очень крутая лестница.\nНомера маленькие, но есть кровать (стоящая не у стенки, подойти можно с обеих сторон), стол, чайник, холодильник, шкаф.  Для длительного проживания, наверное, не очень удобно, а вот переночевать - очень комфортно. \nОтель предлагает трансфер в новый аэропорт за 40 €, в азиатский - за 50€. Мы смотрели в Яндекс.Такси  до нового аэропорта класс Эконом стоил 1060 турецких лир. Но у нас был небольшой багаж, мы добрались на метро за 112 лиры на человека.",
+   "text_en": "This was our second stay here on our way back home through Istanbul. I chose it mainly for its location: the hotel is a 7-minute walk from Taksim Metro Station, from where you can reach the new airport with just one transfer (the whole journey takes about 1 hour and 15 minutes), and also get to Sabiha Gökçen Airport on the Asian side via the Havabus shuttle (about a 1-hour ride). Taksim Square leads into a bustling pedestrian street lined with numerous shops, cafés, and restaurants that stay open until midnight or later. Yet, the hotel is situated on a parallel street, so it remains quiet and peaceful.\n\nThe hotel is small, with literally just 2-3 rooms per floor. There is an elevator, but right at the entrance, there is a very steep flight of stairs.\n\nThe rooms are compact, but they feature a proper bed (accessible from both sides rather than pushed against the wall), a desk, a kettle, a fridge, and a wardrobe. While it might not be the most convenient for an extended stay, it's very comfortable for an overnight stop.\n\nThe hotel offers airport transfers: €40 to the new airport and €50 to the Asian side. We checked Yandex.Taxi, and an Economy ride to the new airport cost 1,060 Turkish Lira. However, since we only had light luggage, we took the metro, which cost 112 Lira per person.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2015043567",
+   "date": "2026-07-10",
+   "stay_month": "2026-07",
+   "rating10": 8.5,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "기타",
+   "room": "이코노미 더블룸",
+   "text": "酒店工作人員服務態度非常好！酒店看上去很清新！離塔克斯畝很近。缺點是我的房間我發現了地上留有前一位房客遺漏在地上的細小物品，可惜酒店打掃人員沒有把地打掃乾淨。空調的噪音有些大。",
+   "text_en": "",
+   "text_ko": "호텔 직원분들이 정말 친절했어요! 호텔도 전체적으로 깔끔하고 상쾌한 느낌이었고요. 탁심 광장에서도 가까워서 좋았습니다. 다만 아쉬웠던 점은 제 방 바닥에 이전 투숙객이 남긴 작은 물건이 있어서 청소가 완벽하게 되어 있지 않다는 걸 알 수 있었어요. 에어컨 소음도 좀 큰 편이었습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2097461439",
+   "date": "2026-09-09",
+   "stay_month": "2026-09",
+   "rating10": 8,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "1인 여행자",
+   "room": "이코노미 더블룸",
+   "text": "房間還可以 廁所挺大 唯一的缺點是我住了三天 第二天早上沒出門拒絕打掃衞生 第三天直接沒來打掃。酒店沒有洗衣服務 但是內衣襪子一晚空調可以吹乾。樓下都是可以吃飯的地方很方便 離公交車站也近。美中不足都是石塊路行李箱不太方便。我很喜歡的一點是酒店房間有落地鏡",
+   "text_en": "",
+   "text_ko": "객실은 괜찮았고, 화장실도 넓었어요. 유일한 단점은 제가 3일 동안 머물렀는데 둘째 날 아침에 외출하지 않으니 청소를 거부했고, 셋째 날에는 아예 청소를 해주지 않았다는 점이에요. 호텔에 세탁 서비스는 없었지만, 속옷과 양말은 하룻밤 에어컨으로 말릴 수 있었어요. 아래층에 식당이 많아서 편리했고, 버스 정류장과도 가까웠습니다. 한 가지 아쉬운 점은 돌길이라 캐리어를 끌고 다니기 불편했다는 거예요. 제가 가장 마음에 들었던 점은 객실에 전신 거울이 있었다는 거예요.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2165251131",
+   "date": "2026-11-06",
+   "stay_month": "2026-11",
+   "rating10": 9.7,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "출장객",
+   "room": "스탠다드 트윈룸",
+   "text": "乾淨划算，熱水供應足，前台Atai人很高，服務好，推薦！",
+   "text_en": "",
+   "text_ko": "깨끗하고 가성비가 좋아요. 온수도 잘 나오고, 프런트 데스크의 Atai 님도 매우 친절하시고 서비스가 좋습니다. 추천합니다!",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2064582135",
+   "date": "2026-08-15",
+   "stay_month": "2026-08",
+   "rating10": 5,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "1인 여행자",
+   "room": "이코노미 더블룸",
+   "text": "위치는 좋음.4박중 첫날만 청소해주고 나머지는 요청해도 청소안함.방에 물도없고 그냥잠만 자야함.방이 너무 좁음..욕실도 좁고 ..직원은 친절함",
+   "text_en": "",
+   "text_ko": "위치는 좋음.4박중 첫날만 청소해주고 나머지는 요청해도 청소안함.방에 물도없고 그냥잠만 자야함.방이 너무 좁음..욕실도 좁고 ..직원은 친절함",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1798220216",
+   "date": "2025-12-30",
+   "stay_month": "2025-12",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "커플",
+   "room": "이코노미 더블룸",
+   "text": "밤 비행기까지 시간이 남아서\n탁심광장에 잠깐 머물러야했는데 \n저렴하고 좋았어요\n11시에 체크인도 해주셔서 푹 쉬다 나왔어요\n엘레베이터도 있어요!",
+   "text_en": "",
+   "text_ko": "밤 비행기까지 시간이 남아서\n탁심광장에 잠깐 머물러야했는데 \n저렴하고 좋았어요\n11시에 체크인도 해주셔서 푹 쉬다 나왔어요\n엘레베이터도 있어요!",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1965043202",
+   "date": "2026-05-29",
+   "stay_month": "2026-05",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "가족 단위",
+   "room": "스탠다드 트윈룸",
+   "text": "We had a great stay at Mint Residence. The location was excellent, and the staff was incredibly helpful, professional, and accommodating throughout our visit.\n\nWe had an issue with the air conditioning on the first day, but it was fixed promptly and efficiently. What stood out the most was how supportive the team was when helping us collect a wallet that had been stolen and later recovered. Their assistance during that stressful situation was truly appreciated.\n\nThe lift was always working, the property was comfortable, and the service was consistently reliable.i highly recommend Mint Residence to anyone visiting Istanbul and would happily stay here again.",
+   "text_en": "We had a great stay at Mint Residence. The location was excellent, and the staff was incredibly helpful, professional, and accommodating throughout our visit.\n\nWe had an issue with the air conditioning on the first day, but it was fixed promptly and efficiently. What stood out the most was how supportive the team was when helping us collect a wallet that had been stolen and later recovered. Their assistance during that stressful situation was truly appreciated.\n\nThe lift was always working, the property was comfortable, and the service was consistently reliable.i highly recommend Mint Residence to anyone visiting Istanbul and would happily stay here again.",
+   "text_ko": "Mint Residence에서의 숙박은 정말 훌륭했습니다. 위치가 탁월했고, 머무는 내내 직원들은 믿을 수 없을 정도로 친절하고 전문적이며 협조적이었습니다.\n\n첫날 에어컨에 문제가 있었지만 신속하고 효율적으로 해결되었습니다. 가장 인상 깊었던 점은 도난당했다가 회수된 지갑을 찾는 데 팀이 얼마나 적극적으로 도와주었는지였습니다. 스트레스 많았던 상황에서 그들의 도움은 정말 감사했습니다.\n\n엘리베이터는 항상 잘 작동했고, 숙소는 편안했으며, 서비스는 꾸준히 믿을 수 있었습니다. 이스탄불을 방문하는 누구에게나 Mint Residence를 강력히 추천하며, 기꺼이 다시 머물고 싶습니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1883760113",
+   "date": "2026-03-22",
+   "stay_month": "2026-03",
+   "rating10": 9,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "커플",
+   "room": "이코노미 더블룸",
+   "text": "Service was good .. room very small but everything was good . It’s a budget friendly place.. if you have a stay long time my suggestion is please avoid it but if you have a short trip and tour plan it’s a nice places and food restaurant nearby.. very crowded place",
+   "text_en": "Service was good .. room very small but everything was good . It’s a budget friendly place.. if you have a stay long time my suggestion is please avoid it but if you have a short trip and tour plan it’s a nice places and food restaurant nearby.. very crowded place",
+   "text_ko": "서비스는 좋았어요. 방은 아주 작았지만 전반적으로 괜찮았습니다. 가성비 좋은 곳이에요. 만약 장기 투숙을 계획하신다면 피하시는 게 좋겠지만, 짧은 여행이나 관광 목적이라면 좋은 곳이고 주변에 식당도 많습니다. 매우 번잡한 곳이에요.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "2044547105",
+   "date": "2026-08-01",
+   "stay_month": "2026-07",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "가족 단위",
+   "room": "이코노미 더블룸",
+   "text": "位置不錯，周邊吃飯很方便物價 公交也不遠酒店老闆不錯",
+   "text_en": "",
+   "text_ko": "위치가 좋고 주변에 식당도 많아요. 물가도 저렴하고 버스 정류장도 멀지 않아요. 호텔 사장님도 친절하십니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1896416562",
+   "date": "2026-04-02",
+   "stay_month": "2026-03",
+   "rating10": 8,
+   "sub": {},
+   "lang": "ru",
+   "travel_type": "가족 단위",
+   "room": "스탠다드 트윈룸",
+   "text": "Отель немного подуставший, но расположен идеально – в 5 минутах ходьбы от пл. Таксим, в двух шагах от улицы Истикляль. Для размещения на 2-3 дня подходящий вариант.",
+   "text_en": "",
+   "text_ko": "호텔이 좀 낡았지만, 위치는 완벽합니다. 탁심 광장에서 도보 5분 거리이고, 이스티클랄 거리와도 아주 가깝습니다. 2-3일 정도 머무르기에 적합한 숙소입니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1823134518",
+   "date": "2026-01-22",
+   "stay_month": "2025-11",
+   "rating10": 8,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "친구와 여행",
+   "room": "스탠다드 트윈룸",
+   "text": "탁심광장 시내 안쪽에서 있어서 큰 캐리어 있는 사람은 호텔 찾기가 쉽진 않습니다. 방사이즈가 아주 작아서 캐리어를 펼치기도 힘들지만\n\n가격이 저렴하기 때문에 도착 첫날 저녁 늦게 체크인 후 잠만 잔다면 나쁘지 않은 선택입니다. \n\n시내 중심이라 식당이나 찻집 그리고 탁심관광 관광지 이동은 아주 편합니다  \n\n차이를 무료 줍니다.",
+   "text_en": "",
+   "text_ko": "탁심광장 시내 안쪽에서 있어서 큰 캐리어 있는 사람은 호텔 찾기가 쉽진 않습니다. 방사이즈가 아주 작아서 캐리어를 펼치기도 힘들지만\n\n가격이 저렴하기 때문에 도착 첫날 저녁 늦게 체크인 후 잠만 잔다면 나쁘지 않은 선택입니다. \n\n시내 중심이라 식당이나 찻집 그리고 탁심관광 관광지 이동은 아주 편합니다  \n\n차이를 무료 줍니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1742879014",
+   "date": "2025-11-07",
+   "stay_month": "2025-11",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "출장객",
+   "room": "이코노미 더블룸",
+   "text": "민트 레지던스 탁심 호텔은 시설이 좋아요. 무엇보다 엘리베이터가 있어 여행가방을 가지고 룸으로 이동하는게 편합니다. 직원들도 친절하게 응대해 주어서 좋았습니다. 특히 인터넷이 속도도 빠르고 이용하기에 많이 편리합니다.",
+   "text_en": "",
+   "text_ko": "민트 레지던스 탁심 호텔은 시설이 좋아요. 무엇보다 엘리베이터가 있어 여행가방을 가지고 룸으로 이동하는게 편합니다. 직원들도 친절하게 응대해 주어서 좋았습니다. 특히 인터넷이 속도도 빠르고 이용하기에 많이 편리합니다.",
+   "hotel_reply": true,
+   "page": "review"
+  },
+  {
+   "id": "1996446733",
+   "date": "2026-06-24",
+   "stay_month": "2026-05",
+   "rating10": 8,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "출장객",
+   "room": "이코노미 더블룸",
+   "text": "位置很好，性價比不錯",
+   "text_en": "",
+   "text_ko": "위치가 좋고 가성비도 괜찮아요.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1669543055",
+   "date": "2025-09-12",
+   "stay_month": "2025-09",
+   "rating10": 10,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "친구와 여행",
+   "room": "스탠다드 트윈룸",
+   "text": "깨끗하고 좋아요 😀",
+   "text_en": "",
+   "text_ko": "깨끗하고 좋아요 😀",
+   "hotel_reply": true,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From KRW 34,551",
+  "currency": "KRW",
+  "amount": 34551.0
+ },
+ "review_pages": [
+  {
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-3929075/mint-residence-taksim/review.html",
+   "fetched_at": "2026-12-04T08:21:05+00:00",
+   "added": 5
+  },
+  {
+   "url": "https://kr.trip.com/hotels/istanbul-hotel-detail-3929075/mint-residence-taksim/review.html",
+   "fetched_at": "2026-12-04T08:21:10+00:00",
+   "added": 13
+  }
+ ]
+}

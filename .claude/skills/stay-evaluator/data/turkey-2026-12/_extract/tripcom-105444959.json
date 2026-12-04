@@ -1,0 +1,934 @@
+{
+ "source": "trip.com",
+ "url": "https://www.trip.com/hotels/istanbul-hotel-detail-105444959/heaven-inn-hotel-istanbul-airport/",
+ "fetched_at": "2026-12-04T08:09:21+00:00",
+ "hotel_id": "105444959",
+ "name": "Heaven Inn Hotel-İstanbul Airport",
+ "star": 3,
+ "address": "Yavuz Selim, Sevban Mehmet Cd. NO: 9/1, Arnavutkoy, Istanbul, 34275, Türkiye",
+ "zone": "",
+ "lat": 41.20567,
+ "lng": 28.728819,
+ "traffic": "1 mile from metro station (Taşoluk), approx. 24 mins on foot",
+ "pois": [
+  {
+   "name": "İlyas Bozkir Parki",
+   "distance": "550 ft",
+   "walk_m": "160"
+  },
+  {
+   "name": "Çardaktepe Merkez Cami",
+   "distance": "1150 ft",
+   "walk_m": "350"
+  },
+  {
+   "name": "Ahmet Yesevi Ilkogretim Okulu",
+   "distance": "2150 ft",
+   "walk_m": "660"
+  },
+  {
+   "name": "Taşoluk",
+   "distance": "1.0 mile",
+   "walk_m": "1730"
+  },
+  {
+   "name": "Doğuş mangal Kömürü",
+   "distance": "3850 ft",
+   "walk_m": "1180"
+  },
+  {
+   "name": "Taşoluk Akşemsettin Cami",
+   "distance": "3100 ft",
+   "walk_m": "950"
+  },
+  {
+   "name": "Park mit Spielplatz",
+   "distance": "3950 ft",
+   "walk_m": "1200"
+  },
+  {
+   "name": "Taşoluk Stadı",
+   "distance": "3800 ft",
+   "walk_m": "1160"
+  },
+  {
+   "name": "Monuemnt to the Cat Tombili",
+   "distance": "4800 ft",
+   "walk_m": "1470"
+  },
+  {
+   "name": "Suatlar Ucuzluk Pazarı",
+   "distance": "4800 ft",
+   "walk_m": "1460"
+  }
+ ],
+ "rating": {
+  "score": 8.3,
+  "count": 161,
+  "scale": 10,
+  "categories": {
+   "cleanliness": 8.2,
+   "location": 8.6,
+   "service": 8.7,
+   "facilities": 7.6
+  },
+  "positive_reviews": 144,
+  "negative_reviews": 17,
+  "level": "Very good"
+ },
+ "tags": [
+  {
+   "name": "Close to airport",
+   "count": 32,
+   "positive": true
+  },
+  {
+   "name": "Easy to get around",
+   "count": 31,
+   "positive": true
+  },
+  {
+   "name": "Clean and tidy",
+   "count": 28,
+   "positive": true
+  },
+  {
+   "name": "Great value for money",
+   "count": 23,
+   "positive": true
+  },
+  {
+   "name": "Convenient location",
+   "count": 22,
+   "positive": true
+  },
+  {
+   "name": "Too noisy",
+   "count": 14,
+   "positive": false
+  },
+  {
+   "name": "Awesome stay",
+   "count": 10,
+   "positive": true
+  },
+  {
+   "name": "Friendly front desk staff",
+   "count": 9,
+   "positive": true
+  }
+ ],
+ "negative_tags": [
+  {
+   "name": "Shower difficult to use",
+   "count": 5
+  }
+ ],
+ "ai_summary": [
+  {
+   "title": "Staff Service",
+   "positive": true,
+   "based_on": null,
+   "text": "Multiple users speak highly of the helpful and friendly front desk staff, who can assist with booking taxis, ordering food and responding to requests in a timely manner. The overall service level is considered good for a budget transit hotel."
+  },
+  {
+   "title": "Room & Facilities",
+   "positive": true,
+   "based_on": 3,
+   "text": "Many users note the rooms are spacious enough for a short stay, with basic amenities like kettles, cups and sugar provided. The rooms are generally clean, and the cost-performance ratio is favorable, matching the low price point.(based on 3 reviews)"
+  },
+  {
+   "title": "Free & Convenient Services",
+   "positive": true,
+   "based_on": null,
+   "text": "The hotel offers transfer services at reasonable prices, and some users mentioned the front desk provides thoughtful help for travel needs like arranging rides to the airport."
+  },
+  {
+   "title": "Guest Suggestion",
+   "positive": false,
+   "based_on": 17,
+   "text": "Some customers suggest hotel room mismatch, overcharging, poor room maintenance, misleading photos and unsatisfactory front desk service.(based on 17 reviews)"
+  }
+ ],
+ "checkin_policy": {
+  "Check-in": "After 12:00",
+  "Check-out": "Before 12:30",
+  "note2": "Front desk hours: 24/7"
+ },
+ "facilities": {
+  "Internet": [
+   {
+    "name": "Wi-Fi in public areas",
+    "label": "",
+    "icon": "wifi",
+    "info": []
+   }
+  ],
+  "Parking": [
+   {
+    "name": "Parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Location: Off-site parking"
+    ]
+   }
+  ],
+  "Parking (설명)": [
+   {
+    "name": "Parking is available Off-site parking.",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Restaurant": [
+   {
+    "name": "Restaurant",
+    "label": "",
+    "icon": "defect",
+    "info": [
+     "None: No additional info available"
+    ]
+   }
+  ],
+  "Front desk services": [
+   {
+    "name": "Express check-in and check-out",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Currency exchange",
+    "label": "",
+    "icon": "conversionLine",
+    "info": []
+   },
+   {
+    "name": "Tour and ticket booking service",
+    "label": "",
+    "icon": "polyglot",
+    "info": []
+   }
+  ],
+  "Languages spoken": [
+   {
+    "name": "English",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Turkish",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Russian",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Food & drink": [
+   {
+    "name": "Room service",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Public areas": [
+   {
+    "name": "No smoking in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoking area",
+    "label": "",
+    "icon": "smoking",
+    "info": []
+   },
+   {
+    "name": "Elevator",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ],
+  "Safety & security": [
+   {
+    "name": "First aid kit",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Intruder alarm",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Smoke detector",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "CCTV in public areas",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Fire extinguisher",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "Security personnel",
+    "label": "",
+    "icon": "",
+    "info": []
+   },
+   {
+    "name": "First aid room",
+    "label": "",
+    "icon": "",
+    "info": []
+   }
+  ]
+ },
+ "popular_facilities": [
+  "Parking",
+  "Currency exchange",
+  "Wi-Fi in public areas"
+ ],
+ "rooms": [
+  {
+   "name": "Deluxe Single Room",
+   "bed": "1 Single bed",
+   "bed_detail": [
+    "1 Single bed(1m wide)"
+   ],
+   "max_person": 1,
+   "area": "15m²",
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "City view",
+    "Towels"
+   ]
+  },
+  {
+   "name": "Deluxe Double Room",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed(1m wide)"
+   ],
+   "max_person": 2,
+   "area": "20m²",
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "City view",
+    "Towels"
+   ]
+  },
+  {
+   "name": "Deluxe Twin Room",
+   "bed": "2 Single bed",
+   "bed_detail": [
+    "2 Single bed(0m wide)"
+   ],
+   "max_person": 2,
+   "area": "20m²",
+   "window": "Has window",
+   "facilities": [
+    "Air conditioning",
+    "Private bathroom",
+    "Minibar",
+    "City view",
+    "Towels"
+   ]
+  },
+  {
+   "name": "Deluxe Family Room",
+   "bed": "2 Single bed and 1 Double bed",
+   "bed_detail": [
+    "2 Single bed(0m wide) and 1 Double bed(1m wide)"
+   ],
+   "max_person": 4,
+   "area": null,
+   "window": "Has window",
+   "facilities": []
+  },
+  {
+   "name": "Deluxe Triple Room",
+   "bed": "3 Single bed",
+   "bed_detail": [
+    "3 Single bed(0m wide)"
+   ],
+   "max_person": 3,
+   "area": "20m²",
+   "window": "Has window",
+   "facilities": []
+  },
+  {
+   "name": "Deluxe Quadruple Room",
+   "bed": "1 Single bed and 1 Double bed",
+   "bed_detail": [
+    "1 Single bed and 1 Double bed"
+   ],
+   "max_person": 3,
+   "area": null,
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Minibar",
+    "Shower",
+    "Towels",
+    "Toothbrushes"
+   ]
+  },
+  {
+   "name": "Economy Triple Room",
+   "bed": "3 Single bed",
+   "bed_detail": [
+    "3 Single bed"
+   ],
+   "max_person": 3,
+   "area": null,
+   "window": null,
+   "facilities": [
+    "Air conditioning",
+    "Minibar",
+    "Shower",
+    "Towels",
+    "Toothbrushes"
+   ]
+  },
+  {
+   "name": "Deluxe Single Room",
+   "bed": "1 Single bed",
+   "bed_detail": [
+    "1 Single bed(1m wide)"
+   ],
+   "max_person": 1,
+   "area": "15m²",
+   "window": "Has window",
+   "facilities": []
+  },
+  {
+   "name": "Deluxe Double Room",
+   "bed": "1 Double bed",
+   "bed_detail": [
+    "1 Double bed(1m wide)"
+   ],
+   "max_person": 2,
+   "area": "20m²",
+   "window": "Has window",
+   "facilities": []
+  },
+  {
+   "name": "Deluxe Twin Room",
+   "bed": "2 Single bed",
+   "bed_detail": [
+    "2 Single bed(0m wide)"
+   ],
+   "max_person": 2,
+   "area": "20m²",
+   "window": "Has window",
+   "facilities": []
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2026-12-03",
+   "stay_month": "2026-11",
+   "rating10": 2.5,
+   "sub": {
+    "ratingAll": 2.5,
+    "ratingLocation": 4,
+    "ratingFacility": 2,
+    "ratingService": 2,
+    "ratingRoom": 2
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Deluxe Single Room",
+   "text": "Severe Hygiene Failures, Pest Infestation (Cockroaches & Bedbugs), and Expired Certification\n\nI strongly advise against staying at this property. During my reservation, I encountered severe health, hygiene, and compliance failures:\n\n- Room 2-2: Infested with cockroaches.\n- Room A-4: Infested with bedbugs, which forced me to leave the hotel immediately without completing my stay.\n- Expired Certification: They are still displaying an expired \"Sustainable Tourism Verification\" certificate at the reception desk (Certificate No. TUA-V1-HI-3420, issued by TÜV Austria, which expired on 24/12/2025).\n\nI documented all of these issues with clear photos and videos. A clean, pest-free, and properly certified environment is the bare minimum any guest expects, and this hotel completely failed to meet even the most fundamental sanitary standards. Until management conducts serious, professional pest control and updates their compliance, no traveler should risk their health or luggage here.",
+   "text_en": "Severe Hygiene Failures, Pest Infestation (Cockroaches & Bedbugs), and Expired Certification\n\nI strongly advise against staying at this property. During my reservation, I encountered severe health, hygiene, and compliance failures:\n\n- Room 2-2: Infested with cockroaches.\n- Room A-4: Infested with bedbugs, which forced me to leave the hotel immediately without completing my stay.\n- Expired Certification: They are still displaying an expired \"Sustainable Tourism Verification\" certificate at the reception desk (Certificate No. TUA-V1-HI-3420, issued by TÜV Austria, which expired on 24/12/2025).\n\nI documented all of these issues with clear photos and videos. A clean, pest-free, and properly certified environment is the bare minimum any guest expects, and this hotel completely failed to meet even the most fundamental sanitary standards. Until management conducts serious, professional pest control and updates their compliance, no traveler should risk their health or luggage here.",
+   "hotel_reply": false,
+   "id": "2193646412"
+  },
+  {
+   "date": "2026-10-27",
+   "stay_month": "2026-10",
+   "rating10": 2,
+   "sub": {
+    "ratingAll": 2,
+    "ratingLocation": 2,
+    "ratingFacility": 2,
+    "ratingService": 2,
+    "ratingRoom": 2
+   },
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Deluxe Quadruple Room",
+   "text": "Dirty room! Bedbugs and how can you sell something like that and not return the money? We flew from Miami and yours are in shock!!",
+   "text_en": "Dirty room! Bedbugs and how can you sell something like that and not return the money? We flew from Miami and yours are in shock!!",
+   "hotel_reply": false,
+   "id": "2153940482"
+  },
+  {
+   "date": "2026-10-22",
+   "stay_month": "2026-08",
+   "rating10": 6.5,
+   "sub": {
+    "ratingAll": 6.5,
+    "ratingLocation": 8,
+    "ratingFacility": 6,
+    "ratingService": 6,
+    "ratingRoom": 6
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Deluxe Double Room",
+   "text": "The sink in the bathroom is too small and there is no place to store the toilet tissue and makes it very easy to be wet. I also saw some insects but didn’t take a picture. The bed is very comfy tho.",
+   "text_en": "The sink in the bathroom is too small and there is no place to store the toilet tissue and makes it very easy to be wet. I also saw some insects but didn’t take a picture. The bed is very comfy tho.",
+   "hotel_reply": false,
+   "id": "2148085325"
+  },
+  {
+   "date": "2026-08-25",
+   "stay_month": "2026-08",
+   "rating10": 9,
+   "sub": {
+    "ratingAll": 9,
+    "ratingLocation": 8,
+    "ratingFacility": 8,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Deluxe Double Room",
+   "text": "Convenient location, very comfortable room, friendly staff. Really nothing to complain about. Perfect for an overnight stay if you are transiting. The bus to the airport is basically just across the street and there are many food options nearby.",
+   "text_en": "Convenient location, very comfortable room, friendly staff. Really nothing to complain about. Perfect for an overnight stay if you are transiting. The bus to the airport is basically just across the street and there are many food options nearby.",
+   "hotel_reply": false,
+   "id": "2079227817"
+  },
+  {
+   "date": "2026-10-15",
+   "stay_month": "2026-10",
+   "rating10": 7.5,
+   "sub": {
+    "ratingAll": 7.5,
+    "ratingLocation": 8,
+    "ratingFacility": 6,
+    "ratingService": 8,
+    "ratingRoom": 8
+   },
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Deluxe Double Room",
+   "text": "Good airport shuttle transfer",
+   "text_en": "Good airport shuttle transfer",
+   "hotel_reply": false,
+   "id": "2141359017"
+  },
+  {
+   "date": "2026-11-25",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Deluxe Double Room",
+   "text": "Had a short stay between flights. Good amenities, comfortable but room a bit small. Close to the bus station.",
+   "text_en": "Had a short stay between flights. Good amenities, comfortable but room a bit small. Close to the bus station.",
+   "hotel_reply": false,
+   "id": "2186009594"
+  },
+  {
+   "date": "2026-11-22",
+   "stay_month": "2026-11",
+   "rating10": 9,
+   "sub": {
+    "ratingAll": 9,
+    "ratingLocation": 10,
+    "ratingFacility": 8,
+    "ratingService": 8,
+    "ratingRoom": 10
+   },
+   "lang": "zh",
+   "travel_type": "Business traveler",
+   "room": "Deluxe Single Room",
+   "text": "適合過渡住，整潔度還行，送機和自己打車差不多，勝在方便",
+   "text_en": "Good for a short stay, cleanliness is decent. The airport shuttle is about the same price as taking a taxi, but it wins on convenience.",
+   "hotel_reply": false,
+   "id": "2182333411"
+  },
+  {
+   "date": "2026-10-24",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Deluxe Double Room",
+   "text": "Nice country",
+   "text_en": "Nice country",
+   "hotel_reply": false,
+   "id": "2150341454"
+  },
+  {
+   "date": "2026-06-20",
+   "stay_month": "2026-06",
+   "rating10": 8.5,
+   "sub": {
+    "ratingAll": 8.5,
+    "ratingLocation": 8,
+    "ratingFacility": 8,
+    "ratingService": 10,
+    "ratingRoom": 8
+   },
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Deluxe Double Room",
+   "text": "Very good and efficient team. Helpful when needed. \nLovely views and food.",
+   "text_en": "Very good and efficient team. Helpful when needed. \nLovely views and food.",
+   "hotel_reply": false,
+   "id": "1991328544"
+  },
+  {
+   "date": "2026-11-27",
+   "stay_month": "2026-11",
+   "rating10": 10,
+   "sub": {
+    "ratingAll": 10,
+    "ratingLocation": 10,
+    "ratingFacility": 10,
+    "ratingService": 10,
+    "ratingRoom": 10
+   },
+   "lang": "en",
+   "travel_type": "Family",
+   "room": "Deluxe Twin Room",
+   "text": "My son and I stayed here for one night before our flight to Houston. We booked a twin room with two separate beds and paid $27.75 for the room without breakfast. The hotel is in Arnavutköy, outside the airport, so allow time to get back to the terminal.",
+   "text_en": "My son and I stayed here for one night before our flight to Houston. We booked a twin room with two separate beds and paid $27.75 for the room without breakfast. The hotel is in Arnavutköy, outside the airport, so allow time to get back to the terminal.",
+   "hotel_reply": false,
+   "id": "2187261534"
+  },
+  {
+   "id": "2062760296",
+   "date": "2026-08-14",
+   "stay_month": "2026-08",
+   "rating10": 7.5,
+   "sub": {},
+   "lang": "ko",
+   "travel_type": "1인 여행자",
+   "room": "디럭스 싱글룸",
+   "text": "바퀴벌레나옴;;",
+   "text_en": "",
+   "text_ko": "바퀴벌레나옴;;",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2122463551",
+   "date": "2026-10-01",
+   "stay_month": "2026-09",
+   "rating10": 4.5,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "커플",
+   "room": "디럭스 더블룸",
+   "text": "房間挺一般的",
+   "text_en": "",
+   "text_ko": "객실은 그냥 그랬어요.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2065524299",
+   "date": "2026-08-16",
+   "stay_month": "2026-08",
+   "rating10": 7.5,
+   "sub": {},
+   "lang": "ru",
+   "travel_type": "1인 여행자",
+   "room": "디럭스 더블룸",
+   "text": "Удобное расположение, чтобы переночевать между рейсами из нового аэропорта (за полчаса на автобусе H-6 можно добраться). Очень приветливый персонал, молодой человек на ресепшн был доброжелателен и откликался на любую просьбу. \nПри заезде ночью не было воды (в целом в районе, не только в отеле), через часа 2-3 проблема решилась, но горячая вода была едва тёплой вплоть до моего выезда.\nРемонт уже подуставший, что в целом не критично. Есть задвижка (большой плюс), чайник, чашка, чай, сахар, кофе, мини-холодильник. Полотенца и постельное тоже уже повидали жизнь и, по-хорошему, их бы заменить. На полу местами были волосы, местами лежала пыль.\nВайфай хороший, на 3 этаже работал так же, как в лобби, перебоев не заметила, но в лобби нет удобной розетки, если планируете посидеть там и поработать несколько часов после выселения, например.",
+   "text_en": "",
+   "text_ko": "새 공항에서 환승하는 동안 하룻밤 묵기에 편리한 위치입니다(H-6 버스로 30분 거리). 직원들은 매우 친절했고, 특히 리셉션의 젊은 남성 직원은 요청에 신속하게 응대해 주었습니다.\n체크인 당시에는 물이 나오지 않았습니다(호텔뿐만 아니라 주변 지역 전체에 물이 나오지 않았습니다). 2~3시간 안에 문제는 해결되었지만, 온수는 체크아웃할 때까지 미지근한 물만 나왔습니다.\n리모델링 시설이 다소 낡았지만, 크게 불편한 점은 아닙니다. 수돗물(정말 좋았습니다), 전기 주전자, 컵, 차, 설탕, 커피, 미니 냉장고가 구비되어 있습니다. 수건과 침대 시트는 조금 낡아서 교체가 필요해 보였습니다. 바닥 곳곳에 머리카락과 먼지가 있었습니다.\n와이파이는 잘 작동했습니다. 3층에서도 로비에서처럼 잘 연결되었고, 끊김 현상도 없었습니다. 하지만 체크아웃 후 로비에 앉아서 몇 시간 동안 작업을 하려면 콘센트가 없어 불편할 수 있습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2032113679",
+   "date": "2026-07-22",
+   "stay_month": "2026-07",
+   "rating10": 8,
+   "sub": {},
+   "lang": "ru",
+   "travel_type": "친구와 여행",
+   "room": "디럭스 트윈룸",
+   "text": "Добирались на такси с аэропорта. Стойка регистрации круглосуточная, что очень хорошо, так как мы приехали в 4 утра. Номер в целом поспать ночь, можно. Постельное белье уже пожило хорошо жизнь. Хорошая душевная. После выселения, нам, по просьбе, вызвали такси. По цене вполне 👌🏻",
+   "text_en": "",
+   "text_ko": "공항에서 택시를 타고 왔어요. 리셉션이 24시간 운영해서 새벽 4시에 도착했을 때 정말 편리했어요. 방은 전반적으로 편안해서 잠자기 좋았어요. 침구도 꽤 오래 사용한 것처럼 보였고요. 아늑하고 좋은 곳이었어요. 체크아웃 후 요청했더니 택시를 불러주셨어요. 가격도 꽤 합리적이었어요 👌🏻",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1932415468",
+   "date": "2026-05-02",
+   "stay_month": "2026-04",
+   "rating10": 7.5,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "1인 여행자",
+   "room": "디럭스 더블룸",
+   "text": "The hotel is cheap and not far from the bus station, and there are taxis right in front of it. The soundproofing isn’t very good, but the room is quite big for the price. I just wish they had an iron. They also offer airport pickup—I think it’s around €15.",
+   "text_en": "The hotel is cheap and not far from the bus station, and there are taxis right in front of it. The soundproofing isn’t very good, but the room is quite big for the price. I just wish they had an iron. They also offer airport pickup—I think it’s around €15.",
+   "text_ko": "호텔은 저렴하고 버스 정류장에서 멀지 않으며, 바로 앞에 택시 승강장이 있습니다. 방음은 그다지 좋지 않지만, 가격 대비 방은 꽤 넓습니다. 다리미가 없는 게 아쉬웠어요. 공항 픽업 서비스도 제공하는데, 요금은 약 15유로 정도인 것 같습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1981592916",
+   "date": "2026-06-12",
+   "stay_month": "2026-04",
+   "rating10": 3.5,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "1인 여행자",
+   "room": "디럭스 더블룸",
+   "text": "I have stayed in well over 100 hotels, and I can confidently say this was the worst hotel experience of my life.\n\nWhen I arrived, they initially tried to give me a room that was completely different from the one I had booked. After I complained and showed them that the room did not match the photos or description from my reservation, they eventually moved me to a room that was closer to what I had paid for.\n\nUnfortunately, the problems didn’t stop there. The hotel service was extremely poor. At one point, I was told that they had no shampoo available because they had run out and could only provide soap. The bathroom tap was leaking, and overall the room and facilities felt poorly maintained.\n\nI will attach a few photos so others can judge for themselves, but overall this was a very disappointing experience. Based on my stay, I would not recommend this hotel and would strongly suggest looking elsewhere before making a booking.",
+   "text_en": "I have stayed in well over 100 hotels, and I can confidently say this was the worst hotel experience of my life.\n\nWhen I arrived, they initially tried to give me a room that was completely different from the one I had booked. After I complained and showed them that the room did not match the photos or description from my reservation, they eventually moved me to a room that was closer to what I had paid for.\n\nUnfortunately, the problems didn’t stop there. The hotel service was extremely poor. At one point, I was told that they had no shampoo available because they had run out and could only provide soap. The bathroom tap was leaking, and overall the room and facilities felt poorly maintained.\n\nI will attach a few photos so others can judge for themselves, but overall this was a very disappointing experience. Based on my stay, I would not recommend this hotel and would strongly suggest looking elsewhere before making a booking.",
+   "text_ko": "저는 100곳이 넘는 호텔에 묵어봤지만, 이번이 제 인생 최악의 호텔 경험이었습니다.\n\n도착했을 때, 처음에는 제가 예약했던 방과는 전혀 다른 방을 주려고 했습니다. 제가 항의하고 예약 당시 사진이나 설명과 다르다는 것을 보여주자, 결국 예약 조건에 맞는 방으로 옮겨주었습니다.\n\n하지만 문제는 거기서 끝나지 않았습니다. 호텔 서비스는 최악이었습니다. 샴푸가 다 떨어져서 비누밖에 없다고 하는 경우도 있었습니다. 욕실 수도꼭지에서는 물이 새고 있었고, 전반적으로 객실과 시설 관리가 제대로 되어 있지 않았습니다.\n\n사진 몇 장을 첨부할 예정이니 다른 분들도 직접 확인해 보세요. 정말 실망스러운 경험이었습니다. 제 경험을 바탕으로 이 호텔은 절대 추천하지 않으며, 예약하기 전에 다른 곳을 알아보시기를 강력히 권합니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2058236897",
+   "date": "2026-08-10",
+   "stay_month": "2026-07",
+   "rating10": 6.5,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "기타",
+   "room": "디럭스 싱글룸",
+   "text": "I had a long layover in Istanbul and I used this hotel. It is pretty easy to reach the hotel by public transportation but if you want to go to the airport after midnight you gotta use the hotel shuttle which is not really cheap",
+   "text_en": "I had a long layover in Istanbul and I used this hotel. It is pretty easy to reach the hotel by public transportation but if you want to go to the airport after midnight you gotta use the hotel shuttle which is not really cheap",
+   "text_ko": "이스탄불에서 긴 경유 시간이 있어서 이 호텔을 이용했습니다. 대중교통으로 호텔까지 가는 건 꽤 쉽지만, 자정 이후에 공항에 가려면 호텔 셔틀을 이용해야 하는데, 가격이 저렴한 편은 아닙니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1925989341",
+   "date": "2026-04-27",
+   "stay_month": "2026-04",
+   "rating10": 10,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "1인 여행자",
+   "room": "디럭스 더블룸",
+   "text": "線下居然比平台上訂更貴哦，這家酒店旁邊200米公交站h6直達ist 機場，大概站30分鐘吧，旁邊有家超市，東西齊全，比旁邊的bim 好，sok也在前面，21:00打烊了，去晚了，我買的奶酪，安檢時不給我帶進去，我説我現在就吃也不行😭",
+   "text_en": "",
+   "text_ko": "사실 오프라인 예약이 온라인 예약보다 더 비쌌어요! 호텔은 H6번 버스 정류장에서 200미터 거리에 있는데, 이 버스를 타면 이스탄불 공항(IST)까지 바로 갈 수 있어요(도보로 약 30분). 근처에 괜찮은 슈퍼마켓이 있는데, 바로 옆 BIM 슈퍼마켓보다 훨씬 나아요. Sok이라는 마트도 바로 앞에 있는데, 밤 9시에 문을 닫아요. 제가 너무 늦게 가서 산 치즈를 바로 먹겠다고 했는데도 보안 검색대를 통과시켜주지 않더라고요 😭",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1906208501",
+   "date": "2026-04-11",
+   "stay_month": "2026-04",
+   "rating10": 7,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "1인 여행자",
+   "room": "디럭스 싱글룸",
+   "text": "I didn’t take any photos, but the room that i got wasn’t nice. Towels were dirty, shower cabin was missing a door. Staff was amazing and welcoming  though.",
+   "text_en": "I didn’t take any photos, but the room that i got wasn’t nice. Towels were dirty, shower cabin was missing a door. Staff was amazing and welcoming  though.",
+   "text_ko": "사진은 찍지 않았지만, 제가 묵었던 방은 별로였어요. 수건은 더러웠고, 샤워 부스에는 문이 없었어요. 하지만 직원분들은 정말 친절하고 환영해 주셔서 좋았습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1956178379",
+   "date": "2026-05-22",
+   "stay_month": "2026-05",
+   "rating10": 9,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "가족 단위",
+   "room": "디럭스 4인룸",
+   "text": "Convenient location even tho a bit noisy due to being close to the airport, but helpful reception, suitable for a night stay to catch the flight.",
+   "text_en": "Convenient location even tho a bit noisy due to being close to the airport, but helpful reception, suitable for a night stay to catch the flight.",
+   "text_ko": "공항과 가까워서 조금 시끄럽긴 하지만 위치가 편리하고, 리셉션 직원들이 친절해서 비행기를 타기 위해 하룻밤 묵기에 적합합니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1845024487",
+   "date": "2026-02-14",
+   "stay_month": "2026-02",
+   "rating10": 6.5,
+   "sub": {},
+   "lang": "ja",
+   "travel_type": "친구와 여행",
+   "room": "디럭스 트윈룸",
+   "text": "イスタンブール空港に近く、アクセスの良いホテルでした！値段がお手頃な分、設備には難しい部分もありましたが、素泊まりするには値段に相応であると思います。\nフロントの方にも送迎などのサービスについて、丁寧に対応していただきました。\nありがとうございました✨✨",
+   "text_en": "",
+   "text_ko": "이스탄불 공항과 가깝고 접근성이 좋은 호텔이었습니다! 가격이 적당한 만큼, 설비에는 어려운 부분도 있었습니다만, 묵고 싶은 것은 가격에 상당하다고 생각합니다.\n프런트 쪽에도 송영 등의 서비스에 대해서, 정중하게 대응해 주셨습니다.\n고마워요 ✨✨",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1921435569",
+   "date": "2026-04-23",
+   "stay_month": "2026-04",
+   "rating10": 8,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "친구와 여행",
+   "room": "디럭스 4인룸",
+   "text": "轉機臨時睡覺不錯，價格便宜，坐2站地鐵到機場",
+   "text_en": "",
+   "text_ko": "환승 중에 잠시 쉬기에 좋은 곳입니다. 가격도 저렴하고 공항에서 지하철로 두 정거장밖에 안 걸립니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1857900789",
+   "date": "2026-02-25",
+   "stay_month": "2026-02",
+   "rating10": 7.5,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "커플",
+   "room": "디럭스 더블룸",
+   "text": "房間隔音特別差，走廊和隔壁説話聽的很清楚，有其他半夜到入住的客人，就會被吵醒",
+   "text_en": "",
+   "text_ko": "방 방음이 너무 안 돼서 복도와 옆방 대화 소리가 훤히 들렸고, 늦은 밤에 체크인하는 다른 투숙객들이 잠에서 깨곤 했습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1671472261",
+   "date": "2025-09-14",
+   "stay_month": "2025-09",
+   "rating10": 6.5,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "가족 단위",
+   "room": "디럭스 더블룸",
+   "text": "作為航班銜接的過渡酒店，由於酒店臨街，又是航道閉經點，整個晚上熱鬧非凡，不習慣帶耳塞的人沒辦法熟睡的。",
+   "text_en": "",
+   "text_ko": "환승 항공편을 이용하는 사람들을 위한 호텔로서, 호텔이 도로변에 위치하고 있으며 항공기 항로 폐쇄 지점이기도 해서 밤새도록 매우 시끄럽습니다. 귀마개를 착용하는 데 익숙하지 않은 사람들은 숙면을 취하기 어려울 수 있습니다.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "1449539616",
+   "date": "2025-03-14",
+   "stay_month": "2025-02",
+   "rating10": 9,
+   "sub": {},
+   "lang": "ja",
+   "travel_type": "1인 여행자",
+   "room": "디럭스 더블룸",
+   "text": "イスタンブール旧市街の近くで、アヤソフィアや地下宮殿が徒歩圏内にある、立地の良いホテルです。周辺ホテルに比べると、この清潔さでコスパが良いです。オープンして間もないそう。オーナーの対応もコスパも立地も清潔感も良いが、問題点が2点ある。1つ目は、臭いである。基本的にベッド周りは問題ないが、恐らくトイレから、下水の臭いがする。気にしなければ大丈夫だが、そこが敏感な人には厳しい。1つ目は、シャワーの温度が一定ではないことである。同じ角度に傾けても、その時によってシャワーの温度が変わり続けるのでその辺りの注意が必要。",
+   "text_en": "",
+   "text_ko": "이스탄불 구시가지 근처에 위치하고 있으며 아야 소피아와 지하 궁전이 도보 거리 내에 있습니다. 주변 호텔에 비해 이 청결함으로 코스파가 좋습니다. 오픈하고 곧 그렇다. 오너의 대응도 코스파도 입지도 청결감도 좋지만, 문제점이 2점 있다. 첫 번째는 냄새입니다. 기본적으로 침대 주위는 문제 없지만, 아마 화장실에서 하수의 냄새가 난다. 신경 쓰지 않으면 괜찮지만, 거기가 민감한 사람에게는 어렵다. 첫 번째는 샤워 온도가 일정하지 않다는 것입니다. 같은 각도로 기울어도, 그 때에 의해 샤워의 온도가 계속 변하기 때문에 그 근처의 주의가 필요.",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2156781915",
+   "date": "2026-10-29",
+   "stay_month": "2026-10",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Couple",
+   "room": "Deluxe Double Room",
+   "text": "Perfect location with reasonable price.For layover, pls take the airport transfer. Save time, convince and effectiveness in the arrangement. Book early, follow the instructions steps share a selfie, got into car in 10 mins 👍👍👍",
+   "text_en": "Perfect location with reasonable price.For layover, pls take the airport transfer. Save time, convince and effectiveness in the arrangement. Book early, follow the instructions steps share a selfie, got into car in 10 mins 👍👍👍",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2158174789",
+   "date": "2026-10-31",
+   "stay_month": "2026-10",
+   "rating10": 8.7,
+   "sub": {},
+   "lang": "zh",
+   "travel_type": "Solo traveler",
+   "room": "Deluxe Double Room",
+   "text": "離機場算是近的，優點:價格實惠，前台服務非常好，英語也好方便溝通，附近有超市，淋浴熱水充足。\n缺點:真的非常非常吵，路上的車輛經過聲音超級大，建議大家帶耳塞睡，否則會很難受。同時，毛巾好黑啊～建議酒店更換新毛巾。",
+   "text_en": "It's relatively close to the airport. Pros: Affordable price, excellent front desk service with good English for easy communication, a supermarket nearby, and plenty of hot water in the shower.\n\nCons: It is extremely, extremely noisy. The traffic from the road is super loud, so I strongly recommend bringing earplugs to sleep, otherwise it will be quite miserable. Also, the towels are really dingy/dark ~ the hotel should consider replacing them with new ones.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  },
+  {
+   "id": "2120033580",
+   "date": "2026-09-29",
+   "stay_month": "2026-09",
+   "rating10": 10,
+   "sub": {},
+   "lang": "en",
+   "travel_type": "Solo traveler",
+   "room": "Deluxe Quadruple Room",
+   "text": "I received a fantastic welcome from Idriss. He put me at ease and booked a taxi to the airport for the next day. The room was clean and spacious.",
+   "text_en": "I received a fantastic welcome from Idriss. He put me at ease and booked a taxi to the airport for the next day. The room was clean and spacious.",
+   "text_ko": "",
+   "hotel_reply": false,
+   "page": "review"
+  }
+ ],
+ "price_reference": {
+  "text": "From KRW 27,800",
+  "currency": "KRW",
+  "amount": 27800.0
+ },
+ "review_pages": [
+  {
+   "url": "https://kr.trip.com/hotels/istanbul-hotel-detail-105444959/heaven-inn-hotel-istanbul-airport/review.html",
+   "fetched_at": "2026-12-04T08:20:38+00:00",
+   "added": 15
+  },
+  {
+   "url": "https://www.trip.com/hotels/istanbul-hotel-detail-105444959/heaven-inn-hotel-istanbul-airport/review.html",
+   "fetched_at": "2026-12-04T08:20:34+00:00",
+   "added": 3
+  }
+ ]
+}

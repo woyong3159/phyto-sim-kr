@@ -1,0 +1,246 @@
+{
+ "id": "B-turquaz-cave-hotel",
+ "segment": "B",
+ "name": "Turquaz Cave Hotel",
+ "area": "",
+ "type": "hotel",
+ "character": [],
+ "address": "Aydınlı - Orta, Aydınlı Sk. No: 16, Goreme, 50180, Türkiye",
+ "coord": [
+  38.64023,
+  34.825924
+ ],
+ "links": {
+  "trip": "https://www.trip.com/hotels/goreme-hotel-detail-2564594/turquaz-cave-hotel/"
+ },
+ "collected_at": "2026-12-04",
+ "availability": {
+  "status": "unknown",
+  "note": "날짜별 재고는 robots 허용 페이지에서 읽을 수 없음"
+ },
+ "ratings": [
+  {
+   "platform": "trip.com",
+   "score": 9.0,
+   "scale": 10,
+   "count": 40,
+   "categories": {
+    "cleanliness": 9,
+    "location": 9.1,
+    "service": 9,
+    "facilities": 9
+   },
+   "positive_reviews": 36,
+   "negative_reviews": 4,
+   "url": "https://www.trip.com/hotels/goreme-hotel-detail-2564594/turquaz-cave-hotel/",
+   "checked_at": "2026-12-04"
+  }
+ ],
+ "room_types": [
+  {
+   "name": "Economy Double Room With Double Bed",
+   "bed_text": "1 double bed",
+   "area": "15m²",
+   "window": null
+  },
+  {
+   "name": "Standard Double Room",
+   "bed_text": "1 double bed",
+   "area": "25m²",
+   "window": "Fixed window"
+  },
+  {
+   "name": "Family Quadruple Room",
+   "bed_text": "2 single beds and 1 double bed",
+   "area": "45m²",
+   "window": null
+  },
+  {
+   "name": "Panoramic Family Room",
+   "bed_text": "2 single beds and 1 double bed",
+   "area": "40m²",
+   "window": "Fixed window"
+  },
+  {
+   "name": "Standard Triple Room",
+   "bed_text": "1 single bed and 1 double bed",
+   "area": "35m²",
+   "window": "Fixed window"
+  }
+ ],
+ "options": [
+  {
+   "name": "Trip.com 표시 최저가(객실·날짜 미지정)",
+   "bed_text": null,
+   "price": {
+    "amount": 139992.0,
+    "currency": "KRW",
+    "per": "night",
+    "basis": "reference",
+    "taxes_included": null,
+    "checked_at": "2026-12-04",
+    "source": "https://www.trip.com/hotels/goreme-hotel-detail-2564594/turquaz-cave-hotel/",
+    "note": "From KRW 139,992"
+   }
+  }
+ ],
+ "facts": {
+  "late_checkin": "24h",
+  "parking": {
+   "source": "Trip.com 시설 정보",
+   "raw": "Street parking is available Off-site parking. Limited parking spaces Reservation not needed.",
+   "type": "far_or_uncertain",
+   "fee_krw_per_night": 0,
+   "reservation": "not_needed"
+  },
+  "key_spot_m": 433,
+  "key_spot_basis": "좌표 직선거리(도로 거리는 더 길다)"
+ },
+ "mentions": {
+  "clean.odor_mold": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-27 겨울] 객실에서 불쾌한 하수구 냄새나 습기 냄새가 나서 매우 불편했습니다"
+   ]
+  },
+  "bath.drainage": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2025-12-27 겨울] 객실에서 불쾌한 하수구 냄새나 습기 냄새가 나서 매우 불편했습니다"
+   ]
+  },
+  "staff.friendliness": {
+   "pos": 0,
+   "neg": 1,
+   "method": "auto-keyword",
+   "quotes": [
+    "[2026-01-04 겨울] the person sitting at reception was very rude and nonsense"
+   ]
+  }
+ },
+ "red_flags": [
+  {
+   "type": "safety",
+   "recent_count": 1,
+   "auto": true,
+   "quotes": [
+    "객실에서 불쾌한 하수구 냄새나 습기 냄새가 나서 매우 불편했습니다. 객실 관리 상태도 기대 이하였습니다. 조명이 어둡고 비품이 낡거나 고장이 나 있었습니다. 저희가 자리를 비운 사이에 객실에서 개인 소지품이 도난당했는데, 문제를 제기했을 때 관리측의 대응은 미흡하고 비전문적이었습니다."
+   ]
+  }
+ ],
+ "review_sample": {
+  "count_read": 3,
+  "winter_count": 2,
+  "skipped_older": 14,
+  "period": "2025-12-04 ~ 2026-12-04",
+  "languages": {
+   "ru": 1,
+   "en": 1,
+   "tr": 1
+  },
+  "read_as": {
+   "en": 2,
+   "ko": 1
+  },
+  "tags_used": [],
+  "platforms": [
+   "trip.com"
+  ],
+  "winter_negatives": []
+ },
+ "auto_notes": {
+  "traffic": "18.6 miles from Nevsehir Kapadokya Airport (straight line distance)",
+  "checkin_policy": {
+   "Check-in": "After 14:00",
+   "Check-out": "10:30–11:00",
+   "note2": "Front desk hours: 24/7"
+  },
+  "special_facility_hint": [],
+  "pois": [
+   {
+    "name": "Hot Air Balloon Cappadocia",
+    "distance": "2550 ft",
+    "walk_m": "770"
+   },
+   {
+    "name": "Goreme to Pigeon Valley Walk",
+    "distance": "850 ft",
+    "walk_m": "260"
+   },
+   {
+    "name": "Balloons View Point",
+    "distance": "1000 ft",
+    "walk_m": "310"
+   },
+   {
+    "name": "Kelebek Spa",
+    "distance": "800 ft",
+    "walk_m": "240"
+   },
+   {
+    "name": "TRIBAL COLLECTIONS NOMADIC RUGS",
+    "distance": "1000 ft",
+    "walk_m": "300"
+   },
+   {
+    "name": "Cappadocia Cultural Antique Collection",
+    "distance": "1400 ft",
+    "walk_m": "430"
+   }
+  ],
+  "ai_summary": [
+   {
+    "title": "Accommodation Features",
+    "positive": true,
+    "based_on": 3,
+    "text": "Unique cave-style rooms, with clean and comfortable furnishings. Rooms are equipped with heating and air conditioning, and some have wooden decor. The property also has a small parking area for guests arriving by car.(based on 3 reviews)"
+   },
+   {
+    "title": "Dining and Experience",
+    "positive": true,
+    "based_on": 1,
+    "text": "Breakfast is generally praised as tasty and well-prepared, served on a scenic terrace. The overall stay experience is highly recommended, with many guests noting it as one of their best hotel stays, offering a homely, relaxing atmosphere.(based on 1 review)"
+   },
+   {
+    "title": "Guest Suggestion",
+    "positive": false,
+    "based_on": 4,
+    "text": "Some customers suggest improving room conditions and addressing staff-related issues.(based on 4 reviews)"
+   }
+  ],
+  "parking_raw": [
+   {
+    "name": "Parking",
+    "label": "Free",
+    "icon": "parking",
+    "info": [
+     "Type: Street parking",
+     "Location: Off-site parking",
+     "Reservations: Not required",
+     "Availability: Limited parking spaces"
+    ]
+   }
+  ]
+ },
+ "manual": {
+  "facts": {
+   "balloon_pickup": true,
+   "balloon_pickup_note": "열기구 업체 상품의 호텔 픽업 구역에 괴레메 포함(Civitatis·Headout 상품 안내). 업체마다 다르고, 차가 못 들어가는 골목은 가까운 지점에서 픽업 — 예약 시 숙소 이름으로 확인"
+  },
+  "red_flags": [
+   {
+    "type": "safety",
+    "recent_count": 1,
+    "auto": true,
+    "quotes": [
+     "객실에서 불쾌한 하수구 냄새나 습기 냄새가 나서 매우 불편했습니다. 객실 관리 상태도 기대 이하였습니다. 조명이 어둡고 비품이 낡거나 고장이 나 있었습니다. 저희가 자리를 비운 사이에 객실에서 개인 소지품이 도난당했는데, 문제를 제기했을 때 관리측의 대응은 미흡하고 비전문적이었습니다."
+    ],
+    "verified": "인용문 확인: 2025-12 외출 중 객실 소지품 도난, 대응 미흡 — 유지(단발 → 경고)"
+   }
+  ]
+ }
+}
